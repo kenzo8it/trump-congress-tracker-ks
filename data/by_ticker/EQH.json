@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "EQH",
  "company": {
   "name": "Equitable Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Insurance Agents, Brokers & Service",
   "sector": "Financials"
  },
- "price_now": 54.49,
- "price_date": "2026-11-27",
+ "price_now": 55.04,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "EQH",
+   "company_name": "Equitable Holdings, Inc.",
+   "owner_name": "HURD JEFFREY J",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 26200.0,
+   "price": 54.3169,
+   "value": 1423102.78,
+   "shares_after": 65019.4132,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1333986/0001628280-26-076244.txt",
+   "price_at_trade": 54.49,
+   "price_now": 55.04,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.0
+  },
+  {
+   "ticker": "EQH",
+   "company_name": "Equitable Holdings, Inc.",
+   "owner_name": "HURD JEFFREY J",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 26200.0,
+   "price": 54.3169,
+   "value": 1423102.78,
+   "shares_after": 65019.4132,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1486195/0001628280-26-076244.txt",
+   "price_at_trade": 54.49,
+   "price_now": 55.04,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.0
+  },
   {
    "ticker": "EQH",
    "company_name": "Equitable Holdings, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1333986/0001628280-26-075950.txt",
    "price_at_trade": 53.18,
-   "price_now": 54.49,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 2.5
+   "price_now": 55.04,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 3.5
   },
   {
    "ticker": "EQH",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1854854/0001628280-26-075950.txt",
    "price_at_trade": 53.18,
-   "price_now": 54.49,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 2.5
+   "price_now": 55.04,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 3.5
   }
  ],
  "trump_trades": [],

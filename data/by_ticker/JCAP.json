@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-01T11:11+00:00",
+ "ticker": "JCAP",
+ "company": {
+  "name": "Jefferson Capital, Inc. / DE",
+  "cik": 2046042,
+  "sic": 6153,
+  "industry": "Short-Term Business Credit Institutions",
+  "sector": "Financials"
+ },
+ "price_now": 21.06,
+ "price_date": "2026-11-30",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "JCAP",
+   "company_name": "Jefferson Capital, Inc. / DE",
+   "owner_name": "Person Penelope JoAnn",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 50000.0,
+   "price": 20.63,
+   "value": 1031500.0,
+   "shares_after": 387265.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2046042/0001104659-26-132805.txt",
+   "price_at_trade": 21.08,
+   "price_now": 21.06,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "JCAP",
+   "company_name": "Jefferson Capital, Inc. / DE",
+   "owner_name": "Person Penelope JoAnn",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 50000.0,
+   "price": 20.63,
+   "value": 1031500.0,
+   "shares_after": 387265.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2071943/0001104659-26-132805.txt",
+   "price_at_trade": 21.08,
+   "price_now": 21.06,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

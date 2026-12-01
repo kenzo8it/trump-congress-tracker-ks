@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "SRTS",
  "company": {
   "name": "Sensus Healthcare, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 2.12,
- "price_date": "2026-11-27",
+ "price_now": 2.21,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "SRTS",
+   "company_name": "Sensus Healthcare, Inc.",
+   "owner_name": "Sachetta Eric",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 44272.0,
+   "price": 2.028,
+   "value": 89783.62,
+   "shares_after": 420631.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1494891/0002097345-26-000020.txt",
+   "price_at_trade": 2.08,
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 6.3
+  },
+  {
+   "ticker": "SRTS",
+   "company_name": "Sensus Healthcare, Inc.",
+   "owner_name": "Sachetta Eric",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 44272.0,
+   "price": 2.028,
+   "value": 89783.62,
+   "shares_after": 420631.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2097345/0002097345-26-000020.txt",
+   "price_at_trade": 2.08,
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 6.3
+  },
   {
    "ticker": "SRTS",
    "company_name": "Sensus Healthcare, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494891/0001832041-26-000002.txt",
    "price_at_trade": 2.3,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -7.8
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "SRTS",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832041/0001832041-26-000002.txt",
    "price_at_trade": 2.3,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -7.8
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "SRTS",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494891/0002097345-26-000018.txt",
    "price_at_trade": 2.26,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -6.2
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "SRTS",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2097345/0002097345-26-000018.txt",
    "price_at_trade": 2.26,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -6.2
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "SRTS",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1300111/0001300111-26-000004.txt",
    "price_at_trade": 2.34,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -9.4
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -5.6
   },
   {
    "ticker": "SRTS",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494891/0001300111-26-000004.txt",
    "price_at_trade": 2.34,
-   "price_now": 2.12,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -9.4
+   "price_now": 2.21,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -5.6
   }
  ],
  "trump_trades": [],

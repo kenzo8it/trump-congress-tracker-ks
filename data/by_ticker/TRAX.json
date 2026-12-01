@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "TRAX",
  "company": {
   "name": "First Tracks Biotherapeutics, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 50.6,
- "price_date": "2026-11-27",
+ "price_now": 51.23,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Schmid John P.",
    "owner_title": "Director",
    "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 23000.0,
+   "price": 50.2752,
+   "value": 1156329.6,
+   "shares_after": 37652.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1478916/0001478916-26-000017.txt",
+   "price_at_trade": 51.23,
+   "price_now": 51.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "TRAX",
+   "company_name": "First Tracks Biotherapeutics, Inc.",
+   "owner_name": "Schmid John P.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 23000.0,
+   "price": 50.2752,
+   "value": 1156329.6,
+   "shares_after": 37652.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2091349/0001478916-26-000017.txt",
+   "price_at_trade": 51.23,
+   "price_now": 51.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "TRAX",
+   "company_name": "First Tracks Biotherapeutics, Inc.",
+   "owner_name": "Schmid John P.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
    "traded_date": "2026-11-23",
    "reported_date": "2026-11-24",
    "shares": 15000.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478916/0001478916-26-000016.txt",
    "price_at_trade": 43.68,
-   "price_now": 50.6,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 15.8
+   "price_now": 51.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 17.3
   },
   {
    "ticker": "TRAX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2091349/0001478916-26-000016.txt",
    "price_at_trade": 43.68,
-   "price_now": 50.6,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 15.8
+   "price_now": 51.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 17.3
   }
  ],
  "trump_trades": [],

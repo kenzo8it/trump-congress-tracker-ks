@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -93,21 +93,10 @@
    "ticker": "BRK.B",
    "est_shares": 66.3,
    "avg_price": 490.03,
-   "price_now": 580.79,
-   "est_position_value": 38520,
-   "total_return_pct": 18.5,
-   "total_return_usd": 6020,
-   "first_buy": "2026-03-13",
-   "last_trade": "2026-03-13"
-  },
-  {
-   "ticker": "DMLP",
-   "est_shares": 1324.4,
-   "avg_price": 24.54,
-   "price_now": 26.32,
-   "est_position_value": 34858,
-   "total_return_pct": 7.3,
-   "total_return_usd": 2357,
+   "price_now": 574.12,
+   "est_position_value": 38078,
+   "total_return_pct": 17.2,
+   "total_return_usd": 5577,
    "first_buy": "2026-03-13",
    "last_trade": "2026-03-13"
   },
@@ -115,10 +104,21 @@
    "ticker": "KRP",
    "est_shares": 2471.5,
    "avg_price": 13.15,
-   "price_now": 14.08,
-   "est_position_value": 34799,
-   "total_return_pct": 7.1,
-   "total_return_usd": 2299,
+   "price_now": 14.17,
+   "est_position_value": 35021,
+   "total_return_pct": 7.8,
+   "total_return_usd": 2521,
+   "first_buy": "2026-03-13",
+   "last_trade": "2026-03-13"
+  },
+  {
+   "ticker": "DMLP",
+   "est_shares": 1324.4,
+   "avg_price": 24.54,
+   "price_now": 26.38,
+   "est_position_value": 34937,
+   "total_return_pct": 7.5,
+   "total_return_usd": 2437,
    "first_buy": "2026-03-13",
    "last_trade": "2026-03-13"
   },
@@ -126,10 +126,10 @@
    "ticker": "EPD",
    "est_shares": 917.8,
    "avg_price": 35.41,
-   "price_now": 36.28,
-   "est_position_value": 33299,
-   "total_return_pct": 2.5,
-   "total_return_usd": 799,
+   "price_now": 36.49,
+   "est_position_value": 33492,
+   "total_return_pct": 3.0,
+   "total_return_usd": 991,
    "first_buy": "2026-03-13",
    "last_trade": "2026-03-13"
   },
@@ -137,10 +137,10 @@
    "ticker": "VNOM",
    "est_shares": 766.3,
    "avg_price": 42.41,
-   "price_now": 41.71,
-   "est_position_value": 31964,
-   "total_return_pct": -1.7,
-   "total_return_usd": -536,
+   "price_now": 41.89,
+   "est_position_value": 32102,
+   "total_return_pct": -1.2,
+   "total_return_usd": -398,
    "first_buy": "2026-03-13",
    "last_trade": "2026-03-13"
   }
@@ -172,9 +172,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 147.76,
-   "price_now": 153.87,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.1,
+   "price_now": 150.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.7,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -204,9 +204,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 147.76,
-   "price_now": 153.87,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.1,
+   "price_now": 150.23,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.7,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -324,9 +324,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 490.03,
-   "price_now": 580.79,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 18.5,
+   "price_now": 574.12,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 17.2,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -356,9 +356,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 24.54,
-   "price_now": 26.32,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 7.2,
+   "price_now": 26.38,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.5,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -388,9 +388,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 35.41,
-   "price_now": 36.28,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 2.4,
+   "price_now": 36.49,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 3.0,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -420,9 +420,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 13.15,
-   "price_now": 14.08,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 7.1,
+   "price_now": 14.17,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.8,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -452,9 +452,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 42.41,
-   "price_now": 41.71,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -1.7,
+   "price_now": 41.89,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -1.2,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -512,9 +512,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 51.79,
-   "price_now": 45.58,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -12.0,
+   "price_now": 44.63,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -13.8,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -544,9 +544,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 19.99,
-   "price_now": 33.01,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 65.1,
+   "price_now": 32.5,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 62.5,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -576,9 +576,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 95.79,
-   "price_now": 107.64,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 12.4,
+   "price_now": 107.75,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 12.5,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -606,9 +606,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 84.78,
-   "price_now": 108.6,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 28.1,
+   "price_now": 109.53,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 29.2,
    "days_to_disclose": 35,
    "late_filing": false
   }

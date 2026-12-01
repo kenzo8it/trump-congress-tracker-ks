@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "RELY",
  "company": {
   "name": "Remitly Global, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 21.84,
- "price_date": "2026-11-27",
+ "price_now": 22.4,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RELY",
+   "company_name": "Remitly Global, Inc.",
+   "owner_name": "Gunningham Sebastian J",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 50000.0,
+   "price": 21.78,
+   "value": 1089000.0,
+   "shares_after": 768786.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1392259/0001392259-26-000009.txt",
+   "price_at_trade": 22.4,
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "RELY",
+   "company_name": "Remitly Global, Inc.",
+   "owner_name": "Gunningham Sebastian J",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 50000.0,
+   "price": 21.78,
+   "value": 1089000.0,
+   "shares_after": 768786.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1782170/0001392259-26-000009.txt",
+   "price_at_trade": 22.4,
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "RELY",
    "company_name": "Remitly Global, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1782170/0001872886-26-000011.txt",
    "price_at_trade": 21.68,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 0.7
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 3.3
   },
   {
    "ticker": "RELY",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1872886/0001872886-26-000011.txt",
    "price_at_trade": 21.68,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 0.7
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 3.3
   },
   {
    "ticker": "RELY",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1554614/0001554614-26-000008.txt",
    "price_at_trade": 23.48,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -7.0
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -4.6
   },
   {
    "ticker": "RELY",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1782170/0001554614-26-000008.txt",
    "price_at_trade": 23.48,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -7.0
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -4.6
   },
   {
    "ticker": "RELY",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1782170/0001880864-26-000030.txt",
    "price_at_trade": 22.32,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -2.2
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "RELY",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1880864/0001880864-26-000030.txt",
    "price_at_trade": 22.32,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -2.2
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "RELY",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1782170/0001880864-26-000030.txt",
    "price_at_trade": 21.55,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 1.4
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.0
   },
   {
    "ticker": "RELY",
@@ -168,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1880864/0001880864-26-000030.txt",
    "price_at_trade": 21.55,
-   "price_now": 21.84,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 1.4
+   "price_now": 22.4,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.0
   }
  ],
  "trump_trades": [],

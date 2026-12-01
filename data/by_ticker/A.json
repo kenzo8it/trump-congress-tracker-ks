@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "A",
  "company": {
   "name": "AGILENT TECHNOLOGIES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Laboratory Analytical Instruments",
   "sector": "Technology"
  },
- "price_now": 180.05,
- "price_date": "2026-11-27",
+ "price_now": 181.25,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 124.75,
-   "price_now": 180.05,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 44.3,
+   "price_now": 181.25,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 45.3,
    "days_to_disclose": 316,
    "late_filing": true
   },
@@ -76,9 +76,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 124.75,
-   "price_now": 180.05,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 44.3,
+   "price_now": 181.25,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 45.3,
    "days_to_disclose": 316,
    "late_filing": true
   }
@@ -95,15 +95,54 @@
    "ticker": "A",
    "est_shares": 64.1,
    "avg_price": 124.75,
-   "price_now": 180.05,
-   "est_position_value": 11547,
-   "total_return_pct": 44.3,
-   "total_return_usd": 3547,
+   "price_now": 181.25,
+   "est_position_value": 11624,
+   "total_return_pct": 45.3,
+   "total_return_usd": 3623,
    "first_buy": "2025-09-23",
    "last_trade": "2025-09-23"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "A",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "owner_name": "KIRKWOOD JONAH PREVOST",
+   "owner_title": "Senior Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 7992.0,
+   "price": 181.5,
+   "value": 1450548.0,
+   "shares_after": 12500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090872/0001090872-26-000087.txt",
+   "price_at_trade": 178.44,
+   "price_now": 181.25,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.6
+  },
+  {
+   "ticker": "A",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "owner_name": "KIRKWOOD JONAH PREVOST",
+   "owner_title": "Senior Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 7992.0,
+   "price": 181.5,
+   "value": 1450548.0,
+   "shares_after": 12500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2045649/0001090872-26-000087.txt",
+   "price_at_trade": 178.44,
+   "price_now": 181.25,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 1.6
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

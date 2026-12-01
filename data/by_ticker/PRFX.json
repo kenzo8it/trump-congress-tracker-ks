@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "PRFX",
  "company": {
   "name": "PRF Technologies Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 0.96,
- "price_date": "2026-11-27",
+ "price_now": 0.97,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 40000.0,
+   "price": 1.04,
+   "value": 41600.0,
+   "shares_after": 100000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1284386/0001178913-26-005429.txt",
+   "price_at_trade": 0.97,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-11-30",
+   "shares": 40000.0,
+   "price": 1.04,
+   "value": 41600.0,
+   "shares_after": 100000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005429.txt",
+   "price_at_trade": 0.97,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 30000.0,
+   "price": 0.8,
+   "value": 24000.0,
+   "shares_after": 60000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1284386/0001178913-26-005429.txt",
+   "price_at_trade": 0.9,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.6
+  },
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 30000.0,
+   "price": 0.8,
+   "value": 24000.0,
+   "shares_after": 60000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005429.txt",
+   "price_at_trade": 0.9,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.6
+  },
   {
    "ticker": "PRFX",
    "company_name": "PRF Technologies Ltd.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.9,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 5.9
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.6
   },
   {
    "ticker": "PRFX",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.9,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 5.9
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 7.6
   },
   {
    "ticker": "PRFX",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.71,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 34.8
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 37.0
   },
   {
    "ticker": "PRFX",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005398.txt",
    "price_at_trade": 0.71,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 34.8
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 37.0
   },
   {
    "ticker": "PRFX",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.71,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 34.8
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 37.0
   },
   {
    "ticker": "PRFX",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2115269/0001178913-26-005398.txt",
    "price_at_trade": 0.71,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 34.8
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 37.0
   },
   {
    "ticker": "PRFX",
@@ -149,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.78,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 22.2
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 24.3
   },
   {
    "ticker": "PRFX",
@@ -168,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.78,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 22.2
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 24.3
   },
   {
    "ticker": "PRFX",
@@ -187,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.79,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.6
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 23.6
   },
   {
    "ticker": "PRFX",
@@ -206,9 +282,47 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.79,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.6
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 23.6
+  },
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-06",
+   "reported_date": "2026-11-30",
+   "shares": 30000.0,
+   "price": 0.89,
+   "value": 26700.0,
+   "shares_after": 30000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1284386/0001178913-26-005429.txt",
+   "price_at_trade": 0.87,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 11.7
+  },
+  {
+   "ticker": "PRFX",
+   "company_name": "PRF Technologies Ltd.",
+   "owner_name": "GELLER EHUD",
+   "owner_title": "Director, Exec Chairman of the Board",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-06",
+   "reported_date": "2026-11-30",
+   "shares": 30000.0,
+   "price": 0.89,
+   "value": 26700.0,
+   "shares_after": 30000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005429.txt",
+   "price_at_trade": 0.87,
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 11.7
   },
   {
    "ticker": "PRFX",
@@ -225,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.76,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 26.1
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 28.2
   },
   {
    "ticker": "PRFX",
@@ -244,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.76,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 26.1
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 28.2
   },
   {
    "ticker": "PRFX",
@@ -263,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005397.txt",
    "price_at_trade": 0.76,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 25.1
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.2
   },
   {
    "ticker": "PRFX",
@@ -282,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114591/0001178913-26-005397.txt",
    "price_at_trade": 0.76,
-   "price_now": 0.96,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 25.1
+   "price_now": 0.97,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.2
   }
  ],
  "trump_trades": [],

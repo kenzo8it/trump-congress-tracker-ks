@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "ACON",
  "company": {
   "name": "Aclarion, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Medical Laboratories",
   "sector": "Healthcare"
  },
- "price_now": 1.48,
- "price_date": "2026-11-27",
+ "price_now": 1.7,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ACON",
+   "company_name": "Aclarion, Inc.",
+   "owner_name": "Ness Brent",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 5014.0,
+   "price": 1.49,
+   "value": 7470.86,
+   "shares_after": 116548.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1635077/0001683168-26-009170.txt",
+   "price_at_trade": 1.5,
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 13.3
+  },
+  {
+   "ticker": "ACON",
+   "company_name": "Aclarion, Inc.",
+   "owner_name": "Ness Brent",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 5014.0,
+   "price": 1.49,
+   "value": 7470.86,
+   "shares_after": 116548.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903562/0001683168-26-009170.txt",
+   "price_at_trade": 1.5,
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 13.3
+  },
   {
    "ticker": "ACON",
    "company_name": "Aclarion, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1252905/0001683168-26-009023.txt",
    "price_at_trade": 1.22,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.1
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 39.1
   },
   {
    "ticker": "ACON",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1310687/0001683168-26-009022.txt",
    "price_at_trade": 1.22,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.1
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 39.1
   },
   {
    "ticker": "ACON",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635077/0001683168-26-009022.txt",
    "price_at_trade": 1.22,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.1
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 39.1
   },
   {
    "ticker": "ACON",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635077/0001683168-26-009023.txt",
    "price_at_trade": 1.22,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 21.1
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 39.1
   },
   {
    "ticker": "ACON",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1252905/0001683168-26-008971.txt",
    "price_at_trade": 1.42,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.2
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 19.7
   },
   {
    "ticker": "ACON",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635077/0001683168-26-008971.txt",
    "price_at_trade": 1.42,
-   "price_now": 1.48,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.2
+   "price_now": 1.7,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 19.7
   }
  ],
  "trump_trades": [],

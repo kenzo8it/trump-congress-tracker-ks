@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "GNRC",
  "company": {
   "name": "GENERAC HOLDINGS INC.",
@@ -8,8 +8,8 @@
   "industry": "Motors & Generators",
   "sector": "Construction & Industrials"
  },
- "price_now": 219.17,
- "price_date": "2026-11-27",
+ "price_now": 219.48,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,15 +42,53 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 269.26,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -18.6,
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -18.5,
    "days_to_disclose": 175,
    "late_filing": true
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "GNRC",
+   "company_name": "GENERAC HOLDINGS INC.",
+   "owner_name": "Taffe Norman P",
+   "owner_title": "President Generac Home",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 150.0,
+   "price": 220.0,
+   "value": 33000.0,
+   "shares_after": 10676.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1338627/0001437749-26-038455.txt",
+   "price_at_trade": 219.17,
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.1
+  },
+  {
+   "ticker": "GNRC",
+   "company_name": "GENERAC HOLDINGS INC.",
+   "owner_name": "Taffe Norman P",
+   "owner_title": "President Generac Home",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 150.0,
+   "price": 220.0,
+   "value": 33000.0,
+   "shares_after": 10676.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-038455.txt",
+   "price_at_trade": 219.17,
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.1
+  },
   {
    "ticker": "GNRC",
    "company_name": "GENERAC HOLDINGS INC.",
@@ -66,9 +104,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1338627/0001437749-26-036155.txt",
    "price_at_trade": 188.75,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 16.1
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 16.3
   },
   {
    "ticker": "GNRC",
@@ -85,9 +123,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-036155.txt",
    "price_at_trade": 188.75,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 16.1
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 16.3
   },
   {
    "ticker": "GNRC",
@@ -104,9 +142,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1338627/0001437749-26-035598.txt",
    "price_at_trade": 172.33,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 27.2
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "GNRC",
@@ -123,9 +161,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1338627/0001437749-26-035598.txt",
    "price_at_trade": 172.33,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 27.2
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "GNRC",
@@ -142,9 +180,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-035598.txt",
    "price_at_trade": 172.33,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 27.2
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "GNRC",
@@ -161,9 +199,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-035598.txt",
    "price_at_trade": 172.33,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 27.2
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "GNRC",
@@ -180,9 +218,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-034927.txt",
    "price_at_trade": 209.28,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.7
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.9
   },
   {
    "ticker": "GNRC",
@@ -199,9 +237,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-034927.txt",
    "price_at_trade": 209.28,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.7
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.9
   },
   {
    "ticker": "GNRC",
@@ -218,9 +256,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1851000/0001437749-26-034927.txt",
    "price_at_trade": 209.28,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.7
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.9
   },
   {
    "ticker": "GNRC",
@@ -237,9 +275,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1851000/0001437749-26-034927.txt",
    "price_at_trade": 209.28,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 4.7
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 4.9
   },
   {
    "ticker": "GNRC",
@@ -256,9 +294,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1474735/0001437749-26-034651.txt",
    "price_at_trade": 202.04,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 8.5
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 8.6
   },
   {
    "ticker": "GNRC",
@@ -275,9 +313,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1483001/0001437749-26-034651.txt",
    "price_at_trade": 202.04,
-   "price_now": 219.17,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 8.5
+   "price_now": 219.48,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 8.6
   }
  ],
  "trump_trades": [],

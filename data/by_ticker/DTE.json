@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "DTE",
  "company": {
   "name": "DTE ENERGY CO",
@@ -8,8 +8,8 @@
   "industry": "Electric Services",
   "sector": "Energy & Utilities"
  },
- "price_now": 137.9,
- "price_date": "2026-11-27",
+ "price_now": 137.44,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "DTE",
+   "company_name": "DTE ENERGY CO",
+   "owner_name": "Muschong Lisa A.",
+   "owner_title": "VP, Corp Sec & Chief of Staff",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 500.0,
+   "price": 138.205,
+   "value": 69102.5,
+   "shares_after": 5733.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1491454/0000936340-26-000178.txt",
+   "price_at_trade": 137.76,
+   "price_now": 137.44,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.2
+  },
+  {
+   "ticker": "DTE",
+   "company_name": "DTE ENERGY CO",
+   "owner_name": "Muschong Lisa A.",
+   "owner_title": "VP, Corp Sec & Chief of Staff",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-25",
+   "reported_date": "2026-11-30",
+   "shares": 500.0,
+   "price": 138.205,
+   "value": 69102.5,
+   "shares_after": 5733.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936340/0000936340-26-000178.txt",
+   "price_at_trade": 137.76,
+   "price_now": 137.44,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.2
+  },
   {
    "ticker": "DTE",
    "company_name": "DTE ENERGY CO",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1863968/0000936340-26-000176.txt",
    "price_at_trade": 137.14,
-   "price_now": 137.9,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 0.6
+   "price_now": 137.44,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.2
   },
   {
    "ticker": "DTE",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/936340/0000936340-26-000176.txt",
    "price_at_trade": 137.14,
-   "price_now": 137.9,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": 0.6
+   "price_now": 137.44,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": 0.2
   }
  ],
  "trump_trades": [],

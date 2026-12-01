@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:43+00:00",
+ "updated": "2026-12-01T11:11+00:00",
  "ticker": "FUNC",
  "company": {
   "name": "FIRST UNITED CORP/MD/",
@@ -8,8 +8,8 @@
   "industry": "National Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 45.19,
- "price_date": "2026-11-27",
+ "price_now": 44.79,
+ "price_date": "2026-11-30",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FUNC",
+   "company_name": "FIRST UNITED CORP/MD/",
+   "owner_name": "Sturm Tonya K.",
+   "owner_title": "EVP & CFO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 696.8905,
+   "price": 44.1741,
+   "value": 30784.51,
+   "shares_after": 11204.0658,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1644053/0001014100-26-000034.txt",
+   "price_at_trade": 45.19,
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.9
+  },
+  {
+   "ticker": "FUNC",
+   "company_name": "FIRST UNITED CORP/MD/",
+   "owner_name": "Sturm Tonya K.",
+   "owner_title": "EVP & CFO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-11-30",
+   "shares": 696.8905,
+   "price": 44.1741,
+   "value": 30784.51,
+   "shares_after": 11204.0658,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000034.txt",
+   "price_at_trade": 45.19,
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -0.9
+  },
   {
    "ticker": "FUNC",
    "company_name": "FIRST UNITED CORP/MD/",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2158053/0001014100-26-000033.txt",
    "price_at_trade": 46.07,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -1.9
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "FUNC",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000033.txt",
    "price_at_trade": 46.07,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -1.9
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "FUNC",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1208044/0001014100-26-000030.txt",
    "price_at_trade": 45.86,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -1.5
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.3
   },
   {
    "ticker": "FUNC",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000030.txt",
    "price_at_trade": 45.86,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -1.5
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -2.3
   },
   {
    "ticker": "FUNC",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1354841/0001014100-26-000032.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "FUNC",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1609298/0001014100-26-000029.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "FUNC",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1644053/0001014100-26-000031.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "FUNC",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000029.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "FUNC",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000031.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "FUNC",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/763907/0001014100-26-000032.txt",
    "price_at_trade": 46.62,
-   "price_now": 45.19,
-   "price_now_date": "2026-11-27",
-   "total_return_pct": -3.1
+   "price_now": 44.79,
+   "price_now_date": "2026-11-30",
+   "total_return_pct": -3.9
   }
  ],
  "trump_trades": [],
