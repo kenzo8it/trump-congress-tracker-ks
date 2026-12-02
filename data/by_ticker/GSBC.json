@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "GSBC",
  "company": {
   "name": "GREAT SOUTHERN BANCORP, INC.",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 77.42,
- "price_date": "2026-11-30",
+ "price_now": 76.86,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "GSBC",
+   "company_name": "GREAT SOUTHERN BANCORP, INC.",
+   "owner_name": "Maples Mark A",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 1200.0,
+   "price": 77.67,
+   "value": 93204.0,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1868939/0001214659-26-014915.txt",
+   "price_at_trade": 77.42,
+   "price_now": 76.86,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
+  },
+  {
+   "ticker": "GSBC",
+   "company_name": "GREAT SOUTHERN BANCORP, INC.",
+   "owner_name": "Maples Mark A",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 1200.0,
+   "price": 77.67,
+   "value": 93204.0,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/854560/0001214659-26-014915.txt",
+   "price_at_trade": 77.42,
+   "price_now": 76.86,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
+  },
   {
    "ticker": "GSBC",
    "company_name": "GREAT SOUTHERN BANCORP, INC.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1044043/0001214659-26-014737.txt",
    "price_at_trade": 78.52,
-   "price_now": 77.42,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -1.4
+   "price_now": 76.86,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "GSBC",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/854560/0001214659-26-014737.txt",
    "price_at_trade": 78.52,
-   "price_now": 77.42,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -1.4
+   "price_now": 76.86,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.1
   }
  ],
  "trump_trades": [],

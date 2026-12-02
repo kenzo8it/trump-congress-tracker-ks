@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "WWD",
  "company": {
   "name": "Woodward, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Electrical Industrial Apparatus",
   "sector": "Construction & Industrials"
  },
- "price_now": 354.23,
- "price_date": "2026-11-30",
+ "price_now": 367.53,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "WWD",
+   "company_name": "Woodward, Inc.",
+   "owner_name": "Cromwell Thomas G",
+   "owner_title": "EVP and COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 2915.0,
+   "price": 360.0,
+   "value": 1049400.0,
+   "shares_after": 19815.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/108312/0001193125-26-483992.txt",
+   "price_at_trade": 366.65,
+   "price_now": 367.53,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.2
+  },
+  {
+   "ticker": "WWD",
+   "company_name": "Woodward, Inc.",
+   "owner_name": "Cromwell Thomas G",
+   "owner_title": "EVP and COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 2915.0,
+   "price": 360.0,
+   "value": 1049400.0,
+   "shares_after": 19815.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1454930/0001193125-26-483992.txt",
+   "price_at_trade": 366.65,
+   "price_now": 367.53,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.2
+  },
   {
    "ticker": "WWD",
    "company_name": "Woodward, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/108312/0001193125-26-477738.txt",
    "price_at_trade": 349.11,
-   "price_now": 354.23,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.5
+   "price_now": 367.53,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.3
   },
   {
    "ticker": "WWD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1857038/0001193125-26-477738.txt",
    "price_at_trade": 349.11,
-   "price_now": 354.23,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.5
+   "price_now": 367.53,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.3
   }
  ],
  "trump_trades": [],

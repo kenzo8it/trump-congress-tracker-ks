@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "WD",
  "company": {
   "name": "Walker & Dunlop, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 42.96,
- "price_date": "2026-11-30",
+ "price_now": 43.06,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "WD",
+   "company_name": "Walker & Dunlop, Inc.",
+   "owner_name": "THEOBALD STEPHEN P",
+   "owner_title": "EVP & Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 8344.0,
+   "price": 43.5689,
+   "value": 363538.9,
+   "shares_after": 81551.137,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1497770/0001104659-26-133491.txt",
+   "price_at_trade": 42.96,
+   "price_now": 43.06,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.2
+  },
+  {
+   "ticker": "WD",
+   "company_name": "Walker & Dunlop, Inc.",
+   "owner_name": "THEOBALD STEPHEN P",
+   "owner_title": "EVP & Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 8344.0,
+   "price": 43.5689,
+   "value": 363538.9,
+   "shares_after": 81551.137,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1507723/0001104659-26-133491.txt",
+   "price_at_trade": 42.96,
+   "price_now": 43.06,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.2
+  },
   {
    "ticker": "WD",
    "company_name": "Walker & Dunlop, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1497770/0001104659-26-125243.txt",
    "price_at_trade": 40.79,
-   "price_now": 42.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 5.3
+   "price_now": 43.06,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "WD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2026205/0001104659-26-125243.txt",
    "price_at_trade": 40.79,
-   "price_now": 42.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 5.3
+   "price_now": 43.06,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.6
   }
  ],
  "trump_trades": [],

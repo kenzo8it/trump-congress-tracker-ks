@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "BLKB",
  "company": {
   "name": "BLACKBAUD INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 52.29,
- "price_date": "2026-11-30",
+ "price_now": 52.56,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BLKB",
+   "company_name": "BLACKBAUD INC",
+   "owner_name": "CLEARLAKE CAPITAL GROUP, L.P.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 8000000.0,
+   "price": 51.77,
+   "value": 414160000.0,
+   "shares_after": 1751837.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1280058/0000905148-26-005194.txt",
+   "price_at_trade": 51.83,
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.4
+  },
+  {
+   "ticker": "BLKB",
+   "company_name": "BLACKBAUD INC",
+   "owner_name": "CLEARLAKE CAPITAL GROUP, L.P.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 8000000.0,
+   "price": 51.77,
+   "value": 414160000.0,
+   "shares_after": 1751837.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1323912/0000905148-26-005194.txt",
+   "price_at_trade": 51.83,
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.4
+  },
+  {
+   "ticker": "BLKB",
+   "company_name": "BLACKBAUD INC",
+   "owner_name": "CLEARLAKE CAPITAL GROUP, L.P.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 8000000.0,
+   "price": 51.77,
+   "value": 414160000.0,
+   "shares_after": 1751837.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1409564/0000905148-26-005194.txt",
+   "price_at_trade": 51.83,
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.4
+  },
+  {
+   "ticker": "BLKB",
+   "company_name": "BLACKBAUD INC",
+   "owner_name": "CLEARLAKE CAPITAL GROUP, L.P.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 8000000.0,
+   "price": 51.77,
+   "value": 414160000.0,
+   "shares_after": 1751837.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1688282/0000905148-26-005194.txt",
+   "price_at_trade": 51.83,
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.4
+  },
   {
    "ticker": "BLKB",
    "company_name": "BLACKBAUD INC",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1280058/0001524788-26-000012.txt",
    "price_at_trade": 53.56,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -2.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "BLKB",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1524788/0001524788-26-000012.txt",
    "price_at_trade": 53.56,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -2.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "BLKB",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1280058/0001292592-26-000004.txt",
    "price_at_trade": 54.12,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -3.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.9
   },
   {
    "ticker": "BLKB",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1280058/0001292592-26-000004.txt",
    "price_at_trade": 54.12,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -3.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.9
   },
   {
    "ticker": "BLKB",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1292592/0001292592-26-000004.txt",
    "price_at_trade": 54.12,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -3.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.9
   },
   {
    "ticker": "BLKB",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1292592/0001292592-26-000004.txt",
    "price_at_trade": 54.12,
-   "price_now": 52.29,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -3.4
+   "price_now": 52.56,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.9
   }
  ],
  "trump_trades": [],

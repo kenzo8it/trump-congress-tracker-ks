@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "VIAV",
  "company": {
   "name": "VIAVI SOLUTIONS INC.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 30.44,
- "price_date": "2026-11-30",
+ "price_now": 32.02,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 43.02,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -29.2,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -25.6,
    "days_to_disclose": 45,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 52.49,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -42.0,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -39.0,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 34.64,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -12.1,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -7.6,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -132,9 +132,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 29.24,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.1,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 9.5,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -162,15 +162,53 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 16.93,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 79.8,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 89.1,
    "days_to_disclose": 32,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "VIAV",
+   "company_name": "VIAVI SOLUTIONS INC.",
+   "owner_name": "Petrucci Anthony Michael",
+   "owner_title": "SVP, Chief Operations Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 11000.0,
+   "price": 32.0,
+   "value": 352000.0,
+   "shares_after": 24149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2069810/0000912093-26-000118.txt",
+   "price_at_trade": 32.71,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.1
+  },
+  {
+   "ticker": "VIAV",
+   "company_name": "VIAVI SOLUTIONS INC.",
+   "owner_name": "Petrucci Anthony Michael",
+   "owner_title": "SVP, Chief Operations Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 11000.0,
+   "price": 32.0,
+   "value": 352000.0,
+   "shares_after": 24149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/912093/0000912093-26-000118.txt",
+   "price_at_trade": 32.71,
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.1
+  },
   {
    "ticker": "VIAV",
    "company_name": "VIAVI SOLUTIONS INC.",
@@ -186,9 +224,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1619901/0000912093-26-000098.txt",
    "price_at_trade": 32.54,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.5
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "VIAV",
@@ -205,9 +243,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/912093/0000912093-26-000098.txt",
    "price_at_trade": 32.54,
-   "price_now": 30.44,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.5
+   "price_now": 32.02,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.6
   }
  ],
  "trump_trades": [],

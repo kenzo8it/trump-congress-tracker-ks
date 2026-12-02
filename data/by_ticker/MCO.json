@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "MCO",
  "company": {
   "name": "MOODYS CORP /DE/",
@@ -8,8 +8,8 @@
   "industry": "Services-Consumer Credit Reporting, Collection Agencies",
   "sector": "Retail & Consumer"
  },
- "price_now": 482.68,
- "price_date": "2026-11-30",
+ "price_now": 486.81,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,38 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Moody's Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "MCO",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "MOODYS CORP /DE/",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 504.57,
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.5,
+   "days_to_disclose": 25,
+   "late_filing": false
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +66,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1059556/0001481153-26-000020.txt",
    "price_at_trade": 509.96,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -5.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.5
   },
   {
    "ticker": "MCO",
@@ -54,9 +85,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1481153/0001481153-26-000020.txt",
    "price_at_trade": 509.96,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -5.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.5
   },
   {
    "ticker": "MCO",
@@ -73,9 +104,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1059556/0002062050-26-000013.txt",
    "price_at_trade": 514.22,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.1
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "MCO",
@@ -92,9 +123,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2062050/0002062050-26-000013.txt",
    "price_at_trade": 514.22,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.1
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "MCO",
@@ -111,9 +142,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1059556/0001791243-26-000017.txt",
    "price_at_trade": 527.19,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "MCO",
@@ -130,9 +161,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1791243/0001791243-26-000017.txt",
    "price_at_trade": 527.19,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "MCO",
@@ -149,9 +180,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1059556/0001791243-26-000014.txt",
    "price_at_trade": 504.92,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "MCO",
@@ -168,9 +199,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1059556/0002062050-26-000011.txt",
    "price_at_trade": 504.92,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "MCO",
@@ -187,9 +218,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1791243/0001791243-26-000014.txt",
    "price_at_trade": 504.92,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "MCO",
@@ -206,9 +237,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2062050/0002062050-26-000011.txt",
    "price_at_trade": 504.92,
-   "price_now": 482.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 486.81,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   }
  ],
  "trump_trades": [],

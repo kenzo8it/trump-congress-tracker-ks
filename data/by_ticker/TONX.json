@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "TONX",
  "company": {
   "name": "TON Strategy Co",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 2.24,
- "price_date": "2026-11-30",
+ "price_now": 2.6,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "TONX",
+   "company_name": "TON Strategy Co",
+   "owner_name": "Marbach Mary",
+   "owner_title": "General Counsel/Corp Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-29",
+   "reported_date": "2026-12-01",
+   "shares": 1728.0,
+   "price": 2.39,
+   "value": 4129.92,
+   "shares_after": 284357.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1486867/0001493152-26-054840.txt",
+   "price_at_trade": 2.39,
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.6
+  },
+  {
+   "ticker": "TONX",
+   "company_name": "TON Strategy Co",
+   "owner_name": "Marbach Mary",
+   "owner_title": "General Counsel/Corp Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-29",
+   "reported_date": "2026-12-01",
+   "shares": 1728.0,
+   "price": 2.39,
+   "value": 4129.92,
+   "shares_after": 284357.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-054840.txt",
+   "price_at_trade": 2.39,
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.6
+  },
   {
    "ticker": "TONX",
    "company_name": "TON Strategy Co",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-050952.txt",
    "price_at_trade": 2.95,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -24.1
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -12.0
   },
   {
    "ticker": "TONX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2080387/0001493152-26-050952.txt",
    "price_at_trade": 2.95,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -24.1
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -12.0
   },
   {
    "ticker": "TONX",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1486867/0001493152-26-049988.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1486867/0001493152-26-049988.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-049986.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-049986.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-049988.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1566610/0001493152-26-049988.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2080387/0001493152-26-049986.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "TONX",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2080387/0001493152-26-049986.txt",
    "price_at_trade": 2.86,
-   "price_now": 2.24,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.7
+   "price_now": 2.6,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.3
   }
  ],
  "trump_trades": [],

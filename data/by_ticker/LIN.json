@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "LIN",
  "company": {
   "name": "LINDE PLC",
@@ -8,8 +8,8 @@
   "industry": "Industrial Inorganic Chemicals",
   "sector": "Materials & Mining"
  },
- "price_now": 530.34,
- "price_date": "2026-11-30",
+ "price_now": 521.04,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Linde plc - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "LIN",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "LINDE PLC",
+   "sector": "Materials & Mining",
+   "committee_overlap": [],
+   "price_at_trade": 515.25,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.1,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Kevin Hern",
@@ -42,9 +72,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 458.48,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.7,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 13.6,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 485.85,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 9.2,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.2,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 487.97,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 8.7,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.8,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 490.84,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 8.0,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.2,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -162,9 +192,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 492.31,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.7,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.8,
    "days_to_disclose": 18,
    "late_filing": false
   },
@@ -192,9 +222,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 480.55,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 10.4,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.4,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -222,9 +252,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 439.75,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 20.6,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 18.5,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -252,9 +282,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 417.32,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 27.1,
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 24.9,
    "days_to_disclose": 24,
    "late_filing": false
   }
@@ -269,10 +299,10 @@
    "ticker": "LIN",
    "est_shares": 37.4,
    "avg_price": 428.24,
-   "price_now": 530.34,
-   "est_position_value": 19816,
-   "total_return_pct": 23.8,
-   "total_return_usd": 3815,
+   "price_now": 521.04,
+   "est_position_value": 19468,
+   "total_return_pct": 21.7,
+   "total_return_usd": 3467,
    "first_buy": "2025-12-19",
    "last_trade": "2026-01-09"
   },
@@ -285,10 +315,10 @@
    "ticker": "LIN",
    "est_shares": 49.2,
    "avg_price": 487.84,
-   "price_now": 530.34,
-   "est_position_value": 26092,
-   "total_return_pct": 8.7,
-   "total_return_usd": 2091,
+   "price_now": 521.04,
+   "est_position_value": 25635,
+   "total_return_pct": 6.8,
+   "total_return_usd": 1633,
    "first_buy": "2026-02-18",
    "last_trade": "2026-08-10"
   }
@@ -309,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1441755/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -328,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1441755/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -347,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1441755/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -366,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1441755/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -385,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -404,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -423,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -442,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/0001628280-26-071528.txt",
    "price_at_trade": 524.74,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.1
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "LIN",
@@ -461,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1629436/0001628280-26-069910.txt",
    "price_at_trade": 519.72,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.0
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "LIN",
@@ -480,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/0001628280-26-069910.txt",
    "price_at_trade": 519.72,
-   "price_now": 530.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.0
+   "price_now": 521.04,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
   }
  ],
  "trump_trades": [],

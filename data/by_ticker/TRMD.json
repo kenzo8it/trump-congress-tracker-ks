@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "TRMD",
  "company": {
   "name": "TORM plc",
@@ -8,8 +8,8 @@
   "industry": "Deep Sea Foreign Transportation of  Freight",
   "sector": "Transport & Autos"
  },
- "price_now": 35.07,
- "price_date": "2026-11-30",
+ "price_now": 35.59,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "TRMD",
+   "company_name": "TORM plc",
+   "owner_name": "Smith Simon Mackenzie",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2891.0,
+   "price": 34.76,
+   "value": 100491.16,
+   "shares_after": 2891.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1655891/0000919574-26-008320.txt",
+   "price_at_trade": 35.07,
+   "price_now": 35.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "TRMD",
+   "company_name": "TORM plc",
+   "owner_name": "Smith Simon Mackenzie",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2891.0,
+   "price": 34.76,
+   "value": 100491.16,
+   "shares_after": 2891.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2117832/0000919574-26-008320.txt",
+   "price_at_trade": 35.07,
+   "price_now": 35.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.5
+  },
   {
    "ticker": "TRMD",
    "company_name": "TORM plc",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1655891/0000919574-26-008282.txt",
    "price_at_trade": 31.9,
-   "price_now": 35.07,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 9.9
+   "price_now": 35.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 11.6
   },
   {
    "ticker": "TRMD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2126676/0000919574-26-008282.txt",
    "price_at_trade": 31.9,
-   "price_now": 35.07,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 9.9
+   "price_now": 35.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 11.6
   }
  ],
  "trump_trades": [],

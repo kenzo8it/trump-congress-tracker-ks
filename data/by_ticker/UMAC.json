@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "UMAC",
  "company": {
   "name": "Unusual Machines, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Radio & Tv Broadcasting & Communications Equipment",
   "sector": "Technology"
  },
- "price_now": 9.98,
- "price_date": "2026-11-30",
+ "price_now": 12.51,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "UMAC",
+   "company_name": "Unusual Machines, Inc.",
+   "owner_name": "Evans Allan Thomas",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 100000.0,
+   "price": 9.9159,
+   "value": 991590.0,
+   "shares_after": 265491.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1840143/0001683168-26-009210.txt",
+   "price_at_trade": 9.98,
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 25.4
+  },
+  {
+   "ticker": "UMAC",
+   "company_name": "Unusual Machines, Inc.",
+   "owner_name": "Evans Allan Thomas",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 100000.0,
+   "price": 9.9159,
+   "value": 991590.0,
+   "shares_after": 265491.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1956955/0001683168-26-009210.txt",
+   "price_at_trade": 9.98,
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 25.4
+  },
   {
    "ticker": "UMAC",
    "company_name": "Unusual Machines, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956955/0001683168-26-009060.txt",
    "price_at_trade": 8.64,
-   "price_now": 9.98,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.5
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 44.8
   },
   {
    "ticker": "UMAC",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956955/0001683168-26-009062.txt",
    "price_at_trade": 8.64,
-   "price_now": 9.98,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.5
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 44.8
   },
   {
    "ticker": "UMAC",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2014748/0001683168-26-009060.txt",
    "price_at_trade": 8.64,
-   "price_now": 9.98,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.5
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 44.8
   },
   {
    "ticker": "UMAC",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2102087/0001683168-26-009062.txt",
    "price_at_trade": 8.64,
-   "price_now": 9.98,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.5
+   "price_now": 12.51,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 44.8
   }
  ],
  "trump_trades": [],

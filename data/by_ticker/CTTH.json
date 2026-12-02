@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "CTTH",
  "company": {
   "name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 0.06,
- "price_date": "2026-11-30",
+ "price_now": 0.07,
+ "price_date": "2026-12-01",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,25 @@
    "owner_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
    "owner_title": "Director, CEO",
    "trade_type": "BUY",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 3000.0,
+   "price": 0.054,
+   "value": 162.0,
+   "shares_after": 9465386.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1035422/0001035422-26-000022.txt",
+   "price_at_trade": 0.07,
+   "price_now": 0.07,
+   "price_now_date": "2026-12-01",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "CTTH",
+   "company_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+   "owner_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+   "owner_title": "Director, CEO",
+   "trade_type": "BUY",
    "traded_date": "2026-11-24",
    "reported_date": "2026-11-24",
    "shares": 8350.0,
@@ -35,9 +54,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035422/0001035422-26-000021.txt",
    "price_at_trade": 0.05,
-   "price_now": 0.06,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 3.4
+   "price_now": 0.07,
+   "price_now_date": "2026-12-01",
+   "total_return_pct": 37.0
   },
   {
    "ticker": "CTTH",
@@ -54,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035422/0001035422-26-000020.txt",
    "price_at_trade": 0.06,
-   "price_now": 0.06,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.1
+   "price_now": 0.07,
+   "price_now_date": "2026-12-01",
+   "total_return_pct": 32.4
   },
   {
    "ticker": "CTTH",
@@ -73,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035422/0001035422-26-000019.txt",
    "price_at_trade": 0.06,
-   "price_now": 0.06,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.0
+   "price_now": 0.07,
+   "price_now_date": "2026-12-01",
+   "total_return_pct": 32.6
   }
  ],
  "trump_trades": [],

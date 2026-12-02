@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "ARMK",
  "company": {
   "name": "Aramark",
@@ -8,8 +8,8 @@
   "industry": "Retail-Eating  Places",
   "sector": "Retail & Consumer"
  },
- "price_now": 58.09,
- "price_date": "2026-11-30",
+ "price_now": 59.44,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Aramark Common Stock",
+   "asset_type": "ST",
+   "ticker": "ARMK",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "Aramark",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 52.54,
+   "price_now": 59.44,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 13.1,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -44,9 +74,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 37.03,
-   "price_now": 58.09,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 56.9,
+   "price_now": 59.44,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 60.5,
    "days_to_disclose": 33,
    "late_filing": false
   }
@@ -63,10 +93,10 @@
    "ticker": "ARMK",
    "est_shares": 216.1,
    "avg_price": 37.03,
-   "price_now": 58.09,
-   "est_position_value": 12551,
-   "total_return_pct": 56.9,
-   "total_return_usd": 4550,
+   "price_now": 59.44,
+   "est_position_value": 12842,
+   "total_return_pct": 60.5,
+   "total_return_usd": 4842,
    "first_buy": "2025-12-10",
    "last_trade": "2025-12-10"
   }
@@ -87,9 +117,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1584509/0001875451-26-000012.txt",
    "price_at_trade": 56.75,
-   "price_now": 58.09,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.4
+   "price_now": 59.44,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "ARMK",
@@ -106,9 +136,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1875451/0001875451-26-000012.txt",
    "price_at_trade": 56.75,
-   "price_now": 58.09,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.4
+   "price_now": 59.44,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.7
   }
  ],
  "trump_trades": [],

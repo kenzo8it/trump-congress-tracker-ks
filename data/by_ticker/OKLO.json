@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "OKLO",
  "company": {
   "name": "Oklo Inc.",
@@ -8,8 +8,8 @@
   "industry": "Electric Services",
   "sector": "Energy & Utilities"
  },
- "price_now": 21.64,
- "price_date": "2026-11-30",
+ "price_now": 22.77,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,196 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Goodwin William Carroll Murphy",
+   "owner_title": "Chief Strategy Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 387.0,
+   "price": 21.0138,
+   "value": 8132.34,
+   "shares_after": 56454.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002080717-26-000017.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Hanson John",
+   "owner_title": "Chief of Staff",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 362.0,
+   "price": 21.0138,
+   "value": 7607.0,
+   "shares_after": 362041.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146828-26-000016.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Renner Alexandra",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2172.0,
+   "price": 21.0138,
+   "value": 45641.97,
+   "shares_after": 598450.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002147680-26-000022.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Webster Ryan",
+   "owner_title": "VP of Fuel Fabrication",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 146.0,
+   "price": 21.0138,
+   "value": 3068.01,
+   "shares_after": 221.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002163354-26-000006.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Petit de Mange Edward",
+   "owner_title": "VP of Recycling",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 305.0,
+   "price": 21.0138,
+   "value": 6409.21,
+   "shares_after": 62258.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002164059-26-000004.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Goodwin William Carroll Murphy",
+   "owner_title": "Chief Strategy Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 387.0,
+   "price": 21.0138,
+   "value": 8132.34,
+   "shares_after": 56454.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2080717/0002080717-26-000017.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Hanson John",
+   "owner_title": "Chief of Staff",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 362.0,
+   "price": 21.0138,
+   "value": 7607.0,
+   "shares_after": 362041.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2146828/0002146828-26-000016.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Renner Alexandra",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2172.0,
+   "price": 21.0138,
+   "value": 45641.97,
+   "shares_after": 598450.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2147680/0002147680-26-000022.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Webster Ryan",
+   "owner_title": "VP of Fuel Fabrication",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 146.0,
+   "price": 21.0138,
+   "value": 3068.01,
+   "shares_after": 221.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2163354/0002163354-26-000006.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
+  {
+   "ticker": "OKLO",
+   "company_name": "Oklo Inc.",
+   "owner_name": "Petit de Mange Edward",
+   "owner_title": "VP of Recycling",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 305.0,
+   "price": 21.0138,
+   "value": 6409.21,
+   "shares_after": 62258.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2164059/0002164059-26-000004.txt",
+   "price_at_trade": 21.64,
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 5.2
+  },
   {
    "ticker": "OKLO",
    "company_name": "Oklo Inc.",
@@ -35,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146790-26-000033.txt",
    "price_at_trade": 20.84,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 3.8
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 9.3
   },
   {
    "ticker": "OKLO",
@@ -54,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2146790/0002146790-26-000033.txt",
    "price_at_trade": 20.84,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 3.8
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 9.3
   },
   {
    "ticker": "OKLO",
@@ -73,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146790-26-000031.txt",
    "price_at_trade": 21.8,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "OKLO",
@@ -92,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2146790/0002146790-26-000031.txt",
    "price_at_trade": 21.8,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "OKLO",
@@ -111,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146790-26-000029.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -130,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146828-26-000014.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -149,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002147680-26-000018.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -168,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2146790/0002146790-26-000029.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -187,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2146828/0002146828-26-000014.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -206,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2147680/0002147680-26-000018.txt",
    "price_at_trade": 23.03,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "OKLO",
@@ -225,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146790-26-000029.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -244,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002163354-26-000004.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -263,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002163354-26-000004.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -282,9 +472,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2146790/0002146790-26-000029.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -301,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2163354/0002163354-26-000004.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -320,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2163354/0002163354-26-000004.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -339,9 +529,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002080717-26-000015.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -358,9 +548,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2080717/0002080717-26-000015.txt",
    "price_at_trade": 23.92,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -9.5
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "OKLO",
@@ -377,9 +567,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0001855623-26-000022.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -396,9 +586,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -415,9 +605,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -434,9 +624,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -453,9 +643,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -472,9 +662,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -491,9 +681,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -510,9 +700,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -529,9 +719,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -548,9 +738,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -567,9 +757,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -586,9 +776,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -605,9 +795,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -624,9 +814,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1855623/0001855623-26-000022.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -643,9 +833,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -662,9 +852,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -681,9 +871,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -700,9 +890,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -719,9 +909,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -738,9 +928,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021433/0002021433-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -757,9 +947,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -776,9 +966,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -795,9 +985,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -814,9 +1004,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -833,9 +1023,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "OKLO",
@@ -852,85 +1042,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021786/0002021786-26-000023.txt",
    "price_at_trade": 23.52,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.0
-  },
-  {
-   "ticker": "OKLO",
-   "company_name": "Oklo Inc.",
-   "owner_name": "Hanson John",
-   "owner_title": "Chief of Staff",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 1034.0,
-   "price": 26.7081,
-   "value": 27616.18,
-   "shares_after": 361277.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002146828-26-000012.txt",
-   "price_at_trade": 26.81,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -19.3
-  },
-  {
-   "ticker": "OKLO",
-   "company_name": "Oklo Inc.",
-   "owner_name": "Renner Alexandra",
-   "owner_title": "Chief Product Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 1068.0,
-   "price": 26.7081,
-   "value": 28524.25,
-   "shares_after": 593750.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1849056/0002147680-26-000016.txt",
-   "price_at_trade": 26.81,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -19.3
-  },
-  {
-   "ticker": "OKLO",
-   "company_name": "Oklo Inc.",
-   "owner_name": "Hanson John",
-   "owner_title": "Chief of Staff",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 1034.0,
-   "price": 26.7081,
-   "value": 27616.18,
-   "shares_after": 361277.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2146828/0002146828-26-000012.txt",
-   "price_at_trade": 26.81,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -19.3
-  },
-  {
-   "ticker": "OKLO",
-   "company_name": "Oklo Inc.",
-   "owner_name": "Renner Alexandra",
-   "owner_title": "Chief Product Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 1068.0,
-   "price": 26.7081,
-   "value": 28524.25,
-   "shares_after": 593750.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2147680/0002147680-26-000016.txt",
-   "price_at_trade": 26.81,
-   "price_now": 21.64,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -19.3
+   "price_now": 22.77,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.2
   }
  ],
  "trump_trades": [],

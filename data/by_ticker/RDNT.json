@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "RDNT",
  "company": {
   "name": "RadNet, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Medical Laboratories",
   "sector": "Healthcare"
  },
- "price_now": 72.89,
- "price_date": "2026-11-30",
+ "price_now": 66.39,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RDNT",
+   "company_name": "RadNet, Inc.",
+   "owner_name": "Katz David Jeffrey",
+   "owner_title": "EVP and Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 13600.0,
+   "price": 73.59,
+   "value": 1000824.0,
+   "shares_after": 77266.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1803966/0001683168-26-009213.txt",
+   "price_at_trade": 72.89,
+   "price_now": 66.39,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -8.9
+  },
+  {
+   "ticker": "RDNT",
+   "company_name": "RadNet, Inc.",
+   "owner_name": "Katz David Jeffrey",
+   "owner_title": "EVP and Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 13600.0,
+   "price": 73.59,
+   "value": 1000824.0,
+   "shares_after": 77266.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/790526/0001683168-26-009213.txt",
+   "price_at_trade": 72.89,
+   "price_now": 66.39,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -8.9
+  },
   {
    "ticker": "RDNT",
    "company_name": "RadNet, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690084/0001683168-26-008638.txt",
    "price_at_trade": 78.08,
-   "price_now": 72.89,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.6
+   "price_now": 66.39,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -15.0
   },
   {
    "ticker": "RDNT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/790526/0001683168-26-008638.txt",
    "price_at_trade": 78.08,
-   "price_now": 72.89,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.6
+   "price_now": 66.39,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -15.0
   }
  ],
  "trump_trades": [],

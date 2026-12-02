@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "ACT",
  "company": {
   "name": "Enact Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Insurance Agents, Brokers & Service",
   "sector": "Financials"
  },
- "price_now": 44.1,
- "price_date": "2026-11-30",
+ "price_now": 44.4,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Genworth Holdings, Inc.",
    "owner_title": "10% owner",
    "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 980036.0,
+   "price": 46.1059,
+   "value": 45185441.81,
+   "shares_after": 107657454.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1572983/0001572983-26-000025.txt",
+   "price_at_trade": 44.1,
+   "price_now": 44.4,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.7
+  },
+  {
+   "ticker": "ACT",
+   "company_name": "Enact Holdings, Inc.",
+   "owner_name": "Genworth Holdings, Inc.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 980036.0,
+   "price": 46.1059,
+   "value": 45185441.81,
+   "shares_after": 107657454.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1823529/0001572983-26-000025.txt",
+   "price_at_trade": 44.1,
+   "price_now": 44.4,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.7
+  },
+  {
+   "ticker": "ACT",
+   "company_name": "Enact Holdings, Inc.",
+   "owner_name": "Genworth Holdings, Inc.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
    "traded_date": "2026-11-03",
    "reported_date": "2026-11-05",
    "shares": 990583.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1572983/0001572983-26-000023.txt",
    "price_at_trade": 47.25,
-   "price_now": 44.1,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.7
+   "price_now": 44.4,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -6.0
   },
   {
    "ticker": "ACT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1823529/0001572983-26-000023.txt",
    "price_at_trade": 47.25,
-   "price_now": 44.1,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.7
+   "price_now": 44.4,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -6.0
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "ISRG",
  "company": {
   "name": "INTUITIVE SURGICAL INC",
@@ -8,8 +8,8 @@
   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
   "sector": "Healthcare"
  },
- "price_now": 428.83,
- "price_date": "2026-11-30",
+ "price_now": 414.93,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Intuitive Surgical, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ISRG",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "INTUITIVE SURGICAL INC",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 452.8,
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -8.4,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Harriet M. Hageman",
@@ -42,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 382.29,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.2,
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.5,
    "days_to_disclose": 68,
    "late_filing": true
   },
@@ -72,9 +102,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 504.22,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -15.0,
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -17.7,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 555.92,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -22.9,
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -25.4,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 546.77,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -21.6,
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -24.1,
    "days_to_disclose": 27,
    "late_filing": false
   }
@@ -149,10 +179,10 @@
    "ticker": "ISRG",
    "est_shares": 44.9,
    "avg_price": 534.66,
-   "price_now": 428.83,
-   "est_position_value": 19251,
-   "total_return_pct": -19.8,
-   "total_return_usd": -4751,
+   "price_now": 414.93,
+   "est_position_value": 18627,
+   "total_return_pct": -22.4,
+   "total_return_usd": -5375,
    "first_buy": "2025-11-18",
    "last_trade": "2026-01-30"
   },
@@ -165,10 +195,10 @@
    "ticker": "ISRG",
    "est_shares": 20.9,
    "avg_price": 382.29,
-   "price_now": 428.83,
-   "est_position_value": 8974,
-   "total_return_pct": 12.2,
-   "total_return_usd": 974,
+   "price_now": 414.93,
+   "est_position_value": 8684,
+   "total_return_pct": 8.5,
+   "total_return_usd": 683,
    "first_buy": "2026-09-16",
    "last_trade": "2026-09-16"
   }
@@ -189,9 +219,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000041.txt",
    "price_at_trade": 399.05,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.5
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.0
   },
   {
    "ticker": "ISRG",
@@ -208,9 +238,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000041.txt",
    "price_at_trade": 399.05,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.5
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 4.0
   },
   {
    "ticker": "ISRG",
@@ -227,9 +257,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000041.txt",
    "price_at_trade": 407.24,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 5.3
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "ISRG",
@@ -246,9 +276,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000041.txt",
    "price_at_trade": 407.24,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 5.3
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "ISRG",
@@ -265,9 +295,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000039.txt",
    "price_at_trade": 420.95,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.9
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "ISRG",
@@ -284,9 +314,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000039.txt",
    "price_at_trade": 420.95,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.9
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "ISRG",
@@ -303,9 +333,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000039.txt",
    "price_at_trade": 430.53,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.4
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "ISRG",
@@ -322,9 +352,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000039.txt",
    "price_at_trade": 430.53,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.4
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "ISRG",
@@ -341,9 +371,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000039.txt",
    "price_at_trade": 437.75,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -2.0
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.2
   },
   {
    "ticker": "ISRG",
@@ -360,9 +390,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000039.txt",
    "price_at_trade": 437.75,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -2.0
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.2
   },
   {
    "ticker": "ISRG",
@@ -379,9 +409,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0001561733-26-000018.txt",
    "price_at_trade": 450.04,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.7
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -7.8
   },
   {
    "ticker": "ISRG",
@@ -398,9 +428,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561733/0001561733-26-000018.txt",
    "price_at_trade": 450.04,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.7
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -7.8
   },
   {
    "ticker": "ISRG",
@@ -417,9 +447,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0001277620-26-000011.txt",
    "price_at_trade": 482.1,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -11.0
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -13.9
   },
   {
    "ticker": "ISRG",
@@ -436,9 +466,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0001280628-26-000018.txt",
    "price_at_trade": 482.1,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -11.0
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -13.9
   },
   {
    "ticker": "ISRG",
@@ -455,9 +485,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1277620/0001277620-26-000011.txt",
    "price_at_trade": 482.1,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -11.0
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -13.9
   },
   {
    "ticker": "ISRG",
@@ -474,123 +504,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1280628/0001280628-26-000018.txt",
    "price_at_trade": 482.1,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -11.0
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Widman Fredrik",
-   "owner_title": "VP Corporate Controller",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-02",
-   "shares": 5448.0,
-   "price": 436.0551,
-   "value": 2375628.18,
-   "shares_after": 1026.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0001897970-26-000012.txt",
-   "price_at_trade": 432.01,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Brosius Mark",
-   "owner_title": "EVP & Chief Mfg and Supply Cha",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-02",
-   "shares": 63.0,
-   "price": 453.6,
-   "value": 28576.8,
-   "shares_after": 457.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000037.txt",
-   "price_at_trade": 432.01,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Widman Fredrik",
-   "owner_title": "VP Corporate Controller",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-02",
-   "shares": 5448.0,
-   "price": 436.0551,
-   "value": 2375628.18,
-   "shares_after": 1026.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1897970/0001897970-26-000012.txt",
-   "price_at_trade": 432.01,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Brosius Mark",
-   "owner_title": "EVP & Chief Mfg and Supply Cha",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-02",
-   "shares": 63.0,
-   "price": 453.6,
-   "value": 28576.8,
-   "shares_after": 457.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000037.txt",
-   "price_at_trade": 432.01,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.7
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Brosius Mark",
-   "owner_title": "EVP & Chief Mfg and Supply Cha",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 61.0,
-   "price": 447.85,
-   "value": 27318.85,
-   "shares_after": 520.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/0002010300-26-000037.txt",
-   "price_at_trade": 448.76,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
-  },
-  {
-   "ticker": "ISRG",
-   "company_name": "INTUITIVE SURGICAL INC",
-   "owner_name": "Brosius Mark",
-   "owner_title": "EVP & Chief Mfg and Supply Cha",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-29",
-   "reported_date": "2026-11-02",
-   "shares": 61.0,
-   "price": 447.85,
-   "value": 27318.85,
-   "shares_after": 520.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2010300/0002010300-26-000037.txt",
-   "price_at_trade": 448.76,
-   "price_now": 428.83,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 414.93,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -13.9
   }
  ],
  "trump_trades": [],

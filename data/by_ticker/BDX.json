@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "BDX",
  "company": {
   "name": "BECTON DICKINSON & CO",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 216.79,
- "price_date": "2026-11-30",
+ "price_now": 215.18,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 144.37,
-   "price_now": 216.79,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 50.2,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 49.0,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -74,15 +74,91 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 159.57,
-   "price_now": 216.79,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 35.9,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 34.8,
    "days_to_disclose": 17,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BDX",
+   "company_name": "BECTON DICKINSON & CO",
+   "owner_name": "Feld Michael",
+   "owner_title": "EVP, Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 128.0,
+   "price": 220.0,
+   "value": 28160.0,
+   "shares_after": 26963.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/10795/0001628280-26-076507.txt",
+   "price_at_trade": 216.79,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
+  },
+  {
+   "ticker": "BDX",
+   "company_name": "BECTON DICKINSON & CO",
+   "owner_name": "Feld Michael",
+   "owner_title": "EVP, Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 128.0,
+   "price": 220.0,
+   "value": 28160.0,
+   "shares_after": 26963.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2034349/0001628280-26-076507.txt",
+   "price_at_trade": 216.79,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.7
+  },
+  {
+   "ticker": "BDX",
+   "company_name": "BECTON DICKINSON & CO",
+   "owner_name": "Feld Michael",
+   "owner_title": "EVP, Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 75.0,
+   "price": 220.6,
+   "value": 16545.0,
+   "shares_after": 27091.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/10795/0001628280-26-076507.txt",
+   "price_at_trade": 219.36,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.9
+  },
+  {
+   "ticker": "BDX",
+   "company_name": "BECTON DICKINSON & CO",
+   "owner_name": "Feld Michael",
+   "owner_title": "EVP, Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 75.0,
+   "price": 220.6,
+   "value": 16545.0,
+   "shares_after": 27091.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2034349/0001628280-26-076507.txt",
+   "price_at_trade": 219.36,
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.9
+  },
   {
    "ticker": "BDX",
    "company_name": "BECTON DICKINSON & CO",
@@ -98,9 +174,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/10795/0001628280-26-072360.txt",
    "price_at_trade": 213.55,
-   "price_now": 216.79,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.5
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "BDX",
@@ -117,9 +193,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1621793/0001628280-26-072360.txt",
    "price_at_trade": 213.55,
-   "price_now": 216.79,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.5
+   "price_now": 215.18,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.8
   }
  ],
  "trump_trades": [],

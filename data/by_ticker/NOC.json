@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "NOC",
  "company": {
   "name": "NORTHROP GRUMMAN CORP /DE/",
@@ -8,8 +8,8 @@
   "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
   "sector": "Defense & Aerospace"
  },
- "price_now": 558.59,
- "price_date": "2026-11-30",
+ "price_now": 566.01,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,39 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Northrop Grumman Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "NOC",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "NORTHROP GRUMMAN CORP /DE/",
+   "sector": "Defense & Aerospace",
+   "committee_overlap": [
+    "House Committee on Armed Services",
+    "House Committee on Foreign Affairs"
+   ],
+   "price_at_trade": 522.7,
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.3,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Steve Cohen",
@@ -44,9 +77,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 568.3,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -1.7,
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.4,
    "days_to_disclose": 28,
    "late_filing": false
   }
@@ -68,9 +101,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -87,9 +120,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -106,9 +139,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -125,9 +158,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -144,9 +177,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1133421/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -163,9 +196,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692554/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -182,9 +215,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692554/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -201,9 +234,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692554/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -220,9 +253,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692554/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "NOC",
@@ -239,9 +272,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692554/0001628280-26-069214.txt",
    "price_at_trade": 552.88,
-   "price_now": 558.59,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.0
+   "price_now": 566.01,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4
   }
  ],
  "trump_trades": [],

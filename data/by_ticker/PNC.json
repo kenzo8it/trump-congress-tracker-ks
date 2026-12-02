@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "PNC",
  "company": {
   "name": "PNC FINANCIAL SERVICES GROUP, INC.",
@@ -8,8 +8,8 @@
   "industry": "National Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 220.03,
- "price_date": "2026-11-30",
+ "price_now": 220.23,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "PNC Financial Services Group, Inc.",
+   "asset_type": "ST",
+   "ticker": "PNC",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "PNC FINANCIAL SERVICES GROUP, INC.",
+   "sector": "Financials",
+   "committee_overlap": [],
+   "price_at_trade": 225.38,
+   "price_now": 220.23,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.3,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Harriet M. Hageman",
@@ -42,9 +72,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 215.0,
-   "price_now": 220.03,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.3,
+   "price_now": 220.23,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.4,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -72,9 +102,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 176.11,
-   "price_now": 220.03,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 24.9,
+   "price_now": 220.23,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 25.1,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 175.71,
-   "price_now": 220.03,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 25.2,
+   "price_now": 220.23,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 25.3,
    "days_to_disclose": 447,
    "late_filing": true
   }
@@ -119,10 +149,10 @@
    "ticker": "PNC",
    "est_shares": 45.5,
    "avg_price": 175.71,
-   "price_now": 220.03,
-   "est_position_value": 10018,
-   "total_return_pct": 25.2,
-   "total_return_usd": 2018,
+   "price_now": 220.23,
+   "est_position_value": 10028,
+   "total_return_pct": 25.3,
+   "total_return_usd": 2027,
    "first_buy": "2024-10-23",
    "last_trade": "2024-10-23"
   }

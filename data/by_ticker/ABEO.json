@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "ABEO",
  "company": {
   "name": "ABEONA THERAPEUTICS INC.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 2.82,
- "price_date": "2026-11-30",
+ "price_now": 2.9,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ABEO",
+   "company_name": "ABEONA THERAPEUTICS INC.",
+   "owner_name": "Alland Leila",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 23332.0,
+   "price": 2.8642,
+   "value": 66827.51,
+   "shares_after": 139282.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1825216/0001493152-26-054863.txt",
+   "price_at_trade": 2.89,
+   "price_now": 2.9,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
+  },
+  {
+   "ticker": "ABEO",
+   "company_name": "ABEONA THERAPEUTICS INC.",
+   "owner_name": "Alland Leila",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-01",
+   "shares": 23332.0,
+   "price": 2.8642,
+   "value": 66827.51,
+   "shares_after": 139282.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318306/0001493152-26-054863.txt",
+   "price_at_trade": 2.89,
+   "price_now": 2.9,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
+  },
   {
    "ticker": "ABEO",
    "company_name": "ABEONA THERAPEUTICS INC.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1853985/0001493152-26-052027.txt",
    "price_at_trade": 2.42,
-   "price_now": 2.82,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.5
+   "price_now": 2.9,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 19.8
   },
   {
    "ticker": "ABEO",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/318306/0001493152-26-052027.txt",
    "price_at_trade": 2.42,
-   "price_now": 2.82,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.5
+   "price_now": 2.9,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 19.8
   }
  ],
  "trump_trades": [],

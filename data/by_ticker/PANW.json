@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "PANW",
  "company": {
   "name": "Palo Alto Networks Inc",
@@ -8,8 +8,8 @@
   "industry": "Computer Peripheral Equipment, NEC",
   "sector": "Technology"
  },
- "price_now": 403.96,
- "price_date": "2026-11-30",
+ "price_now": 401.58,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "Palo Alto Networks, Inc.",
+   "asset_type": "ST",
+   "ticker": "PANW",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "Palo Alto Networks Inc",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 313.84,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 28.0,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Harriet M. Hageman",
@@ -44,9 +74,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 375.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.7,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.1,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -74,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 331.83,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 21.7,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 21.0,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -106,9 +136,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 353.99,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.1,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 13.4,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -136,9 +166,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 325.91,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 23.9,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 23.2,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -168,9 +198,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 238.21,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 69.6,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 68.6,
    "days_to_disclose": 20,
    "late_filing": false
   },
@@ -198,9 +228,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 161.59,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 150.0,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 148.5,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -230,9 +260,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 160.32,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 152.0,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 150.5,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -262,9 +292,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 164.05,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 146.2,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 144.8,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -294,9 +324,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 164.05,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 146.2,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 144.8,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -324,9 +354,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 167.02,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 141.9,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 140.4,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -356,9 +386,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 148.92,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 171.3,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 169.7,
    "days_to_disclose": 17,
    "late_filing": false
   },
@@ -386,9 +416,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 154.77,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 161.0,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 159.5,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -416,9 +446,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 190.36,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 112.2,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 111.0,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -446,9 +476,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 217.11,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 86.1,
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 85.0,
    "days_to_disclose": 4,
    "late_filing": false
   }
@@ -463,10 +493,10 @@
    "ticker": "PANW",
    "est_shares": 97.4,
    "avg_price": 164.26,
-   "price_now": 403.96,
-   "est_position_value": 39351,
-   "total_return_pct": 145.9,
-   "total_return_usd": 23350,
+   "price_now": 401.58,
+   "est_position_value": 39119,
+   "total_return_pct": 144.5,
+   "total_return_usd": 23118,
    "first_buy": "2026-03-13",
    "last_trade": "2026-04-14"
   },
@@ -481,10 +511,10 @@
    "ticker": "PANW",
    "est_shares": 147.4,
    "avg_price": 162.79,
-   "price_now": 403.96,
-   "est_position_value": 59560,
-   "total_return_pct": 148.2,
-   "total_return_usd": 35559,
+   "price_now": 401.58,
+   "est_position_value": 59209,
+   "total_return_pct": 146.7,
+   "total_return_usd": 35208,
    "first_buy": "2026-03-23",
    "last_trade": "2026-03-31"
   },
@@ -499,10 +529,10 @@
    "ticker": "PANW",
    "est_shares": 56.2,
    "avg_price": 284.78,
-   "price_now": 403.96,
-   "est_position_value": 22697,
-   "total_return_pct": 41.8,
-   "total_return_usd": 6696,
+   "price_now": 401.58,
+   "est_position_value": 22564,
+   "total_return_pct": 41.0,
+   "total_return_usd": 6563,
    "first_buy": "2026-05-14",
    "last_trade": "2026-07-16"
   },
@@ -515,10 +545,10 @@
    "ticker": "PANW",
    "est_shares": 36.8,
    "avg_price": 217.11,
-   "price_now": 403.96,
-   "est_position_value": 14886,
-   "total_return_pct": 86.1,
-   "total_return_usd": 6885,
+   "price_now": 401.58,
+   "est_position_value": 14798,
+   "total_return_pct": 85.0,
+   "total_return_usd": 6798,
    "first_buy": "2025-10-24",
    "last_trade": "2025-10-24"
   },
@@ -531,10 +561,10 @@
    "ticker": "PANW",
    "est_shares": 17.5,
    "avg_price": 190.36,
-   "price_now": 403.96,
-   "est_position_value": 7061,
-   "total_return_pct": 112.2,
-   "total_return_usd": 3734,
+   "price_now": 401.58,
+   "est_position_value": 7020,
+   "total_return_pct": 111.0,
+   "total_return_usd": 3692,
    "first_buy": "2025-12-11",
    "last_trade": "2026-07-10"
   }
@@ -555,9 +585,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-054010.txt",
    "price_at_trade": 343.32,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 17.7
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 17.0
   },
   {
    "ticker": "PANW",
@@ -574,9 +604,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1882285/0001493152-26-054010.txt",
    "price_at_trade": 343.32,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 17.7
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 17.0
   },
   {
    "ticker": "PANW",
@@ -593,9 +623,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -612,9 +642,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -631,9 +661,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -650,9 +680,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -669,9 +699,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -688,9 +718,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -707,9 +737,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -726,9 +756,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -745,9 +775,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -764,9 +794,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -783,9 +813,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -802,9 +832,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -821,9 +851,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -840,9 +870,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -859,9 +889,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -878,9 +908,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -897,9 +927,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -916,9 +946,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -935,9 +965,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -954,9 +984,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -973,9 +1003,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -992,9 +1022,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1011,9 +1041,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1030,9 +1060,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1049,9 +1079,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1068,9 +1098,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1087,9 +1117,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1106,9 +1136,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1125,9 +1155,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1144,9 +1174,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1163,9 +1193,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1182,9 +1212,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1201,9 +1231,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1220,9 +1250,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 348.04,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 16.1
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "PANW",
@@ -1239,9 +1269,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1258,9 +1288,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1277,9 +1307,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1296,9 +1326,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1315,9 +1345,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1334,9 +1364,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1353,9 +1383,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1372,9 +1402,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1391,9 +1421,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1410,9 +1440,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1429,9 +1459,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1448,9 +1478,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1467,9 +1497,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1486,9 +1516,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1505,9 +1535,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1524,9 +1554,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1543,9 +1573,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1562,9 +1592,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1581,9 +1611,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1600,9 +1630,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1619,9 +1649,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1638,9 +1668,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1657,9 +1687,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1676,9 +1706,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1695,9 +1725,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1714,9 +1744,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-050251.txt",
    "price_at_trade": 350.2,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 15.4
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.7
   },
   {
    "ticker": "PANW",
@@ -1733,9 +1763,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1752,9 +1782,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1771,9 +1801,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1790,9 +1820,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1809,9 +1839,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1828,9 +1858,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1847,9 +1877,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1866,9 +1896,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1885,9 +1915,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1904,9 +1934,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1923,9 +1953,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1942,9 +1972,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1961,9 +1991,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1980,9 +2010,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -1999,9 +2029,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2018,9 +2048,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2037,9 +2067,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2056,9 +2086,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2075,9 +2105,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2094,9 +2124,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2113,9 +2143,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2132,9 +2162,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2151,9 +2181,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2170,9 +2200,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2189,9 +2219,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2208,9 +2238,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2227,9 +2257,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2246,9 +2276,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2265,9 +2295,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2284,9 +2314,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2303,9 +2333,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   },
   {
    "ticker": "PANW",
@@ -2322,9 +2352,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590423/0001493152-26-049851.txt",
    "price_at_trade": 351.72,
-   "price_now": 403.96,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 14.9
+   "price_now": 401.58,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 14.2
   }
  ],
  "trump_trades": [],

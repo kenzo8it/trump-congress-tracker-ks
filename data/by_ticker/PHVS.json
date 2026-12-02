@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "PHVS",
  "company": {
   "name": "Pharvaris N.V.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 34.77,
- "price_date": "2026-11-30",
+ "price_now": 34.64,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Glassman Robert",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 15000.0,
+   "price": 34.5436,
+   "value": 518154.0,
+   "shares_after": 10500.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-483046.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Glassman Robert",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 15000.0,
+   "price": 34.5436,
+   "value": 518154.0,
+   "shares_after": 10500.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1897890/0001193125-26-483046.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.4
+  },
   {
    "ticker": "PHVS",
    "company_name": "Pharvaris N.V.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1636975/0001193125-26-477303.txt",
    "price_at_trade": 33.92,
-   "price_now": 34.77,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.5
+   "price_now": 34.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.1
   },
   {
    "ticker": "PHVS",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-477303.txt",
    "price_at_trade": 33.92,
-   "price_now": 34.77,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 2.5
+   "price_now": 34.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.1
   }
  ],
  "trump_trades": [],

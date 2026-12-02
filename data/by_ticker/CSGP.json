@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "CSGP",
  "company": {
   "name": "COSTAR GROUP, INC.",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 33.34,
- "price_date": "2026-11-30",
+ "price_now": 32.68,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "CoStar Group, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CSGP",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "COSTAR GROUP, INC.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 30.55,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.0,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -44,9 +74,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 33.73,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -1.2,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -3.1,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -76,9 +106,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 37.6,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -11.3,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -13.1,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -108,9 +138,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 43.63,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -23.6,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -25.1,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -140,9 +170,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 65.2,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -48.9,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -49.9,
    "days_to_disclose": 16,
    "late_filing": false
   },
@@ -172,9 +202,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 67.87,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -50.9,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -51.8,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -204,9 +234,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 75.19,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -55.7,
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -56.5,
    "days_to_disclose": 34,
    "late_filing": false
   }
@@ -223,10 +253,10 @@
    "ticker": "CSGP",
    "est_shares": 554.8,
    "avg_price": 48.96,
-   "price_now": 33.34,
-   "est_position_value": 18496,
-   "total_return_pct": -31.9,
-   "total_return_usd": -8667,
+   "price_now": 32.68,
+   "est_position_value": 18130,
+   "total_return_pct": -33.3,
+   "total_return_usd": -9033,
    "first_buy": "2025-10-15",
    "last_trade": "2026-08-19"
   }
@@ -247,9 +277,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1057352/0001351689-26-000007.txt",
    "price_at_trade": 30.1,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 10.8
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.6
   },
   {
    "ticker": "CSGP",
@@ -266,9 +296,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1351689/0001351689-26-000007.txt",
    "price_at_trade": 30.1,
-   "price_now": 33.34,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 10.8
+   "price_now": 32.68,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 8.6
   }
  ],
  "trump_trades": [],

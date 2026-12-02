@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "CBLL",
  "company": {
   "name": "Ceribell, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Electromedical & Electrotherapeutic Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 29.71,
- "price_date": "2026-11-30",
+ "price_now": 29.64,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,158 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Chao Xingjuan",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 100.0,
+   "price": 30.0,
+   "value": 3000.0,
+   "shares_after": 736889.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-484028.txt",
+   "price_at_trade": 29.71,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Chao Xingjuan",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 100.0,
+   "price": 30.0,
+   "value": 3000.0,
+   "shares_after": 736889.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2035784/0001193125-26-484028.txt",
+   "price_at_trade": 29.71,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Chao Xingjuan",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 3235.0,
+   "price": 30.0,
+   "value": 97050.0,
+   "shares_after": 736989.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-484028.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Blumberg Scott",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 1235.0,
+   "price": 30.0,
+   "value": 37050.0,
+   "shares_after": 144681.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-484031.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Woo Raymond",
+   "owner_title": "Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 3827.0,
+   "price": 30.0,
+   "value": 114810.0,
+   "shares_after": 201200.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-484033.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Chao Xingjuan",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 3235.0,
+   "price": 30.0,
+   "value": 97050.0,
+   "shares_after": 736989.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2035784/0001193125-26-484028.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Blumberg Scott",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 1235.0,
+   "price": 30.0,
+   "value": 37050.0,
+   "shares_after": 144681.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2035786/0001193125-26-484031.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "Woo Raymond",
+   "owner_title": "Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-27",
+   "reported_date": "2026-12-01",
+   "shares": 3827.0,
+   "price": 30.0,
+   "value": 114810.0,
+   "shares_after": 201200.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2036112/0001193125-26-484033.txt",
+   "price_at_trade": 30.0,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.2
+  },
   {
    "ticker": "CBLL",
    "company_name": "Ceribell, Inc.",
@@ -35,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478827.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -54,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478829.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -73,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478831.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -92,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478833.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -111,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035784/0001193125-26-478829.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -130,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035786/0001193125-26-478827.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -149,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035882/0001193125-26-478831.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -168,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2036112/0001193125-26-478833.txt",
    "price_at_trade": 29.94,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -0.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CBLL",
@@ -187,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478827.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -206,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478829.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -225,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478831.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -244,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478833.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -263,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-478835.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -282,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035784/0001193125-26-478829.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -301,9 +453,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035786/0001193125-26-478827.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -320,9 +472,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035882/0001193125-26-478831.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -339,9 +491,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2036112/0001193125-26-478833.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -358,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2060118/0001193125-26-478835.txt",
    "price_at_trade": 29.29,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.4
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "CBLL",
@@ -377,9 +529,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-465905.txt",
    "price_at_trade": 26.42,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.5
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.2
   },
   {
    "ticker": "CBLL",
@@ -396,8 +548,46 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2038244/0001193125-26-465905.txt",
    "price_at_trade": 26.42,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.2
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "BURKE WILLIAM W",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-12",
+   "reported_date": "2026-11-13",
+   "shares": 16845.0,
+   "price": 26.58,
+   "value": 447740.1,
+   "shares_after": 24177.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1200612/0001193125-26-461156.txt",
+   "price_at_trade": 26.35,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.5
+  },
+  {
+   "ticker": "CBLL",
+   "company_name": "Ceribell, Inc.",
+   "owner_name": "BURKE WILLIAM W",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-12",
+   "reported_date": "2026-11-13",
+   "shares": 1155.0,
+   "price": 27.48,
+   "value": 31739.4,
+   "shares_after": 23022.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1200612/0001193125-26-461156.txt",
+   "price_at_trade": 26.35,
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
    "total_return_pct": 12.5
   },
   {
@@ -413,49 +603,11 @@
    "value": 447740.1,
    "shares_after": 24177.0,
    "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1200612/0001193125-26-461156.txt",
-   "price_at_trade": 26.35,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.8
-  },
-  {
-   "ticker": "CBLL",
-   "company_name": "Ceribell, Inc.",
-   "owner_name": "BURKE WILLIAM W",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 1155.0,
-   "price": 27.48,
-   "value": 31739.4,
-   "shares_after": 23022.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1200612/0001193125-26-461156.txt",
-   "price_at_trade": 26.35,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.8
-  },
-  {
-   "ticker": "CBLL",
-   "company_name": "Ceribell, Inc.",
-   "owner_name": "BURKE WILLIAM W",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 16845.0,
-   "price": 26.58,
-   "value": 447740.1,
-   "shares_after": 24177.0,
-   "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-461156.txt",
    "price_at_trade": 26.35,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.5
   },
   {
    "ticker": "CBLL",
@@ -472,9 +624,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-461156.txt",
    "price_at_trade": 26.35,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 12.8
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.5
   },
   {
    "ticker": "CBLL",
@@ -491,9 +643,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-455553.txt",
    "price_at_trade": 27.6,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.6
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.4
   },
   {
    "ticker": "CBLL",
@@ -510,9 +662,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2036111/0001193125-26-455553.txt",
    "price_at_trade": 27.6,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 7.6
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.4
   },
   {
    "ticker": "CBLL",
@@ -529,9 +681,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861107/0001193125-26-446677.txt",
    "price_at_trade": 26.96,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 10.2
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 9.9
   },
   {
    "ticker": "CBLL",
@@ -548,9 +700,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2036112/0001193125-26-446677.txt",
    "price_at_trade": 26.96,
-   "price_now": 29.71,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 10.2
+   "price_now": 29.64,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 9.9
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "RITM",
  "company": {
   "name": "Rithm Capital Corp.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 8.68,
- "price_date": "2026-11-30",
+ "price_now": 8.59,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RITM",
+   "company_name": "Rithm Capital Corp.",
+   "owner_name": "Le Melle Patrice M",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-20",
+   "reported_date": "2026-12-01",
+   "shares": 16586.0,
+   "price": 8.15,
+   "value": 135175.9,
+   "shares_after": 53937.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1556593/0001894131-26-000004.txt",
+   "price_at_trade": 8.05,
+   "price_now": 8.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.6
+  },
+  {
+   "ticker": "RITM",
+   "company_name": "Rithm Capital Corp.",
+   "owner_name": "Le Melle Patrice M",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-20",
+   "reported_date": "2026-12-01",
+   "shares": 16586.0,
+   "price": 8.15,
+   "value": 135175.9,
+   "shares_after": 53937.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1894131/0001894131-26-000004.txt",
+   "price_at_trade": 8.05,
+   "price_now": 8.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.6
+  },
   {
    "ticker": "RITM",
    "company_name": "Rithm Capital Corp.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1556593/0001571610-26-000017.txt",
    "price_at_trade": 9.5,
-   "price_now": 8.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.6
+   "price_now": 8.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.6
   },
   {
    "ticker": "RITM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1571610/0001571610-26-000017.txt",
    "price_at_trade": 9.5,
-   "price_now": 8.68,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -8.6
+   "price_now": 8.59,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -9.6
   }
  ],
  "trump_trades": [],

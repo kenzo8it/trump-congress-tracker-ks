@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "RDZN",
  "company": {
   "name": "Roadzen Inc.",
@@ -8,8 +8,8 @@
   "industry": "Insurance Agents, Brokers & Service",
   "sector": "Financials"
  },
- "price_now": 1.13,
- "price_date": "2026-11-30",
+ "price_now": 1.08,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Malhotra Rohan",
    "owner_title": "Director, See Remarks, 10% owner",
    "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 20000.0,
+   "price": 1.16,
+   "value": 23200.0,
+   "shares_after": 889477.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1868640/0001493152-26-054839.txt",
+   "price_at_trade": 1.13,
+   "price_now": 1.08,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.4
+  },
+  {
+   "ticker": "RDZN",
+   "company_name": "Roadzen Inc.",
+   "owner_name": "Malhotra Rohan",
+   "owner_title": "Director, See Remarks, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 20000.0,
+   "price": 1.16,
+   "value": 23200.0,
+   "shares_after": 889477.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1979568/0001493152-26-054839.txt",
+   "price_at_trade": 1.13,
+   "price_now": 1.08,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.4
+  },
+  {
+   "ticker": "RDZN",
+   "company_name": "Roadzen Inc.",
+   "owner_name": "Malhotra Rohan",
+   "owner_title": "Director, See Remarks, 10% owner",
+   "trade_type": "BUY",
    "traded_date": "2026-11-19",
    "reported_date": "2026-11-19",
    "shares": 19835.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1868640/0001493152-26-053325.txt",
    "price_at_trade": 0.96,
-   "price_now": 1.13,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 18.1
+   "price_now": 1.08,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.9
   },
   {
    "ticker": "RDZN",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1979568/0001493152-26-053325.txt",
    "price_at_trade": 0.96,
-   "price_now": 1.13,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 18.1
+   "price_now": 1.08,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 12.9
   }
  ],
  "trump_trades": [],

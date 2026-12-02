@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "KLAC",
  "company": {
   "name": "KLA CORP",
@@ -8,8 +8,8 @@
   "industry": "Optical Instruments & Lenses",
   "sector": "Technology"
  },
- "price_now": 145.97,
- "price_date": "2026-11-30",
+ "price_now": 148.99,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "William R. Keating",
+   "state_district": "MA09",
+   "reported_date": "2026-12-01",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "owner": "self",
+   "asset": "KLA Corporation - Common Stock",
+   "asset_type": "ST",
+   "ticker": "KLAC",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-16",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "K000375",
+   "party": "Democrat",
+   "state": "MA",
+   "company_name": "KLA CORP",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 138.28,
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.7,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Michael A. Rulli",
@@ -44,9 +74,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 265.49,
-   "price_now": 145.97,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -45.0,
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -43.9,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -76,9 +106,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 177.84,
-   "price_now": 145.97,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -17.9,
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -16.2,
    "days_to_disclose": 216,
    "late_filing": true
   },
@@ -108,9 +138,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 166.58,
-   "price_now": 145.97,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -12.4,
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -10.6,
    "days_to_disclose": 23,
    "late_filing": false
   }
@@ -127,10 +157,10 @@
    "ticker": "KLAC",
    "est_shares": 30.1,
    "avg_price": 265.49,
-   "price_now": 145.97,
-   "est_position_value": 4399,
-   "total_return_pct": -45.0,
-   "total_return_usd": -3602,
+   "price_now": 148.99,
+   "est_position_value": 4490,
+   "total_return_pct": -43.9,
+   "total_return_usd": -3511,
    "first_buy": "2026-07-01",
    "last_trade": "2026-07-01"
   },
@@ -145,10 +175,10 @@
    "ticker": "KLAC",
    "est_shares": 45.0,
    "avg_price": 177.84,
-   "price_now": 145.97,
-   "est_position_value": 6567,
-   "total_return_pct": -17.9,
-   "total_return_usd": -1434,
+   "price_now": 148.99,
+   "est_position_value": 6703,
+   "total_return_pct": -16.2,
+   "total_return_usd": -1298,
    "first_buy": "2026-04-21",
    "last_trade": "2026-04-21"
   }
@@ -169,9 +199,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1196898/0001193125-26-458307.txt",
    "price_at_trade": 152.76,
-   "price_now": 145.97,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.5
   },
   {
    "ticker": "KLAC",
@@ -188,9 +218,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/0001193125-26-458307.txt",
    "price_at_trade": 152.76,
-   "price_now": 145.97,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -4.4
+   "price_now": 148.99,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -2.5
   }
  ],
  "trump_trades": [],

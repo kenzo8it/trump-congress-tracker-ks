@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "RMD",
  "company": {
   "name": "RESMED INC",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 239.2,
- "price_date": "2026-11-30",
+ "price_now": 235.89,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RMD",
+   "company_name": "RESMED INC",
+   "owner_name": "Leong Justin",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2500.0,
+   "price": 241.73,
+   "value": 604325.0,
+   "shares_after": 43303.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1825782/0000943819-26-000144.txt",
+   "price_at_trade": 239.2,
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.4
+  },
+  {
+   "ticker": "RMD",
+   "company_name": "RESMED INC",
+   "owner_name": "Leong Justin",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2500.0,
+   "price": 241.73,
+   "value": 604325.0,
+   "shares_after": 43303.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/943819/0000943819-26-000144.txt",
+   "price_at_trade": 239.2,
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -1.4
+  },
   {
    "ticker": "RMD",
    "company_name": "RESMED INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1776929/0000943819-26-000107.txt",
    "price_at_trade": 237.85,
-   "price_now": 239.2,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.6
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.8
   },
   {
    "ticker": "RMD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/943819/0000943819-26-000107.txt",
    "price_at_trade": 237.85,
-   "price_now": 239.2,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.6
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -0.8
   },
   {
    "ticker": "RMD",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1485164/0000943819-26-000091.txt",
    "price_at_trade": 235.09,
-   "price_now": 239.2,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.7
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "RMD",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/943819/0000943819-26-000091.txt",
    "price_at_trade": 235.09,
-   "price_now": 239.2,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 1.7
+   "price_now": 235.89,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.3
   }
  ],
  "trump_trades": [],

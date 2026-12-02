@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "NLY",
  "company": {
   "name": "ANNALY CAPITAL MANAGEMENT INC",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 17.56,
- "price_date": "2026-11-30",
+ "price_now": 17.67,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Wede Scott",
    "owner_title": "Director",
    "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 50000.0,
+   "price": 17.5,
+   "value": 875000.0,
+   "shares_after": 100000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1043219/0001994436-26-000005.txt",
+   "price_at_trade": 17.56,
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.6
+  },
+  {
+   "ticker": "NLY",
+   "company_name": "ANNALY CAPITAL MANAGEMENT INC",
+   "owner_name": "Wede Scott",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 50000.0,
+   "price": 17.5,
+   "value": 875000.0,
+   "shares_after": 100000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1994436/0001994436-26-000005.txt",
+   "price_at_trade": 17.56,
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 0.6
+  },
+  {
+   "ticker": "NLY",
+   "company_name": "ANNALY CAPITAL MANAGEMENT INC",
+   "owner_name": "Wede Scott",
+   "owner_title": "Director",
+   "trade_type": "BUY",
    "traded_date": "2026-11-06",
    "reported_date": "2026-11-09",
    "shares": 50000.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1043219/0001994436-26-000004.txt",
    "price_at_trade": 18.75,
-   "price_now": 17.56,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.3
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.8
   },
   {
    "ticker": "NLY",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1994436/0001994436-26-000004.txt",
    "price_at_trade": 18.75,
-   "price_now": 17.56,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -6.3
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -5.8
   },
   {
    "ticker": "NLY",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1043219/0001688537-26-000013.txt",
    "price_at_trade": 18.49,
-   "price_now": 17.56,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -5.0
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.5
   },
   {
    "ticker": "NLY",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1688537/0001688537-26-000013.txt",
    "price_at_trade": 18.49,
-   "price_now": 17.56,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": -5.0
+   "price_now": 17.67,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": -4.5
   }
  ],
  "trump_trades": [],

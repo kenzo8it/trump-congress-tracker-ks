@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "NAMS",
  "company": {
   "name": "NewAmsterdam Pharma Co N.V.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 24.55,
- "price_date": "2026-11-30",
+ "price_now": 25.17,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Kastelein Johannes Jacob Pieter",
    "owner_title": "Director, Chief Scientific Officer",
    "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 49970.0,
+   "price": 25.05,
+   "value": 1251748.5,
+   "shares_after": 69302.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1936258/0001193125-26-483775.txt",
+   "price_at_trade": 24.55,
+   "price_now": 25.17,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.5
+  },
+  {
+   "ticker": "NAMS",
+   "company_name": "NewAmsterdam Pharma Co N.V.",
+   "owner_name": "Kastelein Johannes Jacob Pieter",
+   "owner_title": "Director, Chief Scientific Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 49970.0,
+   "price": 25.05,
+   "value": 1251748.5,
+   "shares_after": 69302.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2000389/0001193125-26-483775.txt",
+   "price_at_trade": 24.55,
+   "price_now": 25.17,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.5
+  },
+  {
+   "ticker": "NAMS",
+   "company_name": "NewAmsterdam Pharma Co N.V.",
+   "owner_name": "Kastelein Johannes Jacob Pieter",
+   "owner_title": "Director, Chief Scientific Officer",
+   "trade_type": "SELL",
    "traded_date": "2026-11-24",
    "reported_date": "2026-11-27",
    "shares": 24784.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936258/0001193125-26-480324.txt",
    "price_at_trade": 24.45,
-   "price_now": 24.55,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.4
+   "price_now": 25.17,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.9
   },
   {
    "ticker": "NAMS",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2000389/0001193125-26-480324.txt",
    "price_at_trade": 24.45,
-   "price_now": 24.55,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.4
+   "price_now": 25.17,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.9
   }
  ],
  "trump_trades": [],

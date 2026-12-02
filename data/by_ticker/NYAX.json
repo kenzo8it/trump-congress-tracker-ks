@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:11+00:00",
+ "updated": "2026-12-02T17:46+00:00",
  "ticker": "NYAX",
  "company": {
   "name": "Nayax Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 50.87,
- "price_date": "2026-11-30",
+ "price_now": 52.2,
+ "price_date": "2026-12-02",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,120 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Erel Tami",
+   "owner_title": "CBO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2524.0,
+   "price": 51.8854,
+   "value": 130958.75,
+   "shares_after": 25849.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000992.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Aharon Yaron",
+   "owner_title": "COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 983.0,
+   "price": 51.0,
+   "value": 50133.0,
+   "shares_after": 17811.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000993.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Sever Michal",
+   "owner_title": "CMO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 38.0,
+   "price": 50.8,
+   "value": 1930.4,
+   "shares_after": 17126.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000994.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Erel Tami",
+   "owner_title": "CBO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 2524.0,
+   "price": 51.8854,
+   "value": 130958.75,
+   "shares_after": 25849.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2081586/0001976408-26-000992.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Aharon Yaron",
+   "owner_title": "COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 983.0,
+   "price": 51.0,
+   "value": 50133.0,
+   "shares_after": 17811.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2081587/0001976408-26-000993.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "NYAX",
+   "company_name": "Nayax Ltd.",
+   "owner_name": "Sever Michal",
+   "owner_title": "CMO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-01",
+   "shares": 38.0,
+   "price": 50.8,
+   "value": 1930.4,
+   "shares_after": 17126.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2110874/0001976408-26-000994.txt",
+   "price_at_trade": 50.87,
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 2.6
+  },
   {
    "ticker": "NYAX",
    "company_name": "Nayax Ltd.",
@@ -35,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000986.txt",
    "price_at_trade": 50.7,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.3
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "NYAX",
@@ -54,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000987.txt",
    "price_at_trade": 50.7,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.3
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "NYAX",
@@ -73,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2081587/0001976408-26-000987.txt",
    "price_at_trade": 50.7,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.3
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "NYAX",
@@ -92,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083020/0001976408-26-000986.txt",
    "price_at_trade": 50.7,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 0.3
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "NYAX",
@@ -111,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000954.txt",
    "price_at_trade": 48.93,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.0
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "NYAX",
@@ -130,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000954.txt",
    "price_at_trade": 48.93,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.0
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "NYAX",
@@ -149,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083020/0001976408-26-000954.txt",
    "price_at_trade": 48.93,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.0
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "NYAX",
@@ -168,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083020/0001976408-26-000954.txt",
    "price_at_trade": 48.93,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.0
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "NYAX",
@@ -187,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-000930.txt",
    "price_at_trade": 48.56,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.8
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.5
   },
   {
    "ticker": "NYAX",
@@ -206,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2081569/0001976408-26-000930.txt",
    "price_at_trade": 48.56,
-   "price_now": 50.87,
-   "price_now_date": "2026-11-30",
-   "total_return_pct": 4.8
+   "price_now": 52.2,
+   "price_now_date": "2026-12-02",
+   "total_return_pct": 7.5
   }
  ],
  "trump_trades": [],
