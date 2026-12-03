@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "TOST",
  "company": {
   "name": "Toast, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 35.4,
- "price_date": "2026-12-02",
+ "price_now": 35.63,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 28.57,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 23.9,
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 24.7,
    "days_to_disclose": 41,
    "late_filing": false
   }
@@ -63,15 +63,53 @@
    "ticker": "TOST",
    "est_shares": 280.0,
    "avg_price": 28.57,
-   "price_now": 35.4,
-   "est_position_value": 9913,
-   "total_return_pct": 23.9,
-   "total_return_usd": 1913,
+   "price_now": 35.63,
+   "est_position_value": 9978,
+   "total_return_pct": 24.7,
+   "total_return_usd": 1977,
    "first_buy": "2026-07-08",
    "last_trade": "2026-07-08"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "TOST",
+   "company_name": "Toast, Inc.",
+   "owner_name": "Bennett Richard Kent",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 5256.0,
+   "price": 34.08,
+   "value": 179124.48,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001193125-26-485593.txt",
+   "price_at_trade": 34.26,
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.0
+  },
+  {
+   "ticker": "TOST",
+   "company_name": "Toast, Inc.",
+   "owner_name": "Bennett Richard Kent",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 5256.0,
+   "price": 34.08,
+   "value": 179124.48,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1860725/0001193125-26-485593.txt",
+   "price_at_trade": 34.26,
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.0
+  },
   {
    "ticker": "TOST",
    "company_name": "Toast, Inc.",
@@ -87,9 +125,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1608495/0001650164-26-000231.txt",
    "price_at_trade": 34.1,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 3.8
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "TOST",
@@ -106,9 +144,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000231.txt",
    "price_at_trade": 34.1,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 3.8
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "TOST",
@@ -125,9 +163,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000227.txt",
    "price_at_trade": 35.37,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "TOST",
@@ -144,9 +182,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2004790/0001650164-26-000227.txt",
    "price_at_trade": 35.37,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "TOST",
@@ -163,9 +201,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000222.txt",
    "price_at_trade": 33.53,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.6
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.3
   },
   {
    "ticker": "TOST",
@@ -182,9 +220,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2108575/0001650164-26-000222.txt",
    "price_at_trade": 33.53,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.6
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.3
   },
   {
    "ticker": "TOST",
@@ -201,9 +239,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   },
   {
    "ticker": "TOST",
@@ -220,9 +258,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   },
   {
    "ticker": "TOST",
@@ -239,9 +277,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   },
   {
    "ticker": "TOST",
@@ -258,9 +296,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2004790/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   },
   {
    "ticker": "TOST",
@@ -277,9 +315,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2004790/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   },
   {
    "ticker": "TOST",
@@ -296,9 +334,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2004790/0001650164-26-000224.txt",
    "price_at_trade": 33.42,
-   "price_now": 35.4,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.9
+   "price_now": 35.63,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.6
   }
  ],
  "trump_trades": [],

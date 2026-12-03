@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "KEYS",
  "company": {
   "name": "Keysight Technologies, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Industrial Instruments For Measurement, Display, and Control",
   "sector": "Technology"
  },
- "price_now": 300.46,
- "price_date": "2026-12-02",
+ "price_now": 303.03,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "KEYS",
+   "company_name": "Keysight Technologies, Inc.",
+   "owner_name": "NARAYANAN KAILASH",
+   "owner_title": "SVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 7056.0,
+   "price": 285.0,
+   "value": 2010960.0,
+   "shares_after": 49570.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1601046/0001891656-26-000008.txt",
+   "price_at_trade": 287.3,
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 5.5
+  },
+  {
+   "ticker": "KEYS",
+   "company_name": "Keysight Technologies, Inc.",
+   "owner_name": "NARAYANAN KAILASH",
+   "owner_title": "SVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 7056.0,
+   "price": 285.0,
+   "value": 2010960.0,
+   "shares_after": 49570.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1891656/0001891656-26-000008.txt",
+   "price_at_trade": 287.3,
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 5.5
+  },
   {
    "ticker": "KEYS",
    "company_name": "Keysight Technologies, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1601046/0001621346-26-000016.txt",
    "price_at_trade": 278.74,
-   "price_now": 300.46,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 7.8
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "KEYS",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1621346/0001621346-26-000016.txt",
    "price_at_trade": 278.74,
-   "price_now": 300.46,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 7.8
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "KEYS",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1601046/0001712648-26-000017.txt",
    "price_at_trade": 267.69,
-   "price_now": 300.46,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 12.2
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 13.2
   },
   {
    "ticker": "KEYS",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1712648/0001712648-26-000017.txt",
    "price_at_trade": 267.69,
-   "price_now": 300.46,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 12.2
+   "price_now": 303.03,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 13.2
   }
  ],
  "trump_trades": [],

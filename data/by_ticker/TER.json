@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "TER",
  "company": {
   "name": "TERADYNE, INC",
@@ -8,8 +8,8 @@
   "industry": "Instruments For Meas & Testing of  Electricity & Elec Signals",
   "sector": "Technology"
  },
- "price_now": 245.85,
- "price_date": "2026-12-02",
+ "price_now": 254.92,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 181.29,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 35.6,
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 40.6,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 176.43,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 39.4,
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 44.5,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 176.43,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 39.4,
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 44.5,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -119,15 +119,53 @@
    "ticker": "TER",
    "est_shares": 1.2,
    "avg_price": 176.43,
-   "price_now": 245.85,
-   "est_position_value": 299,
-   "total_return_pct": 39.3,
-   "total_return_usd": 84,
+   "price_now": 254.92,
+   "est_position_value": 310,
+   "total_return_pct": 44.5,
+   "total_return_usd": 95,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "TER",
+   "company_name": "TERADYNE, INC",
+   "owner_name": "JOHNSON MERCEDES",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 167.0,
+   "price": 241.4,
+   "value": 40313.8,
+   "shares_after": 5864.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1225110/0000904454-26-000646.txt",
+   "price_at_trade": 248.67,
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.5
+  },
+  {
+   "ticker": "TER",
+   "company_name": "TERADYNE, INC",
+   "owner_name": "JOHNSON MERCEDES",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 167.0,
+   "price": 241.4,
+   "value": 40313.8,
+   "shares_after": 5864.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/97210/0000904454-26-000646.txt",
+   "price_at_trade": 248.67,
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.5
+  },
   {
    "ticker": "TER",
    "company_name": "TERADYNE, INC",
@@ -143,9 +181,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1618274/0000904454-26-000636.txt",
    "price_at_trade": 235.06,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.6
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.4
   },
   {
    "ticker": "TER",
@@ -162,9 +200,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97210/0000904454-26-000636.txt",
    "price_at_trade": 235.06,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.6
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.4
   },
   {
    "ticker": "TER",
@@ -181,9 +219,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1666934/0000904454-26-000633.txt",
    "price_at_trade": 231.75,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.1
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.0
   },
   {
    "ticker": "TER",
@@ -200,47 +238,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97210/0000904454-26-000633.txt",
    "price_at_trade": 231.75,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.1
-  },
-  {
-   "ticker": "TER",
-   "company_name": "TERADYNE, INC",
-   "owner_name": "JOHNSON MERCEDES",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 166.0,
-   "price": 275.44,
-   "value": 45723.04,
-   "shares_after": 6031.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1225110/0000904454-26-000583.txt",
-   "price_at_trade": 260.84,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -5.7
-  },
-  {
-   "ticker": "TER",
-   "company_name": "TERADYNE, INC",
-   "owner_name": "JOHNSON MERCEDES",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 166.0,
-   "price": 275.44,
-   "value": 45723.04,
-   "shares_after": 6031.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/97210/0000904454-26-000583.txt",
-   "price_at_trade": 260.84,
-   "price_now": 245.85,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -5.7
+   "price_now": 254.92,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.0
   }
  ],
  "trump_trades": [],

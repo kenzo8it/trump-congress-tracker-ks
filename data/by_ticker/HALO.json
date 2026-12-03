@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "HALO",
  "company": {
   "name": "HALOZYME THERAPEUTICS, INC.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 96.82,
- "price_date": "2026-12-02",
+ "price_now": 97.13,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 111.56,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -13.2,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -12.9,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 68.14,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 42.1,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 42.5,
    "days_to_disclose": 29,
    "late_filing": false
   }
@@ -89,10 +89,10 @@
    "ticker": "HALO",
    "est_shares": 45.7,
    "avg_price": 68.14,
-   "price_now": 96.82,
-   "est_position_value": 4424,
-   "total_return_pct": 42.1,
-   "total_return_usd": 1311,
+   "price_now": 97.13,
+   "est_position_value": 4439,
+   "total_return_pct": 42.5,
+   "total_return_usd": 1325,
    "first_buy": "2026-03-09",
    "last_trade": "2026-09-29"
   }
@@ -104,6 +104,158 @@
    "owner_name": "Posard Matthew L.",
    "owner_title": "Director",
    "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 300.0,
+   "price": 94.113,
+   "value": 28233.9,
+   "shares_after": 48309.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 700.0,
+   "price": 95.243,
+   "value": 66670.1,
+   "shares_after": 47609.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 2600.0,
+   "price": 96.263,
+   "value": 250283.8,
+   "shares_after": 45009.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 1400.0,
+   "price": 97.084,
+   "value": 135917.6,
+   "shares_after": 43609.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 300.0,
+   "price": 94.113,
+   "value": 28233.9,
+   "shares_after": 48309.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 700.0,
+   "price": 95.243,
+   "value": 66670.1,
+   "shares_after": 47609.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 2600.0,
+   "price": 96.263,
+   "value": 250283.8,
+   "shares_after": 45009.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-02",
+   "shares": 1400.0,
+   "price": 97.084,
+   "value": 135917.6,
+   "shares_after": 43609.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000151.txt",
+   "price_at_trade": 95.7,
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "HALO",
+   "company_name": "HALOZYME THERAPEUTICS, INC.",
+   "owner_name": "Posard Matthew L.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
    "traded_date": "2026-11-18",
    "reported_date": "2026-11-18",
    "shares": 3400.0,
@@ -113,9 +265,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000149.txt",
    "price_at_trade": 95.8,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.1
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "HALO",
@@ -132,9 +284,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000149.txt",
    "price_at_trade": 95.8,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.1
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "HALO",
@@ -151,9 +303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000149.txt",
    "price_at_trade": 95.8,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.1
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "HALO",
@@ -170,9 +322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1543792/0001159036-26-000149.txt",
    "price_at_trade": 95.8,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.1
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "HALO",
@@ -189,9 +341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -208,9 +360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -227,9 +379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -246,9 +398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -265,9 +417,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -284,9 +436,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -303,9 +455,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -322,9 +474,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -341,9 +493,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -360,9 +512,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -379,9 +531,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -398,9 +550,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 96.5,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.3
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "HALO",
@@ -417,9 +569,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 100.27,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.4
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "HALO",
@@ -436,9 +588,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 100.27,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.4
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "HALO",
@@ -455,9 +607,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 100.27,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.4
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "HALO",
@@ -474,9 +626,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 100.27,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.4
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "HALO",
@@ -493,9 +645,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 100.67,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.8
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "HALO",
@@ -512,9 +664,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/0001159036-26-000147.txt",
    "price_at_trade": 100.67,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.8
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "HALO",
@@ -531,9 +683,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 100.67,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.8
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "HALO",
@@ -550,9 +702,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528185/0001159036-26-000147.txt",
    "price_at_trade": 100.67,
-   "price_now": 96.82,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -3.8
+   "price_now": 97.13,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -3.5
   }
  ],
  "trump_trades": [],

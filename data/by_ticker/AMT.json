@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "AMT",
  "company": {
   "name": "AMERICAN TOWER CORP /MA/",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 182.76,
- "price_date": "2026-12-02",
+ "price_now": 181.78,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 173.91,
-   "price_now": 182.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 5.1,
+   "price_now": 181.78,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.5,
    "days_to_disclose": 4,
    "late_filing": false
   },
@@ -72,54 +72,15 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 178.7,
-   "price_now": 182.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 2.3,
+   "price_now": 181.78,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.7,
    "days_to_disclose": 25,
    "late_filing": false
   }
  ],
  "congress_holders": [],
- "insider_trades": [
-  {
-   "ticker": "AMT",
-   "company_name": "AMERICAN TOWER CORP /MA/",
-   "owner_name": "Font Juan",
-   "owner_title": "SVP, Pres. & CEO, CoreSite",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-03",
-   "shares": 592.0,
-   "price": 189.63,
-   "value": 112260.96,
-   "shares_after": 27810.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1053507/0001053507-26-000161.txt",
-   "price_at_trade": 187.78,
-   "price_now": 182.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -2.7
-  },
-  {
-   "ticker": "AMT",
-   "company_name": "AMERICAN TOWER CORP /MA/",
-   "owner_name": "Font Juan",
-   "owner_title": "SVP, Pres. & CEO, CoreSite",
-   "trade_type": "SELL",
-   "traded_date": "2026-10-30",
-   "reported_date": "2026-11-03",
-   "shares": 592.0,
-   "price": 189.63,
-   "value": 112260.96,
-   "shares_after": 27810.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1733553/0001053507-26-000161.txt",
-   "price_at_trade": 187.78,
-   "price_now": 182.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -2.7
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "MKSI",
  "company": {
   "name": "MKS INC",
@@ -8,8 +8,8 @@
   "industry": "Industrial Instruments For Measurement, Display, and Control",
   "sector": "Technology"
  },
- "price_now": 212.19,
- "price_date": "2026-12-02",
+ "price_now": 223.27,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 142.92,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 48.5,
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 56.2,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 138.55,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 53.2,
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 61.2,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 138.55,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 53.2,
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 61.2,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -119,15 +119,53 @@
    "ticker": "MKSI",
    "est_shares": 1.8,
    "avg_price": 138.55,
-   "price_now": 212.19,
-   "est_position_value": 375,
-   "total_return_pct": 53.2,
-   "total_return_usd": 130,
+   "price_now": 223.27,
+   "est_position_value": 394,
+   "total_return_pct": 61.1,
+   "total_return_usd": 150,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "MKSI",
+   "company_name": "MKS INC",
+   "owner_name": "Mora Elizabeth",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 300.0,
+   "price": 204.02,
+   "value": 61206.0,
+   "shares_after": 18545.353,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1049502/0001049502-26-000130.txt",
+   "price_at_trade": 210.44,
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.1
+  },
+  {
+   "ticker": "MKSI",
+   "company_name": "MKS INC",
+   "owner_name": "Mora Elizabeth",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 300.0,
+   "price": 204.02,
+   "value": 61206.0,
+   "shares_after": 18545.353,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1548935/0001049502-26-000130.txt",
+   "price_at_trade": 210.44,
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 6.1
+  },
   {
    "ticker": "MKSI",
    "company_name": "MKS INC",
@@ -143,9 +181,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1049502/0001049502-26-000128.txt",
    "price_at_trade": 204.81,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 3.6
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 9.0
   },
   {
    "ticker": "MKSI",
@@ -162,9 +200,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2135522/0001049502-26-000128.txt",
    "price_at_trade": 204.81,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 3.6
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 9.0
   },
   {
    "ticker": "MKSI",
@@ -181,9 +219,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1049502/0001049502-26-000124.txt",
    "price_at_trade": 215.37,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.5
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "MKSI",
@@ -200,9 +238,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1414656/0001049502-26-000124.txt",
    "price_at_trade": 215.37,
-   "price_now": 212.19,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.5
+   "price_now": 223.27,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 3.7
   }
  ],
  "trump_trades": [],

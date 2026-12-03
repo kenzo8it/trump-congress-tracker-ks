@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "GH",
  "company": {
   "name": "Guardant Health, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Medical Laboratories",
   "sector": "Healthcare"
  },
- "price_now": 169.06,
- "price_date": "2026-12-02",
+ "price_now": 167.09,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 177.33,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.7,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.8,
    "days_to_disclose": 21,
    "late_filing": false
   }
@@ -59,15 +59,167 @@
    "ticker": "GH",
    "est_shares": 183.3,
    "avg_price": 177.33,
-   "price_now": 169.06,
-   "est_position_value": 30985,
-   "total_return_pct": -4.7,
-   "total_return_usd": -1516,
+   "price_now": 167.09,
+   "est_position_value": 30624,
+   "total_return_pct": -5.8,
+   "total_return_usd": -1877,
    "first_buy": "2026-09-28",
    "last_trade": "2026-09-28"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 21358.0,
+   "price": 161.5669,
+   "value": 3450745.85,
+   "shares_after": 1937591.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 22142.0,
+   "price": 162.4389,
+   "value": 3596722.12,
+   "shares_after": 1915449.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 5400.0,
+   "price": 163.2281,
+   "value": 881431.74,
+   "shares_after": 1910049.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1100.0,
+   "price": 164.7709,
+   "value": 181247.99,
+   "shares_after": 1908949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 21358.0,
+   "price": 161.5669,
+   "value": 3450745.85,
+   "shares_after": 1937591.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 22142.0,
+   "price": 162.4389,
+   "value": 3596722.12,
+   "shares_after": 1915449.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 5400.0,
+   "price": 163.2281,
+   "value": 881431.74,
+   "shares_after": 1910049.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Eltoukhy Helmy",
+   "owner_title": "Director, Co-Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1100.0,
+   "price": 164.7709,
+   "value": 181247.99,
+   "shares_after": 1908949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
+   "price_at_trade": 160.14,
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 4.3
+  },
   {
    "ticker": "GH",
    "company_name": "Guardant Health, Inc.",
@@ -83,9 +235,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1214130/0001214130-26-000006.txt",
    "price_at_trade": 145.59,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.1
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 14.8
   },
   {
    "ticker": "GH",
@@ -102,9 +254,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001214130-26-000006.txt",
    "price_at_trade": 145.59,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.1
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 14.8
   },
   {
    "ticker": "GH",
@@ -121,9 +273,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -140,9 +292,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -159,9 +311,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -178,9 +330,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -197,9 +349,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -216,9 +368,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -235,9 +387,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -254,9 +406,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -273,9 +425,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -292,9 +444,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 16.5
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "GH",
@@ -311,9 +463,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1402256/0001402256-26-000014.txt",
    "price_at_trade": 144.03,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 17.4
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 16.0
   },
   {
    "ticker": "GH",
@@ -330,9 +482,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001402256-26-000014.txt",
    "price_at_trade": 144.03,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 17.4
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 16.0
   },
   {
    "ticker": "GH",
@@ -349,9 +501,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001968281-26-000029.txt",
    "price_at_trade": 144.03,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 17.4
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 16.0
   },
   {
    "ticker": "GH",
@@ -368,9 +520,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1968281/0001968281-26-000029.txt",
    "price_at_trade": 144.03,
-   "price_now": 169.06,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 17.4
+   "price_now": 167.09,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 16.0
   }
  ],
  "trump_trades": [],

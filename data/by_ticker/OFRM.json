@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "OFRM",
  "company": {
   "name": "Once Upon a Farm, PBC",
@@ -8,8 +8,8 @@
   "industry": "Food and Kindred Products",
   "sector": "Agriculture & Food"
  },
- "price_now": 12.17,
- "price_date": "2026-12-02",
+ "price_now": 12.61,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "OFRM",
+   "company_name": "Once Upon a Farm, PBC",
+   "owner_name": "Curtis Cassandra Nicole",
+   "owner_title": "Director, Chief Innovation Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 3535.0,
+   "price": 12.0,
+   "value": 42420.0,
+   "shares_after": 429305.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001193125-26-485623.txt",
+   "price_at_trade": 12.2,
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 3.4
+  },
+  {
+   "ticker": "OFRM",
+   "company_name": "Once Upon a Farm, PBC",
+   "owner_name": "Curtis Cassandra Nicole",
+   "owner_title": "Director, Chief Innovation Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 3535.0,
+   "price": 12.0,
+   "value": 42420.0,
+   "shares_after": 429305.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2085778/0001193125-26-485623.txt",
+   "price_at_trade": 12.2,
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 3.4
+  },
   {
    "ticker": "OFRM",
    "company_name": "Once Upon a Farm, PBC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0000905148-26-005096.txt",
    "price_at_trade": 12.39,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.8
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.8
   },
   {
    "ticker": "OFRM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083657/0000905148-26-005096.txt",
    "price_at_trade": 12.39,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.8
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.8
   },
   {
    "ticker": "OFRM",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1623963/0001623963-26-000005.txt",
    "price_at_trade": 11.38,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.9
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.8
   },
   {
    "ticker": "OFRM",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0000905148-26-005096.txt",
    "price_at_trade": 11.38,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.9
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.8
   },
   {
    "ticker": "OFRM",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001623963-26-000005.txt",
    "price_at_trade": 11.38,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.9
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.8
   },
   {
    "ticker": "OFRM",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083657/0000905148-26-005096.txt",
    "price_at_trade": 11.38,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 6.9
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 10.8
   },
   {
    "ticker": "OFRM",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1623963/0001623963-26-000003.txt",
    "price_at_trade": 11.66,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.4
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.1
   },
   {
    "ticker": "OFRM",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001623963-26-000003.txt",
    "price_at_trade": 11.66,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.4
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 8.1
   },
   {
    "ticker": "OFRM",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1184042/0001184042-26-000003.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OFRM",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1202538/0001202538-26-000002.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OFRM",
@@ -225,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1545600/0001545600-26-000006.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OFRM",
@@ -244,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001184042-26-000003.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OFRM",
@@ -263,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001202538-26-000002.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OFRM",
@@ -282,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1696556/0001545600-26-000006.txt",
    "price_at_trade": 11.7,
-   "price_now": 12.17,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.0
+   "price_now": 12.61,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 7.8
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "NU",
  "company": {
   "name": "Nu Holdings Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 12.66,
- "price_date": "2026-12-02",
+ "price_now": 12.16,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "NU",
+   "company_name": "Nu Holdings Ltd.",
+   "owner_name": "Fragelli Henrique Camossa Saldanha",
+   "owner_title": "Chief Risk Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 20000.0,
+   "price": 13.0033,
+   "value": 260066.0,
+   "shares_after": 946328.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1691493/0000950103-26-018757.txt",
+   "price_at_trade": 12.97,
+   "price_now": 12.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -6.2
+  },
+  {
+   "ticker": "NU",
+   "company_name": "Nu Holdings Ltd.",
+   "owner_name": "Fragelli Henrique Camossa Saldanha",
+   "owner_title": "Chief Risk Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 20000.0,
+   "price": 13.0033,
+   "value": 260066.0,
+   "shares_after": 946328.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1973610/0000950103-26-018757.txt",
+   "price_at_trade": 12.97,
+   "price_now": 12.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -6.2
+  },
   {
    "ticker": "NU",
    "company_name": "Nu Holdings Ltd.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1691493/0000950103-26-018582.txt",
    "price_at_trade": 12.91,
-   "price_now": 12.66,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.9
+   "price_now": 12.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.8
   },
   {
    "ticker": "NU",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1973445/0000950103-26-018582.txt",
    "price_at_trade": 12.91,
-   "price_now": 12.66,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.9
+   "price_now": 12.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.8
   }
  ],
  "trump_trades": [],

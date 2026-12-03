@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "TRU",
  "company": {
   "name": "TransUnion",
@@ -8,8 +8,8 @@
   "industry": "Services-Consumer Credit Reporting, Collection Agencies",
   "sector": "Retail & Consumer"
  },
- "price_now": 77.81,
- "price_date": "2026-12-02",
+ "price_now": 76.57,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "TRU",
+   "company_name": "TransUnion",
+   "owner_name": "CHAOUKI STEVEN M",
+   "owner_title": "President, US Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1000.0,
+   "price": 76.54,
+   "value": 76540.0,
+   "shares_after": 76888.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001776865-26-000030.txt",
+   "price_at_trade": 75.9,
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "TRU",
+   "company_name": "TransUnion",
+   "owner_name": "Skinner Todd C.",
+   "owner_title": "President, International",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1000.0,
+   "price": 76.54,
+   "value": 76540.0,
+   "shares_after": 50264.274,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001879101-26-000034.txt",
+   "price_at_trade": 75.9,
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "TRU",
+   "company_name": "TransUnion",
+   "owner_name": "CHAOUKI STEVEN M",
+   "owner_title": "President, US Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1000.0,
+   "price": 76.54,
+   "value": 76540.0,
+   "shares_after": 76888.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1776865/0001776865-26-000030.txt",
+   "price_at_trade": 75.9,
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "TRU",
+   "company_name": "TransUnion",
+   "owner_name": "Skinner Todd C.",
+   "owner_title": "President, International",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1000.0,
+   "price": 76.54,
+   "value": 76540.0,
+   "shares_after": 50264.274,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1879101/0001879101-26-000034.txt",
+   "price_at_trade": 75.9,
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.9
+  },
   {
    "ticker": "TRU",
    "company_name": "TransUnion",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001879101-26-000032.txt",
    "price_at_trade": 81.49,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.5
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -6.0
   },
   {
    "ticker": "TRU",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1879101/0001879101-26-000032.txt",
    "price_at_trade": 81.49,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.5
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -6.0
   },
   {
    "ticker": "TRU",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001687957-26-000016.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001687957-26-000016.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -111,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001741750-26-000018.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1687957/0001687957-26-000016.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -149,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1687957/0001687957-26-000016.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -168,85 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1741750/0001741750-26-000018.txt",
    "price_at_trade": 81.05,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -4.0
-  },
-  {
-   "ticker": "TRU",
-   "company_name": "TransUnion",
-   "owner_name": "CHAOUKI STEVEN M",
-   "owner_title": "President, US Markets",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 1000.0,
-   "price": 77.74,
-   "value": 77740.0,
-   "shares_after": 77888.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001776865-26-000028.txt",
-   "price_at_trade": 79.1,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.6
-  },
-  {
-   "ticker": "TRU",
-   "company_name": "TransUnion",
-   "owner_name": "Skinner Todd C.",
-   "owner_title": "President, International",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 1000.0,
-   "price": 77.74,
-   "value": 77740.0,
-   "shares_after": 53764.274,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001879101-26-000030.txt",
-   "price_at_trade": 79.1,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.6
-  },
-  {
-   "ticker": "TRU",
-   "company_name": "TransUnion",
-   "owner_name": "CHAOUKI STEVEN M",
-   "owner_title": "President, US Markets",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 1000.0,
-   "price": 77.74,
-   "value": 77740.0,
-   "shares_after": 77888.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1776865/0001776865-26-000028.txt",
-   "price_at_trade": 79.1,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.6
-  },
-  {
-   "ticker": "TRU",
-   "company_name": "TransUnion",
-   "owner_name": "Skinner Todd C.",
-   "owner_title": "President, International",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-03",
-   "shares": 1000.0,
-   "price": 77.74,
-   "value": 77740.0,
-   "shares_after": 53764.274,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1879101/0001879101-26-000030.txt",
-   "price_at_trade": 79.1,
-   "price_now": 77.81,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -1.6
+   "price_now": 76.57,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -5.5
   }
  ],
  "trump_trades": [],

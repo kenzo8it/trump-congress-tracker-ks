@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "YUM",
  "company": {
   "name": "YUM BRANDS INC",
@@ -8,8 +8,8 @@
   "industry": "Retail-Eating  Places",
   "sector": "Retail & Consumer"
  },
- "price_now": 165.76,
- "price_date": "2026-12-02",
+ "price_now": 166.93,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "YUM",
+   "company_name": "YUM BRANDS INC",
+   "owner_name": "Turner Christopher Lee",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 242.0,
+   "price": 164.1,
+   "value": 39712.2,
+   "shares_after": 63099.66,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000221.txt",
+   "price_at_trade": 163.28,
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "YUM",
+   "company_name": "YUM BRANDS INC",
+   "owner_name": "Mezvinsky Scott",
+   "owner_title": "KFC Division CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 282.0,
+   "price": 164.1,
+   "value": 46276.2,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000223.txt",
+   "price_at_trade": 163.28,
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "YUM",
+   "company_name": "YUM BRANDS INC",
+   "owner_name": "Turner Christopher Lee",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 242.0,
+   "price": 164.1,
+   "value": 39712.2,
+   "shares_after": 63099.66,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783787/0001041061-26-000221.txt",
+   "price_at_trade": 163.28,
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "YUM",
+   "company_name": "YUM BRANDS INC",
+   "owner_name": "Mezvinsky Scott",
+   "owner_title": "KFC Division CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 282.0,
+   "price": 164.1,
+   "value": 46276.2,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2057807/0001041061-26-000223.txt",
+   "price_at_trade": 163.28,
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.2
+  },
   {
    "ticker": "YUM",
    "company_name": "YUM BRANDS INC",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000217.txt",
    "price_at_trade": 165.58,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000219.txt",
    "price_at_trade": 165.58,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1424025/0001041061-26-000217.txt",
    "price_at_trade": 165.58,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1513190/0001041061-26-000219.txt",
    "price_at_trade": 165.58,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000201.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -130,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000203.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -149,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000205.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -168,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/0001041061-26-000207.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -187,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660119/0001041061-26-000207.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -206,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783787/0001041061-26-000203.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -225,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2037991/0001041061-26-000201.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "YUM",
@@ -244,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2057807/0001041061-26-000205.txt",
    "price_at_trade": 165.56,
-   "price_now": 165.76,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.1
+   "price_now": 166.93,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 0.8
   }
  ],
  "trump_trades": [],

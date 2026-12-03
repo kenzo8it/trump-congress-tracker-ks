@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "PHVS",
  "company": {
   "name": "Pharvaris N.V.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 34.64,
- "price_date": "2026-12-02",
+ "price_now": 34.25,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Schikan Johannes Gerardus Christiaan Petrus",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 29800.0,
+   "price": 34.5392,
+   "value": 1029268.16,
+   "shares_after": 85367.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-484438.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
+  },
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Schikan Johannes Gerardus Christiaan Petrus",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 200.0,
+   "price": 35.1,
+   "value": 7020.0,
+   "shares_after": 85167.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-484438.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
+  },
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Schikan Johannes Gerardus Christiaan Petrus",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 29800.0,
+   "price": 34.5392,
+   "value": 1029268.16,
+   "shares_after": 85367.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2014983/0001193125-26-484438.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
+  },
+  {
+   "ticker": "PHVS",
+   "company_name": "Pharvaris N.V.",
+   "owner_name": "Schikan Johannes Gerardus Christiaan Petrus",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-30",
+   "reported_date": "2026-12-02",
+   "shares": 200.0,
+   "price": 35.1,
+   "value": 7020.0,
+   "shares_after": 85167.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2014983/0001193125-26-484438.txt",
+   "price_at_trade": 34.77,
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
+  },
   {
    "ticker": "PHVS",
    "company_name": "Pharvaris N.V.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-483046.txt",
    "price_at_trade": 34.77,
-   "price_now": 34.64,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -0.4
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "PHVS",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1897890/0001193125-26-483046.txt",
    "price_at_trade": 34.77,
-   "price_now": 34.64,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": -0.4
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "PHVS",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1636975/0001193125-26-477303.txt",
    "price_at_trade": 33.92,
-   "price_now": 34.64,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 2.1
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "PHVS",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-477303.txt",
    "price_at_trade": 33.92,
-   "price_now": 34.64,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 2.1
+   "price_now": 34.25,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.0
   }
  ],
  "trump_trades": [],

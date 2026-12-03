@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "DXCM",
  "company": {
   "name": "DEXCOM INC",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 85.62,
- "price_date": "2026-12-02",
+ "price_now": 71.54,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "DXCM",
+   "company_name": "DEXCOM INC",
+   "owner_name": "Malady Kyle",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1100.0,
+   "price": 82.93,
+   "value": 91223.0,
+   "shares_after": 26042.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1093557/0001093557-26-000215.txt",
+   "price_at_trade": 84.82,
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -15.7
+  },
+  {
+   "ticker": "DXCM",
+   "company_name": "DEXCOM INC",
+   "owner_name": "Malady Kyle",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 1100.0,
+   "price": 82.93,
+   "value": 91223.0,
+   "shares_after": 26042.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1760581/0001093557-26-000215.txt",
+   "price_at_trade": 84.82,
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -15.7
+  },
   {
    "ticker": "DXCM",
    "company_name": "DEXCOM INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1093557/0001093557-26-000213.txt",
    "price_at_trade": 85.15,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.6
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -16.0
   },
   {
    "ticker": "DXCM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1797971/0001093557-26-000213.txt",
    "price_at_trade": 85.15,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 0.6
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -16.0
   },
   {
    "ticker": "DXCM",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1093557/0001093557-26-000211.txt",
    "price_at_trade": 84.64,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.2
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -15.5
   },
   {
    "ticker": "DXCM",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760581/0001093557-26-000211.txt",
    "price_at_trade": 84.64,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 1.2
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -15.5
   },
   {
    "ticker": "DXCM",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1093557/0001093557-26-000209.txt",
    "price_at_trade": 81.61,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.9
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -12.3
   },
   {
    "ticker": "DXCM",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1899922/0001093557-26-000209.txt",
    "price_at_trade": 81.61,
-   "price_now": 85.62,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 4.9
+   "price_now": 71.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -12.3
   }
  ],
  "trump_trades": [],

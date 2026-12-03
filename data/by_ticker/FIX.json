@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46+00:00",
+ "updated": "2026-12-03T21:53+00:00",
  "ticker": "FIX",
  "company": {
   "name": "COMFORT SYSTEMS USA INC",
@@ -8,8 +8,8 @@
   "industry": "Electrical Work",
   "sector": "Construction & Industrials"
  },
- "price_now": 1248.96,
- "price_date": "2026-12-02",
+ "price_now": 1250.67,
+ "price_date": "2026-12-03",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 1002.35,
-   "price_now": 1248.96,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 24.6,
+   "price_now": 1250.67,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 24.8,
    "days_to_disclose": 34,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 1002.35,
-   "price_now": 1248.96,
-   "price_now_date": "2026-12-02",
-   "total_return_pct": 24.6,
+   "price_now": 1250.67,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 24.8,
    "days_to_disclose": 34,
    "late_filing": false
   }
@@ -89,15 +89,54 @@
    "ticker": "FIX",
    "est_shares": 16.0,
    "avg_price": 1002.35,
-   "price_now": 1248.96,
-   "est_position_value": 19938,
-   "total_return_pct": 24.6,
-   "total_return_usd": 3937,
+   "price_now": 1250.67,
+   "est_position_value": 19965,
+   "total_return_pct": 24.8,
+   "total_return_usd": 3964,
    "first_buy": "2025-12-04",
    "last_trade": "2025-12-04"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "FIX",
+   "company_name": "COMFORT SYSTEMS USA INC",
+   "owner_name": "Sasser Craig",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 190.0,
+   "price": 1166.2771,
+   "value": 221592.65,
+   "shares_after": 456.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/0002141345-26-000006.txt",
+   "price_at_trade": 1222.06,
+   "price_now": 1250.67,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.3
+  },
+  {
+   "ticker": "FIX",
+   "company_name": "COMFORT SYSTEMS USA INC",
+   "owner_name": "Sasser Craig",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-02",
+   "shares": 190.0,
+   "price": 1166.2771,
+   "value": 221592.65,
+   "shares_after": 456.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2141345/0002141345-26-000006.txt",
+   "price_at_trade": 1222.06,
+   "price_now": 1250.67,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.3
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
