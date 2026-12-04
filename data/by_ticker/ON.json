@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "ON",
  "company": {
   "name": "ON SEMICONDUCTOR CORP",
@@ -97,7 +97,46 @@
    "last_trade": "2026-10-14"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "ON",
+   "company_name": "ON SEMICONDUCTOR CORP",
+   "owner_name": "KIDDOO BRUCE E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 3500.0,
+   "price": 71.0,
+   "value": 248500.0,
+   "shares_after": 15716.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1097864/0001225208-26-009388.txt",
+   "price_at_trade": 69.76,
+   "price_now": 71.55,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.6
+  },
+  {
+   "ticker": "ON",
+   "company_name": "ON SEMICONDUCTOR CORP",
+   "owner_name": "KIDDOO BRUCE E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 3500.0,
+   "price": 71.0,
+   "value": 248500.0,
+   "shares_after": 15716.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1201627/0001225208-26-009388.txt",
+   "price_at_trade": 69.76,
+   "price_now": 71.55,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 2.6
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

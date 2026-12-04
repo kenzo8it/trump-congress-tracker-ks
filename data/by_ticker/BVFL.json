@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "BVFL",
  "company": {
   "name": "BV Financial, Inc.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BVFL",
+   "company_name": "BV Financial, Inc.",
+   "owner_name": "Crompton William B. III",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 20.8,
+   "value": 20800.0,
+   "shares_after": 2847.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1302387/0001437749-26-038805.txt",
+   "price_at_trade": 20.62,
+   "price_now": 20.39,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.1
+  },
+  {
+   "ticker": "BVFL",
+   "company_name": "BV Financial, Inc.",
+   "owner_name": "Crompton William B. III",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 20.8,
+   "value": 20800.0,
+   "shares_after": 2847.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1986905/0001437749-26-038805.txt",
+   "price_at_trade": 20.62,
+   "price_now": 20.39,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.1
+  },
   {
    "ticker": "BVFL",
    "company_name": "BV Financial, Inc.",

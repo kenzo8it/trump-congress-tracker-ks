@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "AAPL",
  "company": {
   "name": "Apple Inc.",
@@ -1992,6 +1992,44 @@
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "AAPL",
+   "company_name": "Apple Inc.",
+   "owner_name": "Newstead Jennifer",
+   "owner_title": "SVP, GC and Government Affairs",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 2398.0,
+   "price": 350.93,
+   "value": 841530.14,
+   "shares_after": 20404.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1780525/0001140361-26-046868.txt",
+   "price_at_trade": 351.19,
+   "price_now": 346.85,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "AAPL",
+   "company_name": "Apple Inc.",
+   "owner_name": "Newstead Jennifer",
+   "owner_title": "SVP, GC and Government Affairs",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 2398.0,
+   "price": 350.93,
+   "value": 841530.14,
+   "shares_after": 20404.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320193/0001140361-26-046868.txt",
+   "price_at_trade": 351.19,
+   "price_now": 346.85,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.2
+  },
   {
    "ticker": "AAPL",
    "company_name": "Apple Inc.",

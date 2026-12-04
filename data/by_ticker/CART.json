@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "CART",
  "company": {
   "name": "Maplebear Inc.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "CART",
+   "company_name": "Maplebear Inc.",
+   "owner_name": "Rogers Chris",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 12748.0,
+   "price": 57.0896,
+   "value": 727778.22,
+   "shares_after": 811937.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1579091/0002082930-26-000026.txt",
+   "price_at_trade": 57.17,
+   "price_now": 56.82,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -0.6
+  },
+  {
+   "ticker": "CART",
+   "company_name": "Maplebear Inc.",
+   "owner_name": "Rogers Chris",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 12748.0,
+   "price": 57.0896,
+   "value": 727778.22,
+   "shares_after": 811937.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2082930/0002082930-26-000026.txt",
+   "price_at_trade": 57.17,
+   "price_now": 56.82,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -0.6
+  },
   {
    "ticker": "CART",
    "company_name": "Maplebear Inc.",

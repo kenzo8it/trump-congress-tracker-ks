@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-04T11:25+00:00",
+ "ticker": "SKYQ",
+ "company": {
+  "name": "Sky Quarry Inc.",
+  "cik": 1812447,
+  "sic": 4955,
+  "industry": "Hazardous Waste Management",
+  "sector": "Energy & Utilities"
+ },
+ "price_now": 1.16,
+ "price_date": "2026-12-03",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "SKYQ",
+   "company_name": "Sky Quarry Inc.",
+   "owner_name": "LAUN MARCUS G",
+   "owner_title": "Director, Interim CEO, Pres",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 5000.0,
+   "price": 0.87,
+   "value": 4350.0,
+   "shares_after": 221622.25,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1464400/0001096906-26-001925.txt",
+   "price_at_trade": 0.95,
+   "price_now": 1.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 22.1
+  },
+  {
+   "ticker": "SKYQ",
+   "company_name": "Sky Quarry Inc.",
+   "owner_name": "LAUN MARCUS G",
+   "owner_title": "Director, Interim CEO, Pres",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 5000.0,
+   "price": 0.87,
+   "value": 4350.0,
+   "shares_after": 221622.25,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1812447/0001096906-26-001925.txt",
+   "price_at_trade": 0.95,
+   "price_now": 1.16,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 22.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "VRT",
  "company": {
   "name": "Vertiv Holdings Co",
@@ -247,7 +247,46 @@
    "last_trade": "2026-01-30"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "VRT",
+   "company_name": "Vertiv Holdings Co",
+   "owner_name": "MONSER EDWARD L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 15287.0,
+   "price": 200.0,
+   "value": 3057400.0,
+   "shares_after": 16500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1183480/0001628280-26-077115.txt",
+   "price_at_trade": 202.65,
+   "price_now": 205.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
+  },
+  {
+   "ticker": "VRT",
+   "company_name": "Vertiv Holdings Co",
+   "owner_name": "MONSER EDWARD L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 15287.0,
+   "price": 200.0,
+   "value": 3057400.0,
+   "shares_after": 16500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674101/0001628280-26-077115.txt",
+   "price_at_trade": 202.65,
+   "price_now": 205.54,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": 1.4
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

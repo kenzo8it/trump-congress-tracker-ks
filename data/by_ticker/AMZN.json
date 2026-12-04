@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "AMZN",
  "company": {
   "name": "AMAZON COM INC",
@@ -1286,6 +1286,44 @@
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "AMZN",
+   "company_name": "AMAZON COM INC",
+   "owner_name": "Herrington Douglas J",
+   "owner_title": "CEO Worldwide Amazon Stores",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 254.52,
+   "value": 254520.0,
+   "shares_after": 487835.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000060.txt",
+   "price_at_trade": 262.48,
+   "price_now": 258.78,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.4
+  },
+  {
+   "ticker": "AMZN",
+   "company_name": "AMAZON COM INC",
+   "owner_name": "Herrington Douglas J",
+   "owner_title": "CEO Worldwide Amazon Stores",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-03",
+   "shares": 1000.0,
+   "price": 254.52,
+   "value": 254520.0,
+   "shares_after": 487835.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001018724-26-000060.txt",
+   "price_at_trade": 262.48,
+   "price_now": 258.78,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.4
+  },
   {
    "ticker": "AMZN",
    "company_name": "AMAZON COM INC",
@@ -3261,44 +3299,6 @@
    "price_now": 258.78,
    "price_now_date": "2026-12-03",
    "total_return_pct": 0.4
-  },
-  {
-   "ticker": "AMZN",
-   "company_name": "AMAZON COM INC",
-   "owner_name": "Herrington Douglas J",
-   "owner_title": "CEO Worldwide Amazon Stores",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-04",
-   "shares": 1000.0,
-   "price": 243.47,
-   "value": 243470.0,
-   "shares_after": 473681.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000028.txt",
-   "price_at_trade": 245.63,
-   "price_now": 258.78,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 5.4
-  },
-  {
-   "ticker": "AMZN",
-   "company_name": "AMAZON COM INC",
-   "owner_name": "Herrington Douglas J",
-   "owner_title": "CEO Worldwide Amazon Stores",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-02",
-   "reported_date": "2026-11-04",
-   "shares": 1000.0,
-   "price": 243.47,
-   "value": 243470.0,
-   "shares_after": 473681.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000028.txt",
-   "price_at_trade": 245.63,
-   "price_now": 258.78,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 5.4
   }
  ],
  "trump_trades": [

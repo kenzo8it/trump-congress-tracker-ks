@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:53+00:00",
+ "updated": "2026-12-04T11:25+00:00",
  "ticker": "FOX",
  "company": {
   "name": "Fox Corp",
@@ -80,7 +80,46 @@
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "FOX",
+   "company_name": "Fox Corp",
+   "owner_name": "Ryan Paul D",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 5102.0,
+   "price": 68.72,
+   "value": 350609.44,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1754301/0001628280-26-077282.txt",
+   "price_at_trade": 60.91,
+   "price_now": 60.14,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.3
+  },
+  {
+   "ticker": "FOX",
+   "company_name": "Fox Corp",
+   "owner_name": "Ryan Paul D",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-03",
+   "shares": 5102.0,
+   "price": 68.72,
+   "value": 350609.44,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1769066/0001628280-26-077282.txt",
+   "price_at_trade": 60.91,
+   "price_now": 60.14,
+   "price_now_date": "2026-12-03",
+   "total_return_pct": -1.3
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
