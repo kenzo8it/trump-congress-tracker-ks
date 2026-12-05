@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "NEM",
  "company": {
   "name": "NEWMONT Corp /DE/",
@@ -8,8 +8,8 @@
   "industry": "Gold and Silver Ores",
   "sector": "Materials & Mining"
  },
- "price_now": 110.84,
- "price_date": "2026-12-03",
+ "price_now": 114.43,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "NEM",
+   "company_name": "NEWMONT Corp /DE/",
+   "owner_name": "Tabolt Brian",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 5814.0,
+   "price": 112.25,
+   "value": 652621.5,
+   "shares_after": 23510.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/0001600664-26-000012.txt",
+   "price_at_trade": 110.84,
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 3.2
+  },
+  {
+   "ticker": "NEM",
+   "company_name": "NEWMONT Corp /DE/",
+   "owner_name": "Tabolt Brian",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 5814.0,
+   "price": 112.25,
+   "value": 652621.5,
+   "shares_after": 23510.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1600664/0001600664-26-000012.txt",
+   "price_at_trade": 110.84,
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 3.2
+  },
   {
    "ticker": "NEM",
    "company_name": "NEWMONT Corp /DE/",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/0001936354-26-000026.txt",
    "price_at_trade": 106.07,
-   "price_now": 110.84,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 7.9
   },
   {
    "ticker": "NEM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/0001994131-26-000016.txt",
    "price_at_trade": 106.07,
-   "price_now": 110.84,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 7.9
   },
   {
    "ticker": "NEM",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936354/0001936354-26-000026.txt",
    "price_at_trade": 106.07,
-   "price_now": 110.84,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 7.9
   },
   {
    "ticker": "NEM",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1994131/0001994131-26-000016.txt",
    "price_at_trade": 106.07,
-   "price_now": 110.84,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5
+   "price_now": 114.43,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 7.9
   }
  ],
  "trump_trades": [],

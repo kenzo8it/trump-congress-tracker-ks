@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "WH",
  "company": {
   "name": "WYNDHAM HOTELS & RESORTS, INC.",
@@ -8,8 +8,8 @@
   "industry": "Hotels & Motels",
   "sector": "Retail & Consumer"
  },
- "price_now": 80.1,
- "price_date": "2026-12-03",
+ "price_now": 78.57,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "WH",
+   "company_name": "WYNDHAM HOTELS & RESORTS, INC.",
+   "owner_name": "HOLMES STEPHEN P",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 21000.0,
+   "price": 80.5632,
+   "value": 1691827.2,
+   "shares_after": 304371.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1028284/0001028284-26-000016.txt",
+   "price_at_trade": 80.1,
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.9
+  },
+  {
+   "ticker": "WH",
+   "company_name": "WYNDHAM HOTELS & RESORTS, INC.",
+   "owner_name": "HOLMES STEPHEN P",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 4000.0,
+   "price": 81.0833,
+   "value": 324333.2,
+   "shares_after": 300371.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1028284/0001028284-26-000016.txt",
+   "price_at_trade": 80.1,
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.9
+  },
+  {
+   "ticker": "WH",
+   "company_name": "WYNDHAM HOTELS & RESORTS, INC.",
+   "owner_name": "HOLMES STEPHEN P",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 21000.0,
+   "price": 80.5632,
+   "value": 1691827.2,
+   "shares_after": 304371.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1722684/0001028284-26-000016.txt",
+   "price_at_trade": 80.1,
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.9
+  },
+  {
+   "ticker": "WH",
+   "company_name": "WYNDHAM HOTELS & RESORTS, INC.",
+   "owner_name": "HOLMES STEPHEN P",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 4000.0,
+   "price": 81.0833,
+   "value": 324333.2,
+   "shares_after": 300371.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1722684/0001028284-26-000016.txt",
+   "price_at_trade": 80.1,
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.9
+  },
   {
    "ticker": "WH",
    "company_name": "WYNDHAM HOTELS & RESORTS, INC.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1722684/0001738507-26-000004.txt",
    "price_at_trade": 80.05,
-   "price_now": 80.1,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.1
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.8
   },
   {
    "ticker": "WH",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1738507/0001738507-26-000004.txt",
    "price_at_trade": 80.05,
-   "price_now": 80.1,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.1
+   "price_now": 78.57,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.8
   }
  ],
  "trump_trades": [],

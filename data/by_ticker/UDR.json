@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "UDR",
  "company": {
   "name": "UDR, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 37.07,
- "price_date": "2026-12-03",
+ "price_now": 37.37,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 35.47,
-   "price_now": 37.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5,
+   "price_now": 37.37,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.4,
    "days_to_disclose": 316,
    "late_filing": true
   },
@@ -72,9 +72,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 35.47,
-   "price_now": 37.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.5,
+   "price_now": 37.37,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.4,
    "days_to_disclose": 316,
    "late_filing": true
   }
@@ -89,54 +89,15 @@
    "ticker": "UDR",
    "est_shares": 225.6,
    "avg_price": 35.47,
-   "price_now": 37.07,
-   "est_position_value": 8361,
-   "total_return_pct": 4.5,
-   "total_return_usd": 361,
+   "price_now": 37.37,
+   "est_position_value": 8429,
+   "total_return_pct": 5.4,
+   "total_return_usd": 429,
    "first_buy": "2025-09-23",
    "last_trade": "2025-09-23"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "UDR",
-   "company_name": "UDR, Inc.",
-   "owner_name": "Lacy Michael D",
-   "owner_title": "SVP-COO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-04",
-   "reported_date": "2026-11-05",
-   "shares": 10000.0,
-   "price": 36.48,
-   "value": 364800.0,
-   "shares_after": 783.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1827142/0001827142-26-000006.txt",
-   "price_at_trade": 37.07,
-   "price_now": 37.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -0.0
-  },
-  {
-   "ticker": "UDR",
-   "company_name": "UDR, Inc.",
-   "owner_name": "Lacy Michael D",
-   "owner_title": "SVP-COO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-04",
-   "reported_date": "2026-11-05",
-   "shares": 10000.0,
-   "price": 36.48,
-   "value": 364800.0,
-   "shares_after": 783.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/74208/0001827142-26-000006.txt",
-   "price_at_trade": 37.07,
-   "price_now": 37.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -0.0
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

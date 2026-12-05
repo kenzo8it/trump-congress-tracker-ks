@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "WKC",
  "company": {
   "name": "WORLD KINECT CORP",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
   "sector": "Other"
  },
- "price_now": 36.97,
- "price_date": "2026-12-03",
+ "price_now": 37.32,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,44 @@
   {
    "ticker": "WKC",
    "company_name": "WORLD KINECT CORP",
+   "owner_name": "KASBAR MICHAEL J",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 10000.0,
+   "price": 36.5558,
+   "value": 365558.0,
+   "shares_after": 936450.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1242793/0001193125-26-488402.txt",
+   "price_at_trade": 36.43,
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "WKC",
+   "company_name": "WORLD KINECT CORP",
+   "owner_name": "KASBAR MICHAEL J",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 10000.0,
+   "price": 36.5558,
+   "value": 365558.0,
+   "shares_after": 936450.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/789460/0001193125-26-488402.txt",
+   "price_at_trade": 36.43,
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "WKC",
+   "company_name": "WORLD KINECT CORP",
    "owner_name": "Benitez Jorge L.",
    "owner_title": "Director",
    "trade_type": "SELL",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628995/0001193125-26-451922.txt",
    "price_at_trade": 36.64,
-   "price_now": 36.97,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.9
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "WKC",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/789460/0001193125-26-451922.txt",
    "price_at_trade": 36.64,
-   "price_now": 36.97,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.9
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "WKC",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628995/0001193125-26-451922.txt",
    "price_at_trade": 38.0,
-   "price_now": 36.97,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -2.7
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.8
   },
   {
    "ticker": "WKC",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/789460/0001193125-26-451922.txt",
    "price_at_trade": 38.0,
-   "price_now": 36.97,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -2.7
+   "price_now": 37.32,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.8
   }
  ],
  "trump_trades": [],

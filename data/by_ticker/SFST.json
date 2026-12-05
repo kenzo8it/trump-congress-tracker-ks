@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "SFST",
  "company": {
   "name": "SOUTHERN FIRST BANCSHARES INC",
@@ -8,8 +8,8 @@
   "industry": "National Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 55.56,
- "price_date": "2026-12-03",
+ "price_now": 55.4,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -35,9 +35,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1090009/0001090009-26-000110.txt",
    "price_at_trade": 57.8,
-   "price_now": 55.56,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -3.9
+   "price_now": 55.4,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -4.2
   },
   {
    "ticker": "SFST",
@@ -54,9 +54,47 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1243357/0001090009-26-000110.txt",
    "price_at_trade": 57.8,
-   "price_now": 55.56,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -3.9
+   "price_now": 55.4,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -4.2
+  },
+  {
+   "ticker": "SFST",
+   "company_name": "SOUTHERN FIRST BANCSHARES INC",
+   "owner_name": "Lattimore Ray",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-19",
+   "reported_date": "2026-12-04",
+   "shares": 256.61,
+   "price": 58.45,
+   "value": 14998.85,
+   "shares_after": 870.39,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090009/0001090009-26-000112.txt",
+   "price_at_trade": 57.9,
+   "price_now": 55.4,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -4.3
+  },
+  {
+   "ticker": "SFST",
+   "company_name": "SOUTHERN FIRST BANCSHARES INC",
+   "owner_name": "Lattimore Ray",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-19",
+   "reported_date": "2026-12-04",
+   "shares": 256.61,
+   "price": 58.45,
+   "value": 14998.85,
+   "shares_after": 870.39,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1866854/0001090009-26-000112.txt",
+   "price_at_trade": 57.9,
+   "price_now": 55.4,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -4.3
   }
  ],
  "trump_trades": [],

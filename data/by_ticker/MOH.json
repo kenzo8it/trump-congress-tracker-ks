@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "MOH",
  "company": {
   "name": "MOLINA HEALTHCARE, INC.",
@@ -8,8 +8,8 @@
   "industry": "Hospital & Medical Service Plans",
   "sector": "Healthcare"
  },
- "price_now": 210.08,
- "price_date": "2026-12-03",
+ "price_now": 215.15,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,15 +42,91 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 141.03,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 49.0,
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 52.6,
    "days_to_disclose": 33,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "MOH",
+   "company_name": "MOLINA HEALTHCARE, INC.",
+   "owner_name": "ROMNEY RONNA",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 234.0,
+   "price": 204.92,
+   "value": 47951.28,
+   "shares_after": 17939.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001206684-26-000012.txt",
+   "price_at_trade": 210.08,
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "MOH",
+   "company_name": "MOLINA HEALTHCARE, INC.",
+   "owner_name": "HEBERT MAURICE",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 600.0,
+   "price": 208.5,
+   "value": 125100.0,
+   "shares_after": 12215.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001267043-26-000006.txt",
+   "price_at_trade": 210.08,
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "MOH",
+   "company_name": "MOLINA HEALTHCARE, INC.",
+   "owner_name": "ROMNEY RONNA",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 234.0,
+   "price": 204.92,
+   "value": 47951.28,
+   "shares_after": 17939.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1206684/0001206684-26-000012.txt",
+   "price_at_trade": 210.08,
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "MOH",
+   "company_name": "MOLINA HEALTHCARE, INC.",
+   "owner_name": "HEBERT MAURICE",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 600.0,
+   "price": 208.5,
+   "value": 125100.0,
+   "shares_after": 12215.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1267043/0001267043-26-000006.txt",
+   "price_at_trade": 210.08,
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.4
+  },
   {
    "ticker": "MOH",
    "company_name": "MOLINA HEALTHCARE, INC.",
@@ -66,9 +142,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001211493-26-000010.txt",
    "price_at_trade": 233.09,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -9.9
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "MOH",
@@ -85,9 +161,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1211493/0001211493-26-000010.txt",
    "price_at_trade": 233.09,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -9.9
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "MOH",
@@ -104,9 +180,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001228861-26-000012.txt",
    "price_at_trade": 209.49,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.3
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.7
   },
   {
    "ticker": "MOH",
@@ -123,9 +199,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1228861/0001228861-26-000012.txt",
    "price_at_trade": 209.49,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.3
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.7
   },
   {
    "ticker": "MOH",
@@ -142,9 +218,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001555603-26-000008.txt",
    "price_at_trade": 206.35,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 1.8
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.3
   },
   {
    "ticker": "MOH",
@@ -161,9 +237,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179929/0001649773-26-000010.txt",
    "price_at_trade": 206.35,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 1.8
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.3
   },
   {
    "ticker": "MOH",
@@ -180,9 +256,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1555603/0001555603-26-000008.txt",
    "price_at_trade": 206.35,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 1.8
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.3
   },
   {
    "ticker": "MOH",
@@ -199,9 +275,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1649773/0001649773-26-000010.txt",
    "price_at_trade": 206.35,
-   "price_now": 210.08,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 1.8
+   "price_now": 215.15,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.3
   }
  ],
  "trump_trades": [
@@ -218,8 +294,8 @@
    "source_url": "https://www.benzinga.com/news/politics/26/05/52576337/trump-q1-2026-trade-disclosure-nvidia-amd-palantir-microsoft-oracle",
    "price_at_trade": 135.24,
    "price_basis": "price on trade date",
-   "price_now": 210.08,
-   "total_return_pct": 55.3
+   "price_now": 215.15,
+   "total_return_pct": 59.1
   }
  ],
  "trump_sponsor": [],

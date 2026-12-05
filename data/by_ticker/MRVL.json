@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "MRVL",
  "company": {
   "name": "Marvell Technology, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 161.45,
- "price_date": "2026-12-03",
+ "price_now": 151.91,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Harriet M. Hageman",
+   "state_district": "WY00",
+   "reported_date": "2026-12-03",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "owner": "spouse",
+   "asset": "Marvell Technology, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "MRVL",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-17",
+   "notified_date": "2026-11-17",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "H001096",
+   "party": "Republican",
+   "state": "WY",
+   "company_name": "Marvell Technology, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on the Judiciary"
+   ],
+   "price_at_trade": 148.74,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 2.1,
+   "days_to_disclose": 16,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Maria Elvira Salazar",
@@ -42,9 +74,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 258.89,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -37.6,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -41.3,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -74,9 +106,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 229.66,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -29.7,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -33.9,
    "days_to_disclose": 68,
    "late_filing": true
   },
@@ -104,9 +136,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 188.64,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -14.4,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -19.5,
    "days_to_disclose": 49,
    "late_filing": true
   },
@@ -134,9 +166,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 109.4,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 47.6,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 38.9,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -164,9 +196,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 107.01,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 50.9,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 42.0,
    "days_to_disclose": 41,
    "late_filing": false
   },
@@ -194,9 +226,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 107.01,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 50.9,
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 42.0,
    "days_to_disclose": 41,
    "late_filing": false
   }
@@ -211,10 +243,10 @@
    "ticker": "MRVL",
    "est_shares": 42.4,
    "avg_price": 188.64,
-   "price_now": 161.45,
-   "est_position_value": 6847,
-   "total_return_pct": -14.4,
-   "total_return_usd": -1153,
+   "price_now": 151.91,
+   "est_position_value": 6443,
+   "total_return_pct": -19.5,
+   "total_return_usd": -1558,
    "first_buy": "2026-07-17",
    "last_trade": "2026-07-17"
   },
@@ -227,30 +259,12 @@
    "ticker": "MRVL",
    "est_shares": 149.5,
    "avg_price": 107.01,
-   "price_now": 161.45,
-   "est_position_value": 24141,
-   "total_return_pct": 50.9,
-   "total_return_usd": 8140,
+   "price_now": 151.91,
+   "est_position_value": 22715,
+   "total_return_pct": 42.0,
+   "total_return_usd": 6714,
    "first_buy": "2026-04-02",
    "last_trade": "2026-04-02"
-  },
-  {
-   "name": "Harriet M. Hageman",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "WY",
-   "committee_overlap": [
-    "House Committee on the Judiciary"
-   ],
-   "ticker": "MRVL",
-   "est_shares": 34.8,
-   "avg_price": 229.66,
-   "price_now": 161.45,
-   "est_position_value": 5624,
-   "total_return_pct": -29.7,
-   "total_return_usd": -2376,
-   "first_buy": "2026-09-16",
-   "last_trade": "2026-09-16"
   },
   {
    "name": "Maria Elvira Salazar",
@@ -261,10 +275,10 @@
    "ticker": "MRVL",
    "est_shares": 266.2,
    "avg_price": 109.4,
-   "price_now": 161.45,
-   "est_position_value": 42974,
-   "total_return_pct": 47.6,
-   "total_return_usd": 13854,
+   "price_now": 151.91,
+   "est_position_value": 40435,
+   "total_return_pct": 38.9,
+   "total_return_usd": 11315,
    "first_buy": "2026-04-06",
    "last_trade": "2026-09-24"
   }
@@ -285,9 +299,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1676204/0001628280-26-076881.txt",
    "price_at_trade": 153.67,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 5.1
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "MRVL",
@@ -304,9 +318,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/0001628280-26-076881.txt",
    "price_at_trade": 153.67,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 5.1
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.1
   },
   {
    "ticker": "MRVL",
@@ -323,9 +337,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1381430/0001628280-26-074618.txt",
    "price_at_trade": 145.36,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 11.1
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "MRVL",
@@ -342,9 +356,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/0001628280-26-074618.txt",
    "price_at_trade": 145.36,
-   "price_now": 161.45,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 11.1
+   "price_now": 151.91,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.5
   }
  ],
  "trump_trades": [],

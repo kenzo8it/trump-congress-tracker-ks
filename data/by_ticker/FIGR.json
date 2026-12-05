@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "FIGR",
  "company": {
   "name": "Figure Technology Solutions, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Loan Brokers",
   "sector": "Financials"
  },
- "price_now": 26.06,
- "price_date": "2026-12-03",
+ "price_now": 26.34,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FIGR",
+   "company_name": "Figure Technology Solutions, Inc.",
+   "owner_name": "Kgil Minchung",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 3.8095,
+   "price": 26.25,
+   "value": 100.0,
+   "shares_after": 3.8095,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2064124/0001493152-26-055448.txt",
+   "price_at_trade": 26.34,
+   "price_now": 26.34,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "FIGR",
+   "company_name": "Figure Technology Solutions, Inc.",
+   "owner_name": "Kgil Minchung",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 3.8095,
+   "price": 26.25,
+   "value": 100.0,
+   "shares_after": 3.8095,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2082547/0001493152-26-055448.txt",
+   "price_at_trade": 26.34,
+   "price_now": 26.34,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "FIGR",
    "company_name": "Figure Technology Solutions, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2064124/0001493152-26-053068.txt",
    "price_at_trade": 25.36,
-   "price_now": 26.06,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.8
+   "price_now": 26.34,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 3.9
   },
   {
    "ticker": "FIGR",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2083541/0001493152-26-053068.txt",
    "price_at_trade": 25.36,
-   "price_now": 26.06,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.8
+   "price_now": 26.34,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 3.9
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "BJRI",
  "company": {
   "name": "BJs RESTAURANTS INC",
@@ -8,8 +8,8 @@
   "industry": "Retail-Eating  Places",
   "sector": "Retail & Consumer"
  },
- "price_now": 64.68,
- "price_date": "2026-12-03",
+ "price_now": 66.7,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BJRI",
+   "company_name": "BJs RESTAURANTS INC",
+   "owner_name": "Pinsak Christopher P",
+   "owner_title": "EVP & Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 1662.0,
+   "price": 65.0,
+   "value": 108030.0,
+   "shares_after": 16719.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-488720.txt",
+   "price_at_trade": 66.7,
+   "price_now": 66.7,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "BJRI",
+   "company_name": "BJs RESTAURANTS INC",
+   "owner_name": "Pinsak Christopher P",
+   "owner_title": "EVP & Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 1662.0,
+   "price": 65.0,
+   "value": 108030.0,
+   "shares_after": 16719.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1512516/0001193125-26-488720.txt",
+   "price_at_trade": 66.7,
+   "price_now": 66.7,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "BJRI",
    "company_name": "BJs RESTAURANTS INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-480493.txt",
    "price_at_trade": 63.25,
-   "price_now": 64.68,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.3
+   "price_now": 66.7,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.5
   },
   {
    "ticker": "BJRI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1238875/0001193125-26-480493.txt",
    "price_at_trade": 63.25,
-   "price_now": 64.68,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.3
+   "price_now": 66.7,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.5
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "BKKT",
  "company": {
   "name": "Bakkt, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 2.09,
- "price_date": "2026-12-03",
+ "price_now": 1.95,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Baes Nicholas",
    "owner_title": "Chief Operating Officer",
    "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 1518.0,
+   "price": 2.35,
+   "value": 3567.3,
+   "shares_after": 126267.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1820302/0001628280-26-077414.txt",
+   "price_at_trade": 2.42,
+   "price_now": 1.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -19.4
+  },
+  {
+   "ticker": "BKKT",
+   "company_name": "Bakkt, Inc.",
+   "owner_name": "Baes Nicholas",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 1518.0,
+   "price": 2.35,
+   "value": 3567.3,
+   "shares_after": 126267.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2043681/0001628280-26-077414.txt",
+   "price_at_trade": 2.42,
+   "price_now": 1.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -19.4
+  },
+  {
+   "ticker": "BKKT",
+   "company_name": "Bakkt, Inc.",
+   "owner_name": "Baes Nicholas",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "SELL",
    "traded_date": "2026-11-18",
    "reported_date": "2026-11-20",
    "shares": 6989.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820302/0001628280-26-075304.txt",
    "price_at_trade": 2.75,
-   "price_now": 2.09,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -24.0
+   "price_now": 1.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -29.1
   },
   {
    "ticker": "BKKT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043681/0001628280-26-075304.txt",
    "price_at_trade": 2.75,
-   "price_now": 2.09,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -24.0
+   "price_now": 1.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -29.1
   }
  ],
  "trump_trades": [],

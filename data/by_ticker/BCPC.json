@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "BCPC",
  "company": {
   "name": "BALCHEM CORP",
@@ -8,8 +8,8 @@
   "industry": "Chemicals & Allied Products",
   "sector": "Materials & Mining"
  },
- "price_now": 165.1,
- "price_date": "2026-12-03",
+ "price_now": 163.55,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 165.76,
-   "price_now": 165.1,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -0.4,
+   "price_now": 163.55,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.3,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 162.15,
-   "price_now": 165.1,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 1.8,
+   "price_now": 163.55,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.9,
    "days_to_disclose": 56,
    "late_filing": true
   }
@@ -89,15 +89,54 @@
    "ticker": "BCPC",
    "est_shares": 97.6,
    "avg_price": 163.94,
-   "price_now": 165.1,
-   "est_position_value": 16115,
-   "total_return_pct": 0.7,
-   "total_return_usd": 114,
+   "price_now": 163.55,
+   "est_position_value": 15963,
+   "total_return_pct": -0.2,
+   "total_return_usd": -38,
    "first_buy": "2026-07-10",
    "last_trade": "2026-09-17"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "BCPC",
+   "company_name": "BALCHEM CORP",
+   "owner_name": "van Gunsteren Job Leonard",
+   "owner_title": "SVP and GM, Specialty Products",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 46.0,
+   "price": 168.1002,
+   "value": 7732.61,
+   "shares_after": 10149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1906287/0001140361-26-047030.txt",
+   "price_at_trade": 166.39,
+   "price_now": 163.55,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.7
+  },
+  {
+   "ticker": "BCPC",
+   "company_name": "BALCHEM CORP",
+   "owner_name": "van Gunsteren Job Leonard",
+   "owner_title": "SVP and GM, Specialty Products",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 46.0,
+   "price": 168.1002,
+   "value": 7732.61,
+   "shares_after": 10149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/9326/0001140361-26-047030.txt",
+   "price_at_trade": 166.39,
+   "price_now": 163.55,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -1.7
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

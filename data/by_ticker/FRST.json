@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "FRST",
  "company": {
   "name": "Primis Financial Corp.",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 13.6,
- "price_date": "2026-12-03",
+ "price_now": 13.48,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FRST",
+   "company_name": "Primis Financial Corp.",
+   "owner_name": "Saunders Jason Brock",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.51,
+   "value": 6755.0,
+   "shares_after": 2500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-488233.txt",
+   "price_at_trade": 13.48,
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "FRST",
+   "company_name": "Primis Financial Corp.",
+   "owner_name": "Saunders Jason Brock",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.6,
+   "value": 6800.0,
+   "shares_after": 3000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-488233.txt",
+   "price_at_trade": 13.48,
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "FRST",
+   "company_name": "Primis Financial Corp.",
+   "owner_name": "Saunders Jason Brock",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.51,
+   "value": 6755.0,
+   "shares_after": 2500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1503684/0001193125-26-488233.txt",
+   "price_at_trade": 13.48,
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "FRST",
+   "company_name": "Primis Financial Corp.",
+   "owner_name": "Saunders Jason Brock",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 500.0,
+   "price": 13.6,
+   "value": 6800.0,
+   "shares_after": 3000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1503684/0001193125-26-488233.txt",
+   "price_at_trade": 13.48,
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "FRST",
    "company_name": "Primis Financial Corp.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-486846.txt",
    "price_at_trade": 13.6,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.0
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -0.9
   },
   {
    "ticker": "FRST",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2142452/0001193125-26-486846.txt",
    "price_at_trade": 13.6,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 0.0
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -0.9
   },
   {
    "ticker": "FRST",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "FRST",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "FRST",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "FRST",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1503684/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "FRST",
@@ -149,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1503684/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "FRST",
@@ -168,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1503684/0001193125-26-487327.txt",
    "price_at_trade": 13.77,
-   "price_now": 13.6,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -1.2
+   "price_now": 13.48,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -2.1
   }
  ],
  "trump_trades": [],

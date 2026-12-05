@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "PGY",
  "company": {
   "name": "Pagaya Technologies Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 15.15,
- "price_date": "2026-12-03",
+ "price_now": 14.95,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PGY",
+   "company_name": "Pagaya Technologies Ltd.",
+   "owner_name": "Vieira Cory",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 3143.0,
+   "price": 15.0,
+   "value": 47145.0,
+   "shares_after": 27225.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1883085/0001628280-26-077448.txt",
+   "price_at_trade": 15.41,
+   "price_now": 14.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -3.0
+  },
+  {
+   "ticker": "PGY",
+   "company_name": "Pagaya Technologies Ltd.",
+   "owner_name": "Vieira Cory",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 3143.0,
+   "price": 15.0,
+   "value": 47145.0,
+   "shares_after": 27225.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2047689/0001628280-26-077448.txt",
+   "price_at_trade": 15.41,
+   "price_now": 14.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -3.0
+  },
   {
    "ticker": "PGY",
    "company_name": "Pagaya Technologies Ltd.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1814297/0001628280-26-073559.txt",
    "price_at_trade": 17.21,
-   "price_now": 15.15,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -12.0
+   "price_now": 14.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -13.1
   },
   {
    "ticker": "PGY",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1883085/0001628280-26-073559.txt",
    "price_at_trade": 17.21,
-   "price_now": 15.15,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": -12.0
+   "price_now": 14.95,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": -13.1
   }
  ],
  "trump_trades": [],

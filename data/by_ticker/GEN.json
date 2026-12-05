@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "GEN",
  "company": {
   "name": "Gen Digital Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 31.32,
- "price_date": "2026-12-03",
+ "price_now": 32.27,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 18.65,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 67.9,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 73.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.57,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 17.9,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 21.5,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -106,9 +106,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.71,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 17.2,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 20.8,
    "days_to_disclose": 288,
    "late_filing": true
   },
@@ -138,9 +138,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.71,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 17.2,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 20.8,
    "days_to_disclose": 288,
    "late_filing": true
   }
@@ -155,15 +155,53 @@
    "ticker": "GEN",
    "est_shares": 429.0,
    "avg_price": 18.65,
-   "price_now": 31.32,
-   "est_position_value": 13436,
-   "total_return_pct": 67.9,
-   "total_return_usd": 5435,
+   "price_now": 32.27,
+   "est_position_value": 13843,
+   "total_return_pct": 73.0,
+   "total_return_usd": 5843,
    "first_buy": "2026-04-14",
    "last_trade": "2026-04-14"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "Vlcek Ondrej",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 247510.0,
+   "price": 32.12,
+   "value": 7950021.2,
+   "shares_after": 3091691.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1911039/0001911039-26-000004.txt",
+   "price_at_trade": 32.27,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "Vlcek Ondrej",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-04",
+   "shares": 247510.0,
+   "price": 32.12,
+   "value": 7950021.2,
+   "shares_after": 3091691.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0001911039-26-000004.txt",
+   "price_at_trade": 32.27,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "GEN",
    "company_name": "Gen Digital Inc.",
@@ -179,9 +217,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1817767/0000849399-26-000087.txt",
    "price_at_trade": 30.47,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.8
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "GEN",
@@ -198,9 +236,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0000849399-26-000087.txt",
    "price_at_trade": 30.47,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 2.8
+   "price_now": 32.27,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 5.9
   }
  ],
  "trump_trades": [],

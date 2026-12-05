@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:25+00:00",
+ "updated": "2026-12-05T03:57+00:00",
  "ticker": "FLR",
  "company": {
   "name": "FLUOR CORP",
@@ -8,8 +8,8 @@
   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
   "sector": "Construction & Industrials"
  },
- "price_now": 52.07,
- "price_date": "2026-12-03",
+ "price_now": 52.3,
+ "price_date": "2026-12-04",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 40.4,
-   "price_now": 52.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 28.9,
+   "price_now": 52.3,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 29.5,
    "days_to_disclose": 28,
    "late_filing": false
   }
@@ -66,9 +66,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1124198/0002011864-26-000009.txt",
    "price_at_trade": 49.99,
-   "price_now": 52.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.2
+   "price_now": 52.3,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.6
   },
   {
    "ticker": "FLR",
@@ -85,24 +85,12 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2011864/0002011864-26-000009.txt",
    "price_at_trade": 49.99,
-   "price_now": 52.07,
-   "price_now_date": "2026-12-03",
-   "total_return_pct": 4.2
+   "price_now": 52.3,
+   "price_now_date": "2026-12-04",
+   "total_return_pct": 4.6
   }
  ],
  "trump_trades": [],
  "trump_sponsor": [],
- "contracts": [
-  {
-   "award_id": "70FB8026F00000077",
-   "recipient": "FLUOR FEDERAL SERVICES INC",
-   "ticker": "FLR",
-   "amount": 38440010.75,
-   "agency": "Department of Homeland Security",
-   "sub_agency": "Federal Emergency Management Agency",
-   "start_date": "2026-09-14",
-   "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE HERMIT'S PEAK CALF CANYON CLAIMS OFFICE CLAIMS REVIEW TECHNICAL SUPPORT",
-   "source_url": "https://www.usaspending.gov/award/CONT_AWD_70FB8026F00000077_7022_70FB8024D00000003_7022"
-  }
- ]
+ "contracts": []
 }

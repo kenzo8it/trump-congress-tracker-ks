@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-05T03:57+00:00",
+ "ticker": "1314152",
+ "company": {},
+ "price_now": null,
+ "price_date": null,
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "1314152",
+   "company_name": "JLL Income Property Trust, Inc.",
+   "owner_name": "Zeigler Robin McBride",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 8904.72,
+   "price": 11.23,
+   "value": 100000.01,
+   "shares_after": 17719.737,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1314152/0001314152-26-000249.txt",
+   "price_at_trade": null,
+   "price_now": null,
+   "price_now_date": null,
+   "total_return_pct": null
+  },
+  {
+   "ticker": "1314152",
+   "company_name": "JLL Income Property Trust, Inc.",
+   "owner_name": "Zeigler Robin McBride",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 8904.72,
+   "price": 11.23,
+   "value": 100000.01,
+   "shares_after": 17719.737,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1670993/0001314152-26-000249.txt",
+   "price_at_trade": null,
+   "price_now": null,
+   "price_now_date": null,
+   "total_return_pct": null
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}
