@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:57+00:00",
+ "updated": "2026-12-06T03:31+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -1066,6 +1066,17 @@
    "last_trade": "2026-10-16"
   },
   {
+   "ticker": "SMEGF",
+   "est_shares": 131.5,
+   "avg_price": 121.72,
+   "price_now": 141.21,
+   "est_position_value": 18564,
+   "total_return_pct": 16.0,
+   "total_return_usd": 2563,
+   "first_buy": "2025-10-21",
+   "last_trade": "2025-11-19"
+  },
+  {
    "ticker": "CSGP",
    "est_shares": 554.8,
    "avg_price": 48.96,
@@ -1075,17 +1086,6 @@
    "total_return_usd": -8617,
    "first_buy": "2025-10-15",
    "last_trade": "2026-08-19"
-  },
-  {
-   "ticker": "SMEGF",
-   "est_shares": 131.5,
-   "avg_price": 121.72,
-   "price_now": 140.0,
-   "est_position_value": 18405,
-   "total_return_pct": 15.0,
-   "total_return_usd": 2404,
-   "first_buy": "2025-10-21",
-   "last_trade": "2025-11-19"
   },
   {
    "ticker": "CVLT",
@@ -1451,6 +1451,17 @@
    "last_trade": "2026-03-18"
   },
   {
+   "ticker": "BABAF",
+   "est_shares": 1214.3,
+   "avg_price": 18.97,
+   "price_now": 10.82,
+   "est_position_value": 13144,
+   "total_return_pct": -42.9,
+   "total_return_usd": -9891,
+   "first_buy": "2025-10-21",
+   "last_trade": "2026-03-27"
+  },
+  {
    "ticker": "AEIS",
    "est_shares": 59.2,
    "avg_price": 282.48,
@@ -1471,17 +1482,6 @@
    "total_return_usd": 5105,
    "first_buy": "2025-12-10",
    "last_trade": "2025-12-10"
-  },
-  {
-   "ticker": "BABAF",
-   "est_shares": 1214.3,
-   "avg_price": 18.97,
-   "price_now": 10.65,
-   "est_position_value": 12932,
-   "total_return_pct": -43.9,
-   "total_return_usd": -10104,
-   "first_buy": "2025-10-21",
-   "last_trade": "2026-03-27"
   },
   {
    "ticker": "AGX",
@@ -1902,17 +1902,6 @@
    "last_trade": "2026-10-20"
   },
   {
-   "ticker": "TCTZF",
-   "est_shares": 206.1,
-   "avg_price": 76.22,
-   "price_now": 43.25,
-   "est_position_value": 8912,
-   "total_return_pct": -43.3,
-   "total_return_usd": -6794,
-   "first_buy": "2025-10-21",
-   "last_trade": "2026-02-03"
-  },
-  {
    "ticker": "FERG",
    "est_shares": 34.4,
    "avg_price": 232.39,
@@ -1944,6 +1933,17 @@
    "total_return_usd": 1696,
    "first_buy": "2025-10-17",
    "last_trade": "2026-06-05"
+  },
+  {
+   "ticker": "TCTZF",
+   "est_shares": 206.1,
+   "avg_price": 76.22,
+   "price_now": 42.91,
+   "est_position_value": 8842,
+   "total_return_pct": -43.7,
+   "total_return_usd": -6864,
+   "first_buy": "2025-10-21",
+   "last_trade": "2026-02-03"
   },
   {
    "ticker": "KMI",
@@ -2012,17 +2012,6 @@
    "last_trade": "2026-04-14"
   },
   {
-   "ticker": "THLEF",
-   "est_shares": 30.1,
-   "avg_price": 265.61,
-   "price_now": 282.0,
-   "est_position_value": 8494,
-   "total_return_pct": 6.2,
-   "total_return_usd": 494,
-   "first_buy": "2026-05-11",
-   "last_trade": "2026-05-11"
-  },
-  {
    "ticker": "CMS",
    "est_shares": 117.9,
    "avg_price": 67.87,
@@ -2032,6 +2021,17 @@
    "total_return_usd": 402,
    "first_buy": "2026-10-20",
    "last_trade": "2026-10-20"
+  },
+  {
+   "ticker": "THLEF",
+   "est_shares": 30.1,
+   "avg_price": 265.61,
+   "price_now": 278.0,
+   "est_position_value": 8374,
+   "total_return_pct": 4.7,
+   "total_return_usd": 373,
+   "first_buy": "2026-05-11",
+   "last_trade": "2026-05-11"
   },
   {
    "ticker": "MRNA",
@@ -2631,10 +2631,10 @@
    "ticker": "XIACF",
    "est_shares": 1553.5,
    "avg_price": 4.81,
-   "price_now": 3.1,
-   "est_position_value": 4816,
-   "total_return_pct": -35.5,
-   "total_return_usd": -2653,
+   "price_now": 3.11,
+   "est_position_value": 4823,
+   "total_return_pct": -35.4,
+   "total_return_usd": -2645,
    "first_buy": "2025-10-21",
    "last_trade": "2026-02-20"
   },
@@ -4092,7 +4092,7 @@
    "committee_overlap": [],
    "price_at_trade": 0.0,
    "price_now": 0.0,
-   "price_now_date": "2026-12-03",
+   "price_now_date": "2026-12-04",
    "total_return_pct": 0.0,
    "days_to_disclose": 20,
    "late_filing": false
@@ -6549,7 +6549,7 @@
    "committee_overlap": [],
    "price_at_trade": 26.08,
    "price_now": 24.37,
-   "price_now_date": "2026-12-03",
+   "price_now_date": "2026-12-04",
    "total_return_pct": -6.5,
    "days_to_disclose": 24,
    "late_filing": false
@@ -14711,9 +14711,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 265.61,
-   "price_now": 282.0,
+   "price_now": 278.0,
    "price_now_date": "2026-12-04",
-   "total_return_pct": 6.2,
+   "total_return_pct": 4.7,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -18459,9 +18459,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 15.8,
-   "price_now": 10.65,
+   "price_now": 10.82,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -32.6,
+   "total_return_pct": -31.5,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -24956,9 +24956,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 4.82,
-   "price_now": 3.1,
+   "price_now": 3.11,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -35.7,
+   "total_return_pct": -35.6,
    "days_to_disclose": 17,
    "late_filing": false
   },
@@ -25140,9 +25140,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 21.38,
-   "price_now": 10.65,
+   "price_now": 10.82,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -50.2,
+   "total_return_pct": -49.4,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -28491,9 +28491,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 272.81,
-   "price_now": 256.0,
+   "price_now": 248.18,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -6.2,
+   "total_return_pct": -9.0,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -28876,9 +28876,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 73.04,
-   "price_now": 43.25,
+   "price_now": 42.91,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -40.8,
+   "total_return_pct": -41.3,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -29482,9 +29482,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 4.35,
-   "price_now": 3.1,
+   "price_now": 3.11,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -28.7,
+   "total_return_pct": -28.6,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -29728,9 +29728,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 18.81,
-   "price_now": 10.65,
+   "price_now": 10.82,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -43.4,
+   "total_return_pct": -42.5,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -32406,9 +32406,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 271.97,
-   "price_now": 256.0,
+   "price_now": 248.18,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -5.9,
+   "total_return_pct": -8.7,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -32618,9 +32618,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 77.0,
-   "price_now": 43.25,
+   "price_now": 42.91,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -43.8,
+   "total_return_pct": -44.3,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -33095,9 +33095,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 5.07,
-   "price_now": 3.1,
+   "price_now": 3.11,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -38.8,
+   "total_return_pct": -38.7,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -33279,9 +33279,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 20.8,
-   "price_now": 10.65,
+   "price_now": 10.82,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -48.8,
+   "total_return_pct": -48.0,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -34097,9 +34097,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 12.84,
-   "price_now": 6.99,
+   "price_now": 7.0,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -45.6,
+   "total_return_pct": -45.5,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -37286,9 +37286,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 269.09,
-   "price_now": 256.0,
+   "price_now": 248.18,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -4.9,
+   "total_return_pct": -7.8,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -37346,9 +37346,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 125.0,
-   "price_now": 140.0,
+   "price_now": 141.21,
    "price_now_date": "2026-12-04",
-   "total_return_pct": 12.0,
+   "total_return_pct": 13.0,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -37761,9 +37761,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 78.75,
-   "price_now": 43.25,
+   "price_now": 42.91,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -45.1,
+   "total_return_pct": -45.5,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -38452,9 +38452,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 4.97,
-   "price_now": 3.1,
+   "price_now": 3.11,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -37.6,
+   "total_return_pct": -37.5,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -38640,9 +38640,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 21.37,
-   "price_now": 10.65,
+   "price_now": 10.82,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -50.2,
+   "total_return_pct": -49.3,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -41149,9 +41149,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 282.32,
-   "price_now": 256.0,
+   "price_now": 248.18,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -9.3,
+   "total_return_pct": -12.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -41209,9 +41209,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 118.6,
-   "price_now": 140.0,
+   "price_now": 141.21,
    "price_now_date": "2026-12-04",
-   "total_return_pct": 18.0,
+   "total_return_pct": 19.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -41561,9 +41561,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 80.95,
-   "price_now": 43.25,
+   "price_now": 42.91,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -46.6,
+   "total_return_pct": -47.0,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -42063,9 +42063,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 5.96,
-   "price_now": 3.1,
+   "price_now": 3.11,
    "price_now_date": "2026-12-04",
-   "total_return_pct": -48.0,
+   "total_return_pct": -47.9,
    "days_to_disclose": 28,
    "late_filing": false
   }

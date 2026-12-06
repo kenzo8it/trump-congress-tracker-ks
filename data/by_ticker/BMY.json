@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:57+00:00",
+ "updated": "2026-12-06T03:31+00:00",
  "ticker": "BMY",
  "company": {
   "name": "BRISTOL MYERS SQUIBB CO",
@@ -279,46 +279,7 @@
    "last_trade": "2025-12-19"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "BMY",
-   "company_name": "BRISTOL MYERS SQUIBB CO",
-   "owner_name": "Haller Julia A",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-05",
-   "reported_date": "2026-11-06",
-   "shares": 3800.0,
-   "price": 63.31,
-   "value": 240578.0,
-   "shares_after": 30279.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/0001656082-26-000006.txt",
-   "price_at_trade": 63.13,
-   "price_now": 64.88,
-   "price_now_date": "2026-12-04",
-   "total_return_pct": 2.8
-  },
-  {
-   "ticker": "BMY",
-   "company_name": "BRISTOL MYERS SQUIBB CO",
-   "owner_name": "Haller Julia A",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-05",
-   "reported_date": "2026-11-06",
-   "shares": 3800.0,
-   "price": 63.31,
-   "value": 240578.0,
-   "shares_after": 30279.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1656082/0001656082-26-000006.txt",
-   "price_at_trade": 63.13,
-   "price_now": 64.88,
-   "price_now_date": "2026-12-04",
-   "total_return_pct": 2.8
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
