@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:31+00:00",
+ "updated": "2026-12-07T03:43+00:00",
  "ticker": "MCK",
  "company": {
   "name": "MCKESSON CORP",
@@ -480,5 +480,17 @@
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
- "contracts": []
+ "contracts": [
+  {
+   "award_id": "36C24027K1001",
+   "recipient": "MCKESSON CORPORATION",
+   "ticker": "MCK",
+   "amount": 1120588440.97,
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "Department of Veterans Affairs",
+   "start_date": "2026-10-01",
+   "description": "EXPRESS REPORT: PHARMACEUTICAL PRIME VENDOR (PPV) FY2027",
+   "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24027K1001_3600_36W79720D0001_3600"
+  }
+ ]
 }
