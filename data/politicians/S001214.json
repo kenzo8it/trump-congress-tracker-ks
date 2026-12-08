@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:43+00:00",
+ "updated": "2026-12-08T07:57+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -95,15 +95,47 @@
    "ticker": "IONQ",
    "est_shares": 247.1,
    "avg_price": 32.38,
-   "price_now": 30.99,
-   "est_position_value": 7657,
-   "total_return_pct": -4.3,
-   "total_return_usd": -343,
+   "price_now": 31.21,
+   "est_position_value": 7711,
+   "total_return_pct": -3.6,
+   "total_return_usd": -289,
    "first_buy": "2026-03-18",
    "last_trade": "2026-03-18"
   }
  ],
  "trades": [
+  {
+   "chamber": "House",
+   "politician_name": "W. Gregory Steube",
+   "state_district": "FL17",
+   "reported_date": "2026-12-04",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "owner": "spouse",
+   "asset": "Pinnacle Financial Partners, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "PNFP",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-10-29",
+   "notified_date": "2026-11-30",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "S001214",
+   "party": "Republican",
+   "state": "FL",
+   "company_name": "Pinnacle Financial Partners, Inc.",
+   "sector": "Financials",
+   "committee_overlap": [
+    "House Committee on Ways and Means"
+   ],
+   "price_at_trade": 101.21,
+   "price_now": 91.61,
+   "price_now_date": "2026-12-07",
+   "total_return_pct": -9.5,
+   "days_to_disclose": 36,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "W. Gregory Steube",
@@ -130,9 +162,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 32.38,
-   "price_now": 30.99,
-   "price_now_date": "2026-12-04",
-   "total_return_pct": -4.3,
+   "price_now": 31.21,
+   "price_now_date": "2026-12-07",
+   "total_return_pct": -3.6,
    "days_to_disclose": 27,
    "late_filing": false
   },
