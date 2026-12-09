@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:57+00:00",
+ "updated": "2026-12-09T07:01+00:00",
  "ticker": "CVX",
  "company": {
   "name": "CHEVRON CORP",
@@ -8,8 +8,8 @@
   "industry": "Petroleum Refining",
   "sector": "Energy & Utilities"
  },
- "price_now": 212.02,
- "price_date": "2026-12-07",
+ "price_now": 212.45,
+ "price_date": "2026-12-08",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Carol D. Miller",
+   "state_district": "WV01",
+   "reported_date": "2026-12-07",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "owner": "spouse",
+   "asset": "Chevron Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "CVX",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-11-02",
+   "notified_date": "2026-12-01",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "M001205",
+   "party": "Republican",
+   "state": "WV",
+   "company_name": "CHEVRON CORP",
+   "sector": "Energy & Utilities",
+   "committee_overlap": [],
+   "price_at_trade": 225.89,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": -6.0,
+   "days_to_disclose": 35,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Pete Sessions",
@@ -42,9 +72,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 220.21,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": -3.7,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": -3.5,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 203.82,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 4.0,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 4.2,
    "days_to_disclose": 20,
    "late_filing": false
   },
@@ -104,9 +134,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 210.04,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 0.9,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 1.1,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -134,9 +164,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 177.37,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 19.5,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 19.8,
    "days_to_disclose": 16,
    "late_filing": false
   },
@@ -166,9 +196,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 187.27,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 13.2,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 13.4,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -196,9 +226,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 191.9,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 10.5,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 10.7,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -226,9 +256,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 186.85,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 13.5,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 13.7,
    "days_to_disclose": 9,
    "late_filing": false
   },
@@ -256,9 +286,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 179.42,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 18.2,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 18.4,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -286,9 +316,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 175.85,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 20.6,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 20.8,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -316,9 +346,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 156.41,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 35.6,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 35.8,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -346,9 +376,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 156.41,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 35.6,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 35.8,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -376,9 +406,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 145.21,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 46.0,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 46.3,
    "days_to_disclose": 19,
    "late_filing": false
   },
@@ -406,9 +436,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 144.53,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 46.7,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 47.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -438,9 +468,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 142.49,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 48.8,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 49.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -468,9 +498,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 141.59,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 49.7,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 50.0,
    "days_to_disclose": 241,
    "late_filing": true
   },
@@ -498,9 +528,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 148.22,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 43.0,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 43.3,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -530,9 +560,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 148.45,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 42.8,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 43.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -560,9 +590,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 146.06,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 45.2,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 45.5,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -592,9 +622,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 140.73,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 50.7,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 51.0,
    "days_to_disclose": 481,
    "late_filing": true
   },
@@ -622,9 +652,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 137.35,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 54.4,
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 54.7,
    "days_to_disclose": 447,
    "late_filing": true
   }
@@ -639,10 +669,10 @@
    "ticker": "CVX",
    "est_shares": 58.2,
    "avg_price": 137.35,
-   "price_now": 212.02,
-   "est_position_value": 12350,
-   "total_return_pct": 54.4,
-   "total_return_usd": 4349,
+   "price_now": 212.45,
+   "est_position_value": 12375,
+   "total_return_pct": 54.7,
+   "total_return_usd": 4374,
    "first_buy": "2024-10-23",
    "last_trade": "2024-10-23"
   },
@@ -657,10 +687,10 @@
    "ticker": "CVX",
    "est_shares": 230.9,
    "avg_price": 140.73,
-   "price_now": 212.02,
-   "est_position_value": 48964,
-   "total_return_pct": 50.7,
-   "total_return_usd": 16464,
+   "price_now": 212.45,
+   "est_position_value": 49064,
+   "total_return_pct": 51.0,
+   "total_return_usd": 16563,
    "first_buy": "2025-02-07",
    "last_trade": "2025-02-07"
   },
@@ -673,10 +703,10 @@
    "ticker": "CVX",
    "est_shares": 184.8,
    "avg_price": 175.85,
-   "price_now": 212.02,
-   "est_position_value": 39185,
-   "total_return_pct": 20.6,
-   "total_return_usd": 6685,
+   "price_now": 212.45,
+   "est_position_value": 39265,
+   "total_return_pct": 20.8,
+   "total_return_usd": 6764,
    "first_buy": "2025-10-17",
    "last_trade": "2026-02-10"
   },
@@ -689,10 +719,10 @@
    "ticker": "CVX",
    "est_shares": 45.1,
    "avg_price": 177.37,
-   "price_now": 212.02,
-   "est_position_value": 9563,
-   "total_return_pct": 19.5,
-   "total_return_usd": 1563,
+   "price_now": 212.45,
+   "est_position_value": 9583,
+   "total_return_pct": 19.8,
+   "total_return_usd": 1582,
    "first_buy": "2026-06-15",
    "last_trade": "2026-06-15"
   },
@@ -707,10 +737,10 @@
    "ticker": "CVX",
    "est_shares": 42.7,
    "avg_price": 187.27,
-   "price_now": 212.02,
-   "est_position_value": 9058,
-   "total_return_pct": 13.2,
-   "total_return_usd": 1057,
+   "price_now": 212.45,
+   "est_position_value": 9076,
+   "total_return_pct": 13.4,
+   "total_return_usd": 1076,
    "first_buy": "2026-04-29",
    "last_trade": "2026-04-29"
   },
@@ -725,10 +755,10 @@
    "ticker": "CVX",
    "est_shares": 38.1,
    "avg_price": 210.04,
-   "price_now": 212.02,
-   "est_position_value": 8076,
-   "total_return_pct": 0.9,
-   "total_return_usd": 75,
+   "price_now": 212.45,
+   "est_position_value": 8092,
+   "total_return_pct": 1.1,
+   "total_return_usd": 92,
    "first_buy": "2026-09-02",
    "last_trade": "2026-09-02"
   }
@@ -749,9 +779,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1469419/0000093410-26-000206.txt",
    "price_at_trade": 206.17,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 2.8
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "CVX",
@@ -768,9 +798,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/93410/0000093410-26-000206.txt",
    "price_at_trade": 206.17,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 2.8
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "CVX",
@@ -787,9 +817,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2071610/0000093410-26-000204.txt",
    "price_at_trade": 211.52,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 0.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "CVX",
@@ -806,9 +836,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/93410/0000093410-26-000204.txt",
    "price_at_trade": 211.52,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 0.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "CVX",
@@ -825,9 +855,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1729591/0000093410-26-000202.txt",
    "price_at_trade": 209.48,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 1.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "CVX",
@@ -844,9 +874,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1729591/0000093410-26-000202.txt",
    "price_at_trade": 209.48,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 1.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "CVX",
@@ -863,9 +893,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/93410/0000093410-26-000202.txt",
    "price_at_trade": 209.48,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 1.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "CVX",
@@ -882,9 +912,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/93410/0000093410-26-000202.txt",
    "price_at_trade": 209.48,
-   "price_now": 212.02,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 1.2
+   "price_now": 212.45,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 1.4
   }
  ],
  "trump_trades": [],

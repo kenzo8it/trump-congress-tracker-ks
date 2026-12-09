@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:57+00:00",
+ "updated": "2026-12-09T07:01+00:00",
  "ticker": "DOC",
  "company": {
   "name": "HEALTHPEAK PROPERTIES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 20.33,
- "price_date": "2026-12-07",
+ "price_now": 20.13,
+ "price_date": "2026-12-08",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 16.12,
-   "price_now": 20.33,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 26.1,
+   "price_now": 20.13,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 24.9,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 15.75,
-   "price_now": 20.33,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": 29.1,
+   "price_now": 20.13,
+   "price_now_date": "2026-12-08",
+   "total_return_pct": 27.8,
    "days_to_disclose": 35,
    "late_filing": false
   }
@@ -89,54 +89,15 @@
    "ticker": "DOC",
    "est_shares": 11.7,
    "avg_price": 15.75,
-   "price_now": 20.33,
-   "est_position_value": 237,
-   "total_return_pct": 29.1,
-   "total_return_usd": 53,
+   "price_now": 20.13,
+   "est_position_value": 235,
+   "total_return_pct": 27.8,
+   "total_return_usd": 51,
    "first_buy": "2026-01-09",
    "last_trade": "2026-02-10"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "DOC",
-   "company_name": "HEALTHPEAK PROPERTIES, INC.",
-   "owner_name": "Patadia Ankit B.",
-   "owner_title": "EVP and Treasurer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-09",
-   "reported_date": "2026-11-09",
-   "shares": 6115.0,
-   "price": 20.78,
-   "value": 127069.7,
-   "shares_after": 2838.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1963756/0001963756-26-000006.txt",
-   "price_at_trade": 20.52,
-   "price_now": 20.33,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": -0.9
-  },
-  {
-   "ticker": "DOC",
-   "company_name": "HEALTHPEAK PROPERTIES, INC.",
-   "owner_name": "Patadia Ankit B.",
-   "owner_title": "EVP and Treasurer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-09",
-   "reported_date": "2026-11-09",
-   "shares": 6115.0,
-   "price": 20.78,
-   "value": 127069.7,
-   "shares_after": 2838.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/765880/0001963756-26-000006.txt",
-   "price_at_trade": 20.52,
-   "price_now": 20.33,
-   "price_now_date": "2026-12-07",
-   "total_return_pct": -0.9
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
