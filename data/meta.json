@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01+00:00",
+ "updated": "2026-12-10T10:40+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -8,16 +8,106 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "counts": {
-  "congress_trades": 5266,
-  "recent_congress_trades": 637,
+  "congress_trades": 5273,
+  "recent_congress_trades": 663,
   "members_with_positions": 47,
-  "insider_trades": 21726,
+  "insider_trades": 20540,
   "trump_trades": 20,
   "sponsor_involvements": 44,
   "contracts": 155,
-  "tickers": 2301
+  "tickers": 2269
  },
  "unparsed_filings": [
+  {
+   "doc_id": "9116425",
+   "first": "Tony",
+   "last": "Wied",
+   "state_district": "WI08",
+   "filed": "2026-12-04",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116421",
+   "first": "Harold Dallas",
+   "last": "Rogers",
+   "state_district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116422",
+   "first": "Harold Dallas",
+   "last": "Rogers",
+   "state_district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116423",
+   "first": "Harold Dallas",
+   "last": "Rogers",
+   "state_district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116426",
+   "first": "Sam T.",
+   "last": "Liccardo",
+   "state_district": "CA16",
+   "filed": "2026-11-30",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116427",
+   "first": "Diana",
+   "last": "Harshbarger",
+   "state_district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116428",
+   "first": "Diana",
+   "last": "Harshbarger",
+   "state_district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116429",
+   "first": "Diana",
+   "last": "Harshbarger",
+   "state_district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+   "reason": "scanned paper filing"
+  },
+  {
+   "doc_id": "9116430",
+   "first": "Diana",
+   "last": "Harshbarger",
+   "state_district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+   "reason": "scanned paper filing"
+  },
   {
    "doc_id": "9116403",
    "first": "Charles J. \"Chuck\"",

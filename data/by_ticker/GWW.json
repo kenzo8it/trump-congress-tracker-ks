@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01+00:00",
+ "updated": "2026-12-10T10:40+00:00",
  "ticker": "GWW",
  "company": {
   "name": "W.W. GRAINGER, INC.",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Durable Goods",
   "sector": "Other"
  },
- "price_now": 1460.38,
- "price_date": "2026-12-08",
+ "price_now": 1462.24,
+ "price_date": "2026-12-09",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Maria Elvira Salazar",
+   "state_district": "FL27",
+   "reported_date": "2026-12-08",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "owner": "self",
+   "asset": "W.W. Grainger, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "GWW",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-05",
+   "notified_date": "2026-12-01",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "S000168",
+   "party": "Republican",
+   "state": "FL",
+   "company_name": "W.W. GRAINGER, INC.",
+   "sector": "Other",
+   "committee_overlap": [],
+   "price_at_trade": 1448.88,
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.9,
+   "days_to_disclose": 33,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Jared Moskowitz",
@@ -42,14 +72,31 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 1386.57,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 5.3,
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 5.5,
    "days_to_disclose": 45,
    "late_filing": false
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Maria Elvira Salazar",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "FL",
+   "committee_overlap": [],
+   "ticker": "GWW",
+   "est_shares": 5.5,
+   "avg_price": 1448.88,
+   "price_now": 1462.24,
+   "est_position_value": 8074,
+   "total_return_pct": 0.9,
+   "total_return_usd": 74,
+   "first_buy": "2026-11-05",
+   "last_trade": "2026-11-05"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "GWW",
@@ -66,9 +113,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1963842/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -85,9 +132,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1963842/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -104,9 +151,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1963842/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -123,9 +170,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -142,9 +189,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -161,9 +208,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0001963842-26-000002.txt",
    "price_at_trade": 1466.96,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "GWW",
@@ -180,9 +227,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043378/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -199,9 +246,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043378/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -218,9 +265,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043378/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -237,9 +284,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043378/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -256,9 +303,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2043378/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -275,9 +322,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -294,9 +341,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -313,9 +360,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -332,9 +379,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "GWW",
@@ -351,9 +398,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/277135/0002043378-26-000006.txt",
    "price_at_trade": 1495.78,
-   "price_now": 1460.38,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -2.4
+   "price_now": 1462.24,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -2.2
   }
  ],
  "trump_trades": [],

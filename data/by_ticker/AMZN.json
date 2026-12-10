@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01+00:00",
+ "updated": "2026-12-10T10:40+00:00",
  "ticker": "AMZN",
  "company": {
   "name": "AMAZON COM INC",
@@ -8,8 +8,8 @@
   "industry": "Retail-Catalog & Mail-Order Houses",
   "sector": "Retail & Consumer"
  },
- "price_now": 259.43,
- "price_date": "2026-12-08",
+ "price_now": 257.55,
+ "price_date": "2026-12-09",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "John J. McGuire III",
+   "state_district": "VA05",
+   "reported_date": "2026-12-08",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+   "owner": "spouse",
+   "asset": "Amazon.com, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AMZN",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-04",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001239",
+   "party": "Republican",
+   "state": "VA",
+   "company_name": "AMAZON COM INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 246.82,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 4.3,
+   "days_to_disclose": 18,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "William R. Keating",
@@ -42,10 +72,70 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 259.3,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.1,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.7,
    "days_to_disclose": 25,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Maria Elvira Salazar",
+   "state_district": "FL27",
+   "reported_date": "2026-12-08",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "owner": "self",
+   "asset": "Amazon.com, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AMZN",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-05",
+   "notified_date": "2026-12-01",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "S000168",
+   "party": "Republican",
+   "state": "FL",
+   "company_name": "AMAZON COM INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 260.21,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -1.0,
+   "days_to_disclose": 33,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Maria Elvira Salazar",
+   "state_district": "FL27",
+   "reported_date": "2026-12-08",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "owner": "self",
+   "asset": "Amazon.com, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AMZN",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-05",
+   "notified_date": "2026-12-01",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "S000168",
+   "party": "Republican",
+   "state": "FL",
+   "company_name": "AMAZON COM INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 260.21,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -1.0,
+   "days_to_disclose": 33,
    "late_filing": false
   },
   {
@@ -72,9 +162,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 253.1,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 2.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 1.8,
    "days_to_disclose": 0,
    "late_filing": false
   },
@@ -102,9 +192,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 251.52,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 3.1,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 2.4,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -132,9 +222,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 243.62,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 6.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 5.7,
    "days_to_disclose": 41,
    "late_filing": false
   },
@@ -162,9 +252,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 242.67,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 6.9,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 6.1,
    "days_to_disclose": 144,
    "late_filing": true
   },
@@ -192,9 +282,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 227.01,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 14.3,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 13.5,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -222,9 +312,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 246.0,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 5.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 4.7,
    "days_to_disclose": 1,
    "late_filing": false
   },
@@ -252,9 +342,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 246.03,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 5.4,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 4.7,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -282,9 +372,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 261.26,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -0.7,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -1.4,
    "days_to_disclose": 45,
    "late_filing": false
   },
@@ -314,9 +404,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 255.36,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.9,
    "days_to_disclose": 16,
    "late_filing": false
   },
@@ -346,9 +436,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 249.02,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 4.2,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 3.4,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -376,9 +466,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 208.27,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 24.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 23.7,
    "days_to_disclose": 237,
    "late_filing": true
   },
@@ -408,9 +498,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 211.74,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 22.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 21.6,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -440,9 +530,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 211.74,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 22.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 21.6,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -472,9 +562,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 211.74,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 22.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 21.6,
    "days_to_disclose": 15,
    "late_filing": false
   },
@@ -504,9 +594,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 207.67,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 24.9,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 24.0,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -534,9 +624,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 213.49,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 21.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 20.6,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -564,9 +654,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 207.92,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 24.8,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 23.9,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -594,9 +684,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 204.08,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 27.1,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 26.2,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -626,9 +716,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 206.96,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 25.4,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 24.4,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -656,9 +746,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 208.72,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 24.3,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 23.4,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -686,9 +776,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 222.69,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 16.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 15.7,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -718,9 +808,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 239.3,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 8.4,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 7.6,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -748,9 +838,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 241.73,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 7.3,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 6.5,
    "days_to_disclose": 4,
    "late_filing": false
   },
@@ -778,9 +868,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 239.12,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 8.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 7.7,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -808,9 +898,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 232.53,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 11.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 10.8,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -838,9 +928,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 232.38,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 11.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 10.8,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -870,9 +960,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 232.38,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 11.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 10.8,
    "days_to_disclose": 19,
    "late_filing": false
   },
@@ -902,9 +992,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 227.35,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 14.1,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 13.3,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -934,9 +1024,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 222.55,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 16.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 15.7,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -966,9 +1056,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 222.55,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 16.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 15.7,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -996,9 +1086,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 217.95,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 19.0,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 18.2,
    "days_to_disclose": 83,
    "late_filing": true
   },
@@ -1028,9 +1118,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 213.04,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 21.8,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 20.9,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -1058,9 +1148,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 216.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 19.9,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 19.0,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -1088,9 +1178,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 220.63,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 17.6,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 16.7,
    "days_to_disclose": 104,
    "late_filing": true
   },
@@ -1118,9 +1208,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 223.41,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 16.1,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 15.3,
    "days_to_disclose": 400,
    "late_filing": true
   },
@@ -1148,9 +1238,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 229.15,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 13.2,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 12.4,
    "days_to_disclose": 481,
    "late_filing": true
   },
@@ -1178,9 +1268,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 184.71,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 40.5,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 39.4,
    "days_to_disclose": 447,
    "late_filing": true
   }
@@ -1195,10 +1285,10 @@
    "ticker": "AMZN",
    "est_shares": 42.9,
    "avg_price": 201.08,
-   "price_now": 259.43,
-   "est_position_value": 11121,
-   "total_return_pct": 29.0,
-   "total_return_usd": 2501,
+   "price_now": 257.55,
+   "est_position_value": 11041,
+   "total_return_pct": 28.1,
+   "total_return_usd": 2421,
    "first_buy": "2024-10-23",
    "last_trade": "2025-10-22"
   },
@@ -1211,10 +1301,10 @@
    "ticker": "AMZN",
    "est_shares": 34.9,
    "avg_price": 229.15,
-   "price_now": 259.43,
-   "est_position_value": 9058,
-   "total_return_pct": 13.2,
-   "total_return_usd": 1057,
+   "price_now": 257.55,
+   "est_position_value": 8992,
+   "total_return_pct": 12.4,
+   "total_return_usd": 992,
    "first_buy": "2025-02-07",
    "last_trade": "2025-02-07"
   },
@@ -1229,10 +1319,10 @@
    "ticker": "AMZN",
    "est_shares": 246.9,
    "avg_price": 227.74,
-   "price_now": 259.43,
-   "est_position_value": 64065,
-   "total_return_pct": 13.9,
-   "total_return_usd": 7825,
+   "price_now": 257.55,
+   "est_position_value": 63601,
+   "total_return_pct": 13.1,
+   "total_return_usd": 7361,
    "first_buy": "2025-10-17",
    "last_trade": "2026-04-22"
   },
@@ -1245,10 +1335,10 @@
    "ticker": "AMZN",
    "est_shares": 77.4,
    "avg_price": 218.38,
-   "price_now": 259.43,
-   "est_position_value": 20077,
-   "total_return_pct": 18.8,
-   "total_return_usd": 3177,
+   "price_now": 257.55,
+   "est_position_value": 19931,
+   "total_return_pct": 17.9,
+   "total_return_usd": 3031,
    "first_buy": "2026-01-29",
    "last_trade": "2026-06-05"
   },
@@ -1261,10 +1351,10 @@
    "ticker": "AMZN",
    "est_shares": 32.8,
    "avg_price": 243.62,
-   "price_now": 259.43,
-   "est_position_value": 8520,
-   "total_return_pct": 6.5,
-   "total_return_usd": 519,
+   "price_now": 257.55,
+   "est_position_value": 8458,
+   "total_return_pct": 5.7,
+   "total_return_usd": 457,
    "first_buy": "2026-07-08",
    "last_trade": "2026-07-08"
   },
@@ -1277,12 +1367,44 @@
    "ticker": "AMZN",
    "est_shares": 3889.1,
    "avg_price": 237.84,
-   "price_now": 259.43,
-   "est_position_value": 1008948,
-   "total_return_pct": 9.1,
-   "total_return_usd": 83947,
+   "price_now": 257.55,
+   "est_position_value": 1001637,
+   "total_return_pct": 8.3,
+   "total_return_usd": 76636,
    "first_buy": "2025-12-30",
    "last_trade": "2026-01-16"
+  },
+  {
+   "name": "John J. McGuire III",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "VA",
+   "committee_overlap": [],
+   "ticker": "AMZN",
+   "est_shares": 32.4,
+   "avg_price": 246.82,
+   "price_now": 257.55,
+   "est_position_value": 8348,
+   "total_return_pct": 4.3,
+   "total_return_usd": 348,
+   "first_buy": "2026-11-20",
+   "last_trade": "2026-11-20"
+  },
+  {
+   "name": "Maria Elvira Salazar",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "FL",
+   "committee_overlap": [],
+   "ticker": "AMZN",
+   "est_shares": 61.5,
+   "avg_price": 260.21,
+   "price_now": 257.55,
+   "est_position_value": 15837,
+   "total_return_pct": -1.0,
+   "total_return_usd": -164,
+   "first_buy": "2026-11-05",
+   "last_trade": "2026-11-05"
   }
  ],
  "insider_trades": [
@@ -1301,9 +1423,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000060.txt",
    "price_at_trade": 262.48,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -1.2
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "AMZN",
@@ -1320,9 +1442,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001018724-26-000060.txt",
    "price_at_trade": 262.48,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -1.2
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "AMZN",
@@ -1339,9 +1461,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 252.29,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 2.8
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 2.1
   },
   {
    "ticker": "AMZN",
@@ -1358,9 +1480,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 252.29,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 2.8
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 2.1
   },
   {
    "ticker": "AMZN",
@@ -1377,9 +1499,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1396,9 +1518,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1415,9 +1537,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1434,9 +1556,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1453,9 +1575,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1472,9 +1594,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1491,9 +1613,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1510,9 +1632,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1529,9 +1651,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1548,9 +1670,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1567,9 +1689,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1586,9 +1708,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1605,9 +1727,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1624,9 +1746,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1643,9 +1765,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1662,9 +1784,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1681,9 +1803,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1700,9 +1822,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1719,9 +1841,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1738,9 +1860,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1757,9 +1879,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1776,9 +1898,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1795,9 +1917,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1814,9 +1936,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1833,9 +1955,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1852,9 +1974,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1871,9 +1993,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1890,9 +2012,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001639902-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1909,9 +2031,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1928,9 +2050,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1947,9 +2069,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1966,9 +2088,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -1985,9 +2107,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2004,9 +2126,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2023,9 +2145,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2042,9 +2164,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2061,9 +2183,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2080,9 +2202,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2099,9 +2221,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2118,9 +2240,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2137,9 +2259,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2156,9 +2278,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2175,9 +2297,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2194,9 +2316,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2213,9 +2335,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2232,9 +2354,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2251,9 +2373,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2270,9 +2392,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2289,9 +2411,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2308,9 +2430,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2327,9 +2449,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2346,9 +2468,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2365,9 +2487,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2384,9 +2506,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2403,9 +2525,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374545/0001374545-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2422,9 +2544,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2441,9 +2563,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2460,9 +2582,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2479,9 +2601,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2498,9 +2620,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2517,9 +2639,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2536,9 +2658,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2555,9 +2677,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2574,9 +2696,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2593,9 +2715,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1397333/0001018724-26-000058.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2612,9 +2734,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2631,9 +2753,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2650,9 +2772,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2669,9 +2791,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2688,9 +2810,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2707,9 +2829,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2726,9 +2848,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2745,9 +2867,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1557979/0001557979-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2764,9 +2886,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1639902/0001639902-26-000010.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2783,9 +2905,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2802,9 +2924,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2821,9 +2943,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2840,9 +2962,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2859,9 +2981,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2878,9 +3000,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2897,9 +3019,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2916,9 +3038,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2935,9 +3057,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000032.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2954,9 +3076,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2973,9 +3095,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -2992,9 +3114,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3011,9 +3133,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3030,9 +3152,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3049,9 +3171,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3068,9 +3190,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3087,9 +3209,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3106,9 +3228,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024813/0002024813-26-000012.txt",
    "price_at_trade": 255.39,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 1.6
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "AMZN",
@@ -3125,9 +3247,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000056.txt",
    "price_at_trade": 267.74,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -3.1
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -3.8
   },
   {
    "ticker": "AMZN",
@@ -3144,9 +3266,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1630567/0001018724-26-000056.txt",
    "price_at_trade": 267.74,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": -3.1
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -3.8
   },
   {
    "ticker": "AMZN",
@@ -3163,9 +3285,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3182,9 +3304,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3201,9 +3323,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3220,9 +3342,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3239,9 +3361,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3258,9 +3380,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3277,9 +3399,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "AMZN",
@@ -3296,9 +3418,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1936006/0001936006-26-000030.txt",
    "price_at_trade": 257.75,
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "total_return_pct": 0.7
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "total_return_pct": -0.1
   }
  ],
  "trump_trades": [
@@ -3315,8 +3437,8 @@
    "source_url": "https://www.benzinga.com/news/politics/26/05/52576337/trump-q1-2026-trade-disclosure-nvidia-amd-palantir-microsoft-oracle",
    "price_at_trade": 220.17,
    "price_basis": "average price over the period",
-   "price_now": 259.43,
-   "total_return_pct": 17.8
+   "price_now": 257.55,
+   "total_return_pct": 17.0
   }
  ],
  "trump_sponsor": [
@@ -3327,9 +3449,9 @@
    "involvement": "Donor",
    "involvement_date": "2025-10-23",
    "source_url": "https://www.wrdw.com/2025/11/13/these-are-37-donors-helping-pay-trumps-300-million-white-house-ballroom/",
-   "price_now": 259.43,
-   "price_now_date": "2026-12-08",
-   "return_since_involvement_pct": 17.3,
+   "price_now": 257.55,
+   "price_now_date": "2026-12-09",
+   "return_since_involvement_pct": 16.5,
    "price_at_involvement": 221.09
   }
  ],
