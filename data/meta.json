@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:50+00:00",
+ "updated": "2026-12-12T12:07+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -9,15 +9,25 @@
  },
  "counts": {
   "congress_trades": 5273,
-  "recent_congress_trades": 663,
+  "recent_congress_trades": 598,
   "members_with_positions": 47,
-  "insider_trades": 20540,
+  "insider_trades": 18675,
   "trump_trades": 20,
   "sponsor_involvements": 44,
   "contracts": 153,
-  "tickers": 2269
+  "tickers": 2191
  },
  "unparsed_filings": [
+  {
+   "doc_id": "9116437",
+   "first": "Rohit",
+   "last": "Khanna",
+   "state_district": "CA17",
+   "filed": "2026-12-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+   "reason": "scanned paper filing"
+  },
   {
    "doc_id": "9116425",
    "first": "Tony",
@@ -816,16 +826,6 @@
    "filed": "2025-11-10",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221233.pdf",
-   "reason": "scanned paper filing"
-  },
-  {
-   "doc_id": "8221231",
-   "first": "Rohit",
-   "last": "Khanna",
-   "state_district": "CA17",
-   "filed": "2025-11-06",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221231.pdf",
    "reason": "scanned paper filing"
   }
  ],

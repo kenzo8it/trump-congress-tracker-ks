@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:50+00:00",
+ "updated": "2026-12-12T12:07+00:00",
  "ticker": "EFX",
  "company": {
   "name": "EQUIFAX INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Consumer Credit Reporting, Collection Agencies",
   "sector": "Retail & Consumer"
  },
- "price_now": 174.22,
- "price_date": "2026-12-10",
+ "price_now": 175.83,
+ "price_date": "2026-12-11",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 184.69,
-   "price_now": 174.22,
-   "price_now_date": "2026-12-10",
-   "total_return_pct": -5.7,
+   "price_now": 175.83,
+   "price_now_date": "2026-12-11",
+   "total_return_pct": -4.8,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -76,9 +76,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 182.56,
-   "price_now": 174.22,
-   "price_now_date": "2026-12-10",
-   "total_return_pct": -4.6,
+   "price_now": 175.83,
+   "price_now_date": "2026-12-11",
+   "total_return_pct": -3.7,
    "days_to_disclose": 25,
    "late_filing": false
   }
@@ -95,54 +95,15 @@
    "ticker": "EFX",
    "est_shares": 0.5,
    "avg_price": 182.56,
-   "price_now": 174.22,
-   "est_position_value": 88,
-   "total_return_pct": -4.6,
-   "total_return_usd": -4,
+   "price_now": 175.83,
+   "est_position_value": 89,
+   "total_return_pct": -3.7,
+   "total_return_usd": -3,
    "first_buy": "2026-03-13",
    "last_trade": "2026-04-14"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "EFX",
-   "company_name": "EQUIFAX INC",
-   "owner_name": "Farshchi Jamil",
-   "owner_title": "EVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-09",
-   "reported_date": "2026-11-12",
-   "shares": 15110.0,
-   "price": 189.77,
-   "value": 2867424.7,
-   "shares_after": 39290.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1732980/0001225208-26-008885.txt",
-   "price_at_trade": 187.75,
-   "price_now": 174.22,
-   "price_now_date": "2026-12-10",
-   "total_return_pct": -7.2
-  },
-  {
-   "ticker": "EFX",
-   "company_name": "EQUIFAX INC",
-   "owner_name": "Farshchi Jamil",
-   "owner_title": "EVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-09",
-   "reported_date": "2026-11-12",
-   "shares": 15110.0,
-   "price": 189.77,
-   "value": 2867424.7,
-   "shares_after": 39290.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/33185/0001225208-26-008885.txt",
-   "price_at_trade": 187.75,
-   "price_now": 174.22,
-   "price_now_date": "2026-12-10",
-   "total_return_pct": -7.2
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
