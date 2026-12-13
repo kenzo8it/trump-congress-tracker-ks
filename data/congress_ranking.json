@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:07+00:00",
+ "updated": "2026-12-13T09:55+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -108,17 +108,6 @@
    "total_return_usd": 9562
   },
   {
-   "bioguide": "F000485",
-   "name": "Clay Fuller",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "GA",
-   "positions": 4,
-   "est_portfolio_value": 118945,
-   "total_return_pct": 12.7,
-   "total_return_usd": 13443
-  },
-  {
    "bioguide": "D000399",
    "name": "Lloyd Doggett",
    "party": "Democrat",
@@ -139,6 +128,17 @@
    "est_portfolio_value": 127616,
    "total_return_pct": 8.9,
    "total_return_usd": 10467
+  },
+  {
+   "bioguide": "F000485",
+   "name": "Clay Fuller",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "positions": 3,
+   "est_portfolio_value": 79338,
+   "total_return_pct": 8.7,
+   "total_return_usd": 6337
   },
   {
    "bioguide": "F000472",

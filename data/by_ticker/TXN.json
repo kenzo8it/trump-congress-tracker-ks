@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:07+00:00",
+ "updated": "2026-12-13T09:55+00:00",
  "ticker": "TXN",
  "company": {
   "name": "TEXAS INSTRUMENTS INC",
@@ -437,46 +437,7 @@
    "last_trade": "2026-10-14"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "TXN",
-   "company_name": "TEXAS INSTRUMENTS INC",
-   "owner_name": "Hobby Jean M.",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 8758.0,
-   "price": 308.92,
-   "value": 2705521.36,
-   "shares_after": 4627.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1646850/0001646850-26-000006.txt",
-   "price_at_trade": 312.48,
-   "price_now": 275.85,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -11.7
-  },
-  {
-   "ticker": "TXN",
-   "company_name": "TEXAS INSTRUMENTS INC",
-   "owner_name": "Hobby Jean M.",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 8758.0,
-   "price": 308.92,
-   "value": 2705521.36,
-   "shares_after": 4627.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/97476/0001646850-26-000006.txt",
-   "price_at_trade": 312.48,
-   "price_now": 275.85,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -11.7
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

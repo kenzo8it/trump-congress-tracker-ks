@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:07+00:00",
+ "updated": "2026-12-13T09:55+00:00",
  "ticker": "JNJ",
  "company": {
   "name": "JOHNSON & JOHNSON",
@@ -753,46 +753,7 @@
    "last_trade": "2026-09-08"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "JNJ",
-   "company_name": "JOHNSON & JOHNSON",
-   "owner_name": "Forminard Elizabeth",
-   "owner_title": "EVP, Chief Legal Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 13072.0,
-   "price": 284.39,
-   "value": 3717546.08,
-   "shares_after": 16994.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1950802/0000200406-26-000199.txt",
-   "price_at_trade": 282.11,
-   "price_now": 258.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -8.4
-  },
-  {
-   "ticker": "JNJ",
-   "company_name": "JOHNSON & JOHNSON",
-   "owner_name": "Forminard Elizabeth",
-   "owner_title": "EVP, Chief Legal Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-13",
-   "shares": 13072.0,
-   "price": 284.39,
-   "value": 3717546.08,
-   "shares_after": 16994.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/0000200406-26-000199.txt",
-   "price_at_trade": 282.11,
-   "price_now": 258.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -8.4
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
