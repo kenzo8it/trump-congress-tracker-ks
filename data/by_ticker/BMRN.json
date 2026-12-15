@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "BMRN",
  "company": {
   "name": "BIOMARIN PHARMACEUTICAL INC",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 68.09,
- "price_date": "2026-12-11",
+ "price_now": 67.48,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BMRN",
+   "company_name": "BIOMARIN PHARMACEUTICAL INC",
+   "owner_name": "Guyer Charles Greg",
+   "owner_title": "EVP, Chief Technical Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 9000.0,
+   "price": 68.53,
+   "value": 616770.0,
+   "shares_after": 75251.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048477/0001628280-26-078959.txt",
+   "price_at_trade": 68.09,
+   "price_now": 67.48,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.9
+  },
+  {
+   "ticker": "BMRN",
+   "company_name": "BIOMARIN PHARMACEUTICAL INC",
+   "owner_name": "Guyer Charles Greg",
+   "owner_title": "EVP, Chief Technical Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 9000.0,
+   "price": 68.53,
+   "value": 616770.0,
+   "shares_after": 75251.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1811096/0001628280-26-078959.txt",
+   "price_at_trade": 68.09,
+   "price_now": 67.48,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.9
+  },
   {
    "ticker": "BMRN",
    "company_name": "BIOMARIN PHARMACEUTICAL INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1048477/0001628280-26-075143.txt",
    "price_at_trade": 61.43,
-   "price_now": 68.09,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.8
+   "price_now": 67.48,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.8
   },
   {
    "ticker": "BMRN",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2038768/0001628280-26-075143.txt",
    "price_at_trade": 61.43,
-   "price_now": 68.09,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.8
+   "price_now": 67.48,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.8
   }
  ],
  "trump_trades": [],

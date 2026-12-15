@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "PESI",
  "company": {
   "name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
@@ -8,8 +8,8 @@
   "industry": "Hazardous Waste Management",
   "sector": "Energy & Utilities"
  },
- "price_now": 11.41,
- "price_date": "2026-12-11",
+ "price_now": 12.02,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,120 @@
   {
    "ticker": "PESI",
    "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Shelton Larry",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 11.87,
+   "value": 11870.0,
+   "shares_after": 201229.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1370728/0001493152-26-056295.txt",
+   "price_at_trade": 11.69,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 2.8
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Shelton Larry",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 1000.0,
+   "price": 11.87,
+   "value": 11870.0,
+   "shares_after": 201229.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-056295.txt",
+   "price_at_trade": 11.69,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 2.8
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Grondin Richard",
+   "owner_title": "EVP of Hanford Waste Ops",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 7421.0,
+   "price": 12.37,
+   "value": 91797.77,
+   "shares_after": 23744.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819004/0001493152-26-056205.txt",
+   "price_at_trade": 12.56,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.3
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Grondin Richard",
+   "owner_title": "EVP of Hanford Waste Ops",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 7421.0,
+   "price": 12.37,
+   "value": 91797.77,
+   "shares_after": 23744.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-056205.txt",
+   "price_at_trade": 12.56,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.3
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Grondin Richard",
+   "owner_title": "EVP of Hanford Waste Ops",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 12579.0,
+   "price": 12.684,
+   "value": 159552.04,
+   "shares_after": 31165.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819004/0001493152-26-055939.txt",
+   "price_at_trade": 12.31,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.4
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "owner_name": "Grondin Richard",
+   "owner_title": "EVP of Hanford Waste Ops",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 12579.0,
+   "price": 12.684,
+   "value": 159552.04,
+   "shares_after": 31165.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-055939.txt",
+   "price_at_trade": 12.31,
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.4
+  },
+  {
+   "ticker": "PESI",
+   "company_name": "PERMA FIX ENVIRONMENTAL SERVICES INC",
    "owner_name": "Duff Mark",
    "owner_title": "Director, President and CEO",
    "trade_type": "BUY",
@@ -35,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1678382/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -54,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1678382/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -73,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1678382/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -92,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1678382/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -111,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1678382/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -130,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -149,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -168,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -187,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -206,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054567.txt",
    "price_at_trade": 12.67,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.9
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "PESI",
@@ -225,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2054186/0001493152-26-054436.txt",
    "price_at_trade": 12.19,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.4
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "PESI",
@@ -244,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891532/0001493152-26-054436.txt",
    "price_at_trade": 12.19,
-   "price_now": 11.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.4
+   "price_now": 12.02,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.4
   }
  ],
  "trump_trades": [],

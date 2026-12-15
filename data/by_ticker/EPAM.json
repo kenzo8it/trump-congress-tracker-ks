@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "EPAM",
  "company": {
   "name": "EPAM Systems, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming Services",
   "sector": "Technology"
  },
- "price_now": 155.08,
- "price_date": "2026-12-11",
+ "price_now": 150.11,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 127.41,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 21.7,
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 17.8,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -72,15 +72,53 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 137.14,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 13.1,
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.5,
    "days_to_disclose": 25,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "EPAM",
+   "company_name": "EPAM Systems, Inc.",
+   "owner_name": "Shekhter Elaina",
+   "owner_title": "SVP, Chief Strategy Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 16404.0,
+   "price": 154.85,
+   "value": 2540159.4,
+   "shares_after": 21141.488,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1352010/0001662857-26-000004.txt",
+   "price_at_trade": 155.08,
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.2
+  },
+  {
+   "ticker": "EPAM",
+   "company_name": "EPAM Systems, Inc.",
+   "owner_name": "Shekhter Elaina",
+   "owner_title": "SVP, Chief Strategy Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 16404.0,
+   "price": 154.85,
+   "value": 2540159.4,
+   "shares_after": 21141.488,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1662857/0001662857-26-000004.txt",
+   "price_at_trade": 155.08,
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.2
+  },
   {
    "ticker": "EPAM",
    "company_name": "EPAM Systems, Inc.",
@@ -96,9 +134,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1352010/0001732239-26-000010.txt",
    "price_at_trade": 161.48,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.0
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.0
   },
   {
    "ticker": "EPAM",
@@ -115,9 +153,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1732239/0001732239-26-000010.txt",
    "price_at_trade": 161.48,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.0
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.0
   },
   {
    "ticker": "EPAM",
@@ -134,9 +172,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1352010/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "EPAM",
@@ -153,9 +191,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1352010/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "EPAM",
@@ -172,9 +210,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1352010/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "EPAM",
@@ -191,9 +229,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1702274/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "EPAM",
@@ -210,9 +248,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1702274/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "EPAM",
@@ -229,9 +267,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1702274/0001702274-26-000009.txt",
    "price_at_trade": 161.8,
-   "price_now": 155.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 150.11,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.2
   }
  ],
  "trump_trades": [],

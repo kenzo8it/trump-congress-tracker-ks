@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "SGHT",
  "company": {
   "name": "Sight Sciences, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 13.09,
- "price_date": "2026-12-11",
+ "price_now": 13.6,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "SGHT",
+   "company_name": "Sight Sciences, Inc.",
+   "owner_name": "Badawi David",
+   "owner_title": "Director, Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 15000.0,
+   "price": 12.6,
+   "value": 189000.0,
+   "shares_after": 2000075.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1531177/0001193125-26-492103.txt",
+   "price_at_trade": 12.31,
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 10.4
+  },
+  {
+   "ticker": "SGHT",
+   "company_name": "Sight Sciences, Inc.",
+   "owner_name": "Badawi David",
+   "owner_title": "Director, Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 15000.0,
+   "price": 12.6,
+   "value": 189000.0,
+   "shares_after": 2000075.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1870825/0001193125-26-492103.txt",
+   "price_at_trade": 12.31,
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 10.4
+  },
+  {
+   "ticker": "SGHT",
+   "company_name": "Sight Sciences, Inc.",
+   "owner_name": "Rodberg James",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-07",
+   "shares": 2496.0,
+   "price": 11.833,
+   "value": 29535.17,
+   "shares_after": 214333.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1531177/0001193125-26-488825.txt",
+   "price_at_trade": 12.23,
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 11.2
+  },
+  {
+   "ticker": "SGHT",
+   "company_name": "Sight Sciences, Inc.",
+   "owner_name": "Rodberg James",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-07",
+   "shares": 2496.0,
+   "price": 11.833,
+   "value": 29535.17,
+   "shares_after": 214333.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1961970/0001193125-26-488825.txt",
+   "price_at_trade": 12.23,
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 11.2
+  },
   {
    "ticker": "SGHT",
    "company_name": "Sight Sciences, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1531177/0001193125-26-467152.txt",
    "price_at_trade": 10.59,
-   "price_now": 13.09,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 23.6
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 28.4
   },
   {
    "ticker": "SGHT",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1596103/0001193125-26-467152.txt",
    "price_at_trade": 10.59,
-   "price_now": 13.09,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 23.6
+   "price_now": 13.6,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 28.4
   }
  ],
  "trump_trades": [],

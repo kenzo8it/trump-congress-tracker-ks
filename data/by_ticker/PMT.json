@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "PMT",
  "company": {
   "name": "PennyMac Mortgage Investment Trust",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 7.66,
- "price_date": "2026-12-11",
+ "price_now": 7.68,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PMT",
+   "company_name": "PennyMac Mortgage Investment Trust",
+   "owner_name": "Jones Doug",
+   "owner_title": "Director, Director, President & CMBO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 37903.0,
+   "price": 7.51,
+   "value": 284651.53,
+   "shares_after": 60314.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1464423/0001464423-26-000091.txt",
+   "price_at_trade": 7.58,
+   "price_now": 7.68,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "PMT",
+   "company_name": "PennyMac Mortgage Investment Trust",
+   "owner_name": "Jones Doug",
+   "owner_title": "Director, Director, President & CMBO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 37903.0,
+   "price": 7.51,
+   "value": 284651.53,
+   "shares_after": 60314.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1544302/0001464423-26-000091.txt",
+   "price_at_trade": 7.58,
+   "price_now": 7.68,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
   {
    "ticker": "PMT",
    "company_name": "PennyMac Mortgage Investment Trust",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1464423/0001464423-26-000089.txt",
    "price_at_trade": 7.69,
-   "price_now": 7.66,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.4
+   "price_now": 7.68,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "PMT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1486334/0001464423-26-000089.txt",
    "price_at_trade": 7.69,
-   "price_now": 7.66,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.4
+   "price_now": 7.68,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.1
   }
  ],
  "trump_trades": [],

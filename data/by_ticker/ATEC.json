@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "ATEC",
  "company": {
   "name": "Alphatec Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 6.93,
- "price_date": "2026-12-11",
+ "price_now": 7.24,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ATEC",
+   "company_name": "Alphatec Holdings, Inc.",
+   "owner_name": "Sponsel David",
+   "owner_title": "EVP, SALES",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 20380.0,
+   "price": 7.03,
+   "value": 143271.4,
+   "shares_after": 485194.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1350653/0001772837-26-000009.txt",
+   "price_at_trade": 6.97,
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.8
+  },
+  {
+   "ticker": "ATEC",
+   "company_name": "Alphatec Holdings, Inc.",
+   "owner_name": "Sponsel David",
+   "owner_title": "EVP, SALES",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 20380.0,
+   "price": 7.03,
+   "value": 143271.4,
+   "shares_after": 485194.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1772837/0001772837-26-000009.txt",
+   "price_at_trade": 6.97,
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.8
+  },
+  {
+   "ticker": "ATEC",
+   "company_name": "Alphatec Holdings, Inc.",
+   "owner_name": "Hunsaker Craig E",
+   "owner_title": "EVP, PEOPLE & CULTURE",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 20992.0,
+   "price": 6.95,
+   "value": 145894.4,
+   "shares_after": 1704617.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1350653/0001509282-26-000010.txt",
+   "price_at_trade": 7.07,
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 2.3
+  },
+  {
+   "ticker": "ATEC",
+   "company_name": "Alphatec Holdings, Inc.",
+   "owner_name": "Hunsaker Craig E",
+   "owner_title": "EVP, PEOPLE & CULTURE",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 20992.0,
+   "price": 6.95,
+   "value": 145894.4,
+   "shares_after": 1704617.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1509282/0001509282-26-000010.txt",
+   "price_at_trade": 7.07,
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 2.3
+  },
   {
    "ticker": "ATEC",
    "company_name": "Alphatec Holdings, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1350653/0001830843-26-000009.txt",
    "price_at_trade": 6.78,
-   "price_now": 6.93,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.2
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "ATEC",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830843/0001830843-26-000009.txt",
    "price_at_trade": 6.78,
-   "price_now": 6.93,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.2
+   "price_now": 7.24,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.7
   }
  ],
  "trump_trades": [],

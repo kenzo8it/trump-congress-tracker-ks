@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "SO",
  "company": {
   "name": "SOUTHERN CO",
@@ -8,8 +8,8 @@
   "industry": "Electric Services",
   "sector": "Energy & Utilities"
  },
- "price_now": 92.47,
- "price_date": "2026-12-11",
+ "price_now": 91.93,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 91.24,
-   "price_now": 92.47,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 1.4,
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.8,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -76,9 +76,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 86.2,
-   "price_now": 92.47,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 7.3,
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.7,
    "days_to_disclose": 45,
    "late_filing": false
   }
@@ -95,10 +95,10 @@
    "ticker": "SO",
    "est_shares": 92.8,
    "avg_price": 86.2,
-   "price_now": 92.47,
-   "est_position_value": 8582,
-   "total_return_pct": 7.3,
-   "total_return_usd": 582,
+   "price_now": 91.93,
+   "est_position_value": 8533,
+   "total_return_pct": 6.7,
+   "total_return_usd": 532,
    "first_buy": "2025-12-02",
    "last_trade": "2025-12-02"
   },
@@ -113,15 +113,53 @@
    "ticker": "SO",
    "est_shares": 87.7,
    "avg_price": 91.24,
-   "price_now": 92.47,
-   "est_position_value": 8108,
-   "total_return_pct": 1.3,
-   "total_return_usd": 108,
+   "price_now": 91.93,
+   "est_position_value": 8061,
+   "total_return_pct": 0.8,
+   "total_return_usd": 61,
    "first_buy": "2026-04-29",
    "last_trade": "2026-04-29"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "SO",
+   "company_name": "SOUTHERN CO",
+   "owner_name": "Anderson Bryan D",
+   "owner_title": "EVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 10639.0,
+   "price": 95.16,
+   "value": 1012407.24,
+   "shares_after": 56750.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1831824/0001193125-26-493147.txt",
+   "price_at_trade": 94.54,
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.8
+  },
+  {
+   "ticker": "SO",
+   "company_name": "SOUTHERN CO",
+   "owner_name": "Anderson Bryan D",
+   "owner_title": "EVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 10639.0,
+   "price": 95.16,
+   "value": 1012407.24,
+   "shares_after": 56750.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92122/0001193125-26-493147.txt",
+   "price_at_trade": 94.54,
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.8
+  },
   {
    "ticker": "SO",
    "company_name": "SOUTHERN CO",
@@ -137,9 +175,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082705/0001193125-26-485050.txt",
    "price_at_trade": 94.08,
-   "price_now": 92.47,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -1.7
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.3
   },
   {
    "ticker": "SO",
@@ -156,9 +194,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/92122/0001193125-26-485050.txt",
    "price_at_trade": 94.08,
-   "price_now": 92.47,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -1.7
+   "price_now": 91.93,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.3
   }
  ],
  "trump_trades": [],

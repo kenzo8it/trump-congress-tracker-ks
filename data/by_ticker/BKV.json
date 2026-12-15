@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "BKV",
  "company": {
   "name": "BKV Corp",
@@ -8,8 +8,8 @@
   "industry": "Crude Petroleum & Natural Gas",
   "sector": "Energy & Utilities"
  },
- "price_now": 11.39,
- "price_date": "2026-12-11",
+ "price_now": 11.08,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "MILLER CHARLES C III",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 50000.0,
+   "price": 11.6443,
+   "value": 582215.0,
+   "shares_after": 62889.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1026948/0001628280-26-078489.txt",
+   "price_at_trade": 11.51,
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "MILLER CHARLES C III",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 50000.0,
+   "price": 11.6443,
+   "value": 582215.0,
+   "shares_after": 62889.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-078489.txt",
+   "price_at_trade": 11.51,
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "Kalnin Christopher P",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 43240.0,
+   "price": 11.589,
+   "value": 501108.36,
+   "shares_after": 1241312.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-078491.txt",
+   "price_at_trade": 11.51,
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "Kalnin Christopher P",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 43240.0,
+   "price": 11.589,
+   "value": 501108.36,
+   "shares_after": 1241312.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1953932/0001628280-26-078491.txt",
+   "price_at_trade": 11.51,
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
   {
    "ticker": "BKV",
    "company_name": "BKV Corp",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-075648.txt",
    "price_at_trade": 17.4,
-   "price_now": 11.39,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -34.5
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -36.3
   },
   {
    "ticker": "BKV",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1953908/0001628280-26-075648.txt",
    "price_at_trade": 17.4,
-   "price_now": 11.39,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -34.5
+   "price_now": 11.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -36.3
   }
  ],
  "trump_trades": [],

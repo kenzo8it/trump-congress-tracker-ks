@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "CELC",
+ "company": {
+  "name": "Celcuity Inc.",
+  "cik": 1603454,
+  "sic": 8071,
+  "industry": "Services-Medical Laboratories",
+  "sector": "Healthcare"
+ },
+ "price_now": 64.41,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "CELC",
+   "company_name": "Celcuity Inc.",
+   "owner_name": "GRYSKA DAVID W",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 1269.9793,
+   "price": 66.9302,
+   "value": 84999.97,
+   "shares_after": 2162.9793,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1202335/0001202335-26-000009.txt",
+   "price_at_trade": 66.45,
+   "price_now": 64.41,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.1
+  },
+  {
+   "ticker": "CELC",
+   "company_name": "Celcuity Inc.",
+   "owner_name": "GRYSKA DAVID W",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 1269.9793,
+   "price": 66.9302,
+   "value": 84999.97,
+   "shares_after": 2162.9793,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1603454/0001202335-26-000009.txt",
+   "price_at_trade": 66.45,
+   "price_now": 64.41,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

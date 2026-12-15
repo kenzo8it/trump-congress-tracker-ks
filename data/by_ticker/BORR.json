@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "BORR",
  "company": {
   "name": "Borr Drilling Ltd",
@@ -8,8 +8,8 @@
   "industry": "Drilling Oil & Gas Wells",
   "sector": "Energy & Utilities"
  },
- "price_now": 4.41,
- "price_date": "2026-12-11",
+ "price_now": 4.34,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BORR",
+   "company_name": "Borr Drilling Ltd",
+   "owner_name": "Vaaler Magnus",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 550000.0,
+   "price": 1.66,
+   "value": 913000.0,
+   "shares_after": 797086.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-078546.txt",
+   "price_at_trade": 4.28,
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "BORR",
+   "company_name": "Borr Drilling Ltd",
+   "owner_name": "Vaaler Magnus",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 379525.0,
+   "price": 4.4274,
+   "value": 1680308.98,
+   "shares_after": 417561.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-078546.txt",
+   "price_at_trade": 4.28,
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "BORR",
+   "company_name": "Borr Drilling Ltd",
+   "owner_name": "Vaaler Magnus",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 550000.0,
+   "price": 1.66,
+   "value": 913000.0,
+   "shares_after": 797086.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2118679/0001628280-26-078546.txt",
+   "price_at_trade": 4.28,
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "BORR",
+   "company_name": "Borr Drilling Ltd",
+   "owner_name": "Vaaler Magnus",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 379525.0,
+   "price": 4.4274,
+   "value": 1680308.98,
+   "shares_after": 417561.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2118679/0001628280-26-078546.txt",
+   "price_at_trade": 4.28,
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.3
+  },
   {
    "ticker": "BORR",
    "company_name": "Borr Drilling Ltd",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-076150.txt",
    "price_at_trade": 4.17,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.8
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.0
   },
   {
    "ticker": "BORR",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-076150.txt",
    "price_at_trade": 4.17,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.8
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.0
   },
   {
    "ticker": "BORR",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-075874.txt",
    "price_at_trade": 3.96,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 11.4
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "BORR",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-075874.txt",
    "price_at_trade": 3.96,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 11.4
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "BORR",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1709630/0001628280-26-075382.txt",
    "price_at_trade": 3.41,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 29.3
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 27.1
   },
   {
    "ticker": "BORR",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-075382.txt",
    "price_at_trade": 3.41,
-   "price_now": 4.41,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 29.3
+   "price_now": 4.34,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 27.1
   }
  ],
  "trump_trades": [],

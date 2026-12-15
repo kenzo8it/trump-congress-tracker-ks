@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "XPO",
  "company": {
   "name": "XPO, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Transportation Services",
   "sector": "Transport & Autos"
  },
- "price_now": 194.1,
- "price_date": "2026-12-11",
+ "price_now": 187.38,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "XPO",
+   "company_name": "XPO, Inc.",
+   "owner_name": "Harik Mario A",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 2000.0,
+   "price": 189.88,
+   "value": 379760.0,
+   "shares_after": 676380.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1166003/0001166003-26-000104.txt",
+   "price_at_trade": 194.1,
+   "price_now": 187.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.5
+  },
+  {
+   "ticker": "XPO",
+   "company_name": "XPO, Inc.",
+   "owner_name": "Harik Mario A",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 2000.0,
+   "price": 189.88,
+   "value": 379760.0,
+   "shares_after": 676380.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1534839/0001166003-26-000104.txt",
+   "price_at_trade": 194.1,
+   "price_now": 187.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.5
+  },
   {
    "ticker": "XPO",
    "company_name": "XPO, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1166003/0001166003-26-000101.txt",
    "price_at_trade": 189.6,
-   "price_now": 194.1,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.4
+   "price_now": 187.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "XPO",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1987257/0001166003-26-000101.txt",
    "price_at_trade": 189.6,
-   "price_now": 194.1,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.4
+   "price_now": 187.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.2
   }
  ],
  "trump_trades": [],

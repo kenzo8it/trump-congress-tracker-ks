@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "GSIT",
+ "company": {
+  "name": "GSI TECHNOLOGY INC",
+  "cik": 1126741,
+  "sic": 3674,
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology"
+ },
+ "price_now": 3.08,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "GSIT",
+   "company_name": "GSI TECHNOLOGY INC",
+   "owner_name": "Schirle Douglas M.",
+   "owner_title": "CFO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 2.957,
+   "value": 29570.0,
+   "shares_after": 80494.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1126741/0001394412-26-000007.txt",
+   "price_at_trade": 2.91,
+   "price_now": 3.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.8
+  },
+  {
+   "ticker": "GSIT",
+   "company_name": "GSI TECHNOLOGY INC",
+   "owner_name": "Schirle Douglas M.",
+   "owner_title": "CFO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 2.957,
+   "value": 29570.0,
+   "shares_after": 80494.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1394412/0001394412-26-000007.txt",
+   "price_at_trade": 2.91,
+   "price_now": 3.08,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.8
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

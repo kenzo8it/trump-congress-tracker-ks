@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "FERG",
  "company": {
   "name": "Ferguson Enterprises Inc. /DE/",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
   "sector": "Other"
  },
- "price_now": 248.33,
- "price_date": "2026-12-11",
+ "price_now": 239.83,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 232.39,
-   "price_now": 248.33,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 6.9,
+   "price_now": 239.83,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.2,
    "days_to_disclose": 50,
    "late_filing": true
   },
@@ -72,9 +72,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 220.45,
-   "price_now": 248.33,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 12.6,
+   "price_now": 239.83,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 8.8,
    "days_to_disclose": 34,
    "late_filing": false
   }
@@ -89,10 +89,10 @@
    "ticker": "FERG",
    "est_shares": 34.4,
    "avg_price": 232.39,
-   "price_now": 248.33,
-   "est_position_value": 8549,
-   "total_return_pct": 6.9,
-   "total_return_usd": 549,
+   "price_now": 239.83,
+   "est_position_value": 8257,
+   "total_return_pct": 3.2,
+   "total_return_usd": 256,
    "first_buy": "2026-07-16",
    "last_trade": "2026-07-16"
   },
@@ -105,15 +105,54 @@
    "ticker": "FERG",
    "est_shares": 147.4,
    "avg_price": 220.45,
-   "price_now": 248.33,
-   "est_position_value": 36611,
-   "total_return_pct": 12.6,
-   "total_return_usd": 4110,
+   "price_now": 239.83,
+   "est_position_value": 35358,
+   "total_return_pct": 8.8,
+   "total_return_usd": 2857,
    "first_buy": "2025-12-12",
    "last_trade": "2025-12-12"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "FERG",
+   "company_name": "Ferguson Enterprises Inc. /DE/",
+   "owner_name": "Halligan Catherine Ann",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 938.0,
+   "price": 248.04,
+   "value": 232661.52,
+   "shares_after": 3033.3931,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1540018/0001540018-26-000009.txt",
+   "price_at_trade": 244.35,
+   "price_now": 239.83,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.8
+  },
+  {
+   "ticker": "FERG",
+   "company_name": "Ferguson Enterprises Inc. /DE/",
+   "owner_name": "Halligan Catherine Ann",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 938.0,
+   "price": 248.04,
+   "value": 232661.52,
+   "shares_after": 3033.3931,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2011641/0001540018-26-000009.txt",
+   "price_at_trade": 244.35,
+   "price_now": 239.83,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.8
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

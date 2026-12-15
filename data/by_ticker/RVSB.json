@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "RVSB",
  "company": {
   "name": "RIVERVIEW BANCORP INC",
@@ -8,8 +8,8 @@
   "industry": "Savings Institution, Federally Chartered",
   "sector": "Financials"
  },
- "price_now": 6.25,
- "price_date": "2026-12-11",
+ "price_now": 6.05,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RVSB",
+   "company_name": "RIVERVIEW BANCORP INC",
+   "owner_name": "NIES GERALD LEE",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 15000.0,
+   "price": 6.2934,
+   "value": 94401.0,
+   "shares_after": 132522.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1041368/0001474005-26-000004.txt",
+   "price_at_trade": 6.2,
+   "price_now": 6.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.3
+  },
+  {
+   "ticker": "RVSB",
+   "company_name": "RIVERVIEW BANCORP INC",
+   "owner_name": "NIES GERALD LEE",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 15000.0,
+   "price": 6.2934,
+   "value": 94401.0,
+   "shares_after": 132522.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474005/0001474005-26-000004.txt",
+   "price_at_trade": 6.2,
+   "price_now": 6.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.3
+  },
   {
    "ticker": "RVSB",
    "company_name": "RIVERVIEW BANCORP INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1041368/0002128637-26-000011.txt",
    "price_at_trade": 6.52,
-   "price_now": 6.25,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.1
+   "price_now": 6.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.1
   },
   {
    "ticker": "RVSB",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2128637/0002128637-26-000011.txt",
    "price_at_trade": 6.52,
-   "price_now": 6.25,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.1
+   "price_now": 6.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.1
   }
  ],
  "trump_trades": [],

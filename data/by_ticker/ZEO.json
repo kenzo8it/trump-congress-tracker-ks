@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "ZEO",
  "company": {
   "name": "Zeo Energy Corp.",
@@ -9,7 +9,7 @@
   "sector": "Construction & Industrials"
  },
  "price_now": 0.19,
- "price_date": "2026-12-11",
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ZEO",
+   "company_name": "Zeo Energy Corp.",
+   "owner_name": "Bush Neil",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-14",
+   "shares": 5500.0,
+   "price": 0.26,
+   "value": 1430.0,
+   "shares_after": 145000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1605272/0001213900-26-129296.txt",
+   "price_at_trade": 0.28,
+   "price_now": 0.19,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -33.6
+  },
+  {
+   "ticker": "ZEO",
+   "company_name": "Zeo Energy Corp.",
+   "owner_name": "Bush Neil",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-14",
+   "shares": 5500.0,
+   "price": 0.26,
+   "value": 1430.0,
+   "shares_after": 145000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1865506/0001213900-26-129296.txt",
+   "price_at_trade": 0.28,
+   "price_now": 0.19,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -33.6
+  },
+  {
+   "ticker": "ZEO",
+   "company_name": "Zeo Energy Corp.",
+   "owner_name": "Ellis Charles Arthur",
+   "owner_title": "Senior Vice President of Sales",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-18",
+   "reported_date": "2026-12-14",
+   "shares": 59266.0,
+   "price": 0.2532,
+   "value": 15006.15,
+   "shares_after": 59280.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1865506/0001213900-26-129303.txt",
+   "price_at_trade": 0.23,
+   "price_now": 0.19,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -19.7
+  },
+  {
+   "ticker": "ZEO",
+   "company_name": "Zeo Energy Corp.",
+   "owner_name": "Ellis Charles Arthur",
+   "owner_title": "Senior Vice President of Sales",
+   "trade_type": "BUY",
+   "traded_date": "2026-11-18",
+   "reported_date": "2026-12-14",
+   "shares": 59266.0,
+   "price": 0.2532,
+   "value": 15006.15,
+   "shares_after": 59280.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2168389/0001213900-26-129303.txt",
+   "price_at_trade": 0.23,
+   "price_now": 0.19,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -19.7
+  },
   {
    "ticker": "ZEO",
    "company_name": "Zeo Energy Corp.",
@@ -36,8 +112,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1281253/0001213900-26-122811.txt",
    "price_at_trade": 0.23,
    "price_now": 0.19,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -17.6
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -19.7
   },
   {
    "ticker": "ZEO",
@@ -55,8 +131,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865506/0001213900-26-122811.txt",
    "price_at_trade": 0.23,
    "price_now": 0.19,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -17.6
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -19.7
   }
  ],
  "trump_trades": [],

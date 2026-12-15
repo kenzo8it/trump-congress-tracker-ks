@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "PLRZ",
  "company": {
   "name": "Polyrizon Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 9.02,
- "price_date": "2026-12-11",
+ "price_now": 9.95,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,234 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "BenYosef Nir",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-09",
+   "shares": 2916.0,
+   "price": 8.0,
+   "value": 23328.0,
+   "shares_after": 7816.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-128035.txt",
+   "price_at_trade": 8.0,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 24.4
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "BenYosef Nir",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-09",
+   "shares": 2916.0,
+   "price": 8.0,
+   "value": 23328.0,
+   "shares_after": 7816.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2116888/0001213900-26-128035.txt",
+   "price_at_trade": 8.0,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 24.4
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Adler Oz",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-08",
+   "shares": 5301.0,
+   "price": 8.65,
+   "value": 45853.65,
+   "shares_after": 76949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-127655.txt",
+   "price_at_trade": 7.85,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 26.8
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Adler Oz",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-08",
+   "shares": 5301.0,
+   "price": 8.65,
+   "value": 45853.65,
+   "shares_after": 76949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1973096/0001213900-26-127655.txt",
+   "price_at_trade": 7.85,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 26.8
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Ron Eyal S",
+   "owner_title": "Chief Science Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-09",
+   "shares": 180.0,
+   "price": 8.68,
+   "value": 1562.4,
+   "shares_after": 2571.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1641114/0001213900-26-128033.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Ron Eyal S",
+   "owner_title": "Chief Science Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-09",
+   "shares": 180.0,
+   "price": 8.68,
+   "value": 1562.4,
+   "shares_after": 2571.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-128033.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Adler Oz",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 100.0,
+   "price": 8.0,
+   "value": 800.0,
+   "shares_after": 82250.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-127655.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Turgeman Tidhar",
+   "owner_title": "Director, Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 3900.0,
+   "price": 8.79,
+   "value": 34281.0,
+   "shares_after": 32149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-127657.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Izraeli Tomer",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 15474.0,
+   "price": 8.58,
+   "value": 132766.92,
+   "shares_after": 70847.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-127658.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Adler Oz",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 100.0,
+   "price": 8.0,
+   "value": 800.0,
+   "shares_after": 82250.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1973096/0001213900-26-127655.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Izraeli Tomer",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 15474.0,
+   "price": 8.58,
+   "value": 132766.92,
+   "shares_after": 70847.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2059010/0001213900-26-127658.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
+  {
+   "ticker": "PLRZ",
+   "company_name": "Polyrizon Ltd.",
+   "owner_name": "Turgeman Tidhar",
+   "owner_title": "Director, Chief Technology Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-08",
+   "shares": 3900.0,
+   "price": 8.79,
+   "value": 34281.0,
+   "shares_after": 32149.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2117792/0001213900-26-127657.txt",
+   "price_at_trade": 8.2,
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.3
+  },
   {
    "ticker": "PLRZ",
    "company_name": "Polyrizon Ltd.",
@@ -35,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-125994.txt",
    "price_at_trade": 8.5,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 6.1
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 17.1
   },
   {
    "ticker": "PLRZ",
@@ -54,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-125995.txt",
    "price_at_trade": 8.5,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 6.1
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 17.1
   },
   {
    "ticker": "PLRZ",
@@ -73,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059010/0001213900-26-125994.txt",
    "price_at_trade": 8.5,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 6.1
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 17.1
   },
   {
    "ticker": "PLRZ",
@@ -92,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2117792/0001213900-26-125995.txt",
    "price_at_trade": 8.5,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 6.1
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 17.1
   },
   {
    "ticker": "PLRZ",
@@ -111,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-124904.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -130,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059010/0001213900-26-124904.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -149,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-126446.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -168,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2168191/0001213900-26-126446.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -187,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-124902.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -206,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-124902.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -225,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893645/0001213900-26-124904.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -244,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059010/0001213900-26-124904.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -263,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2117792/0001213900-26-124902.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "PLRZ",
@@ -282,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2117792/0001213900-26-124902.txt",
    "price_at_trade": 8.73,
-   "price_now": 9.02,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.3
+   "price_now": 9.95,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 13.9
   }
  ],
  "trump_trades": [],

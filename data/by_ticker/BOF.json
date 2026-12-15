@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "BOF",
  "company": {
   "name": "BranchOut Food Inc.",
@@ -8,8 +8,8 @@
   "industry": "Food and Kindred Products",
   "sector": "Agriculture & Food"
  },
- "price_now": 1.78,
- "price_date": "2026-12-11",
+ "price_now": 1.7,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BOF",
+   "company_name": "BranchOut Food Inc.",
+   "owner_name": "Healy Eric",
+   "owner_title": "Director, Chief Executive Officer, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 1.49,
+   "value": 14900.0,
+   "shares_after": 1287648.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-055613.txt",
+   "price_at_trade": 1.56,
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.0
+  },
+  {
+   "ticker": "BOF",
+   "company_name": "BranchOut Food Inc.",
+   "owner_name": "Healy Eric",
+   "owner_title": "Director, Chief Executive Officer, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-07",
+   "shares": 10000.0,
+   "price": 1.49,
+   "value": 14900.0,
+   "shares_after": 1287648.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1980189/0001493152-26-055613.txt",
+   "price_at_trade": 1.56,
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 9.0
+  },
   {
    "ticker": "BOF",
    "company_name": "BranchOut Food Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-055252.txt",
    "price_at_trade": 1.7,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.7
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.0
   },
   {
    "ticker": "BOF",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009064/0001493152-26-055252.txt",
    "price_at_trade": 1.7,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.7
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.0
   },
   {
    "ticker": "BOF",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-054989.txt",
    "price_at_trade": 1.71,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.1
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "BOF",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009064/0001493152-26-054989.txt",
    "price_at_trade": 1.71,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.1
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "BOF",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-054217.txt",
    "price_at_trade": 1.63,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 9.2
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.3
   },
   {
    "ticker": "BOF",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009064/0001493152-26-054217.txt",
    "price_at_trade": 1.63,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 9.2
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.3
   },
   {
    "ticker": "BOF",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-054217.txt",
    "price_at_trade": 1.73,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.9
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.7
   },
   {
    "ticker": "BOF",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009064/0001493152-26-054217.txt",
    "price_at_trade": 1.73,
-   "price_now": 1.78,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.9
+   "price_now": 1.7,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.7
   }
  ],
  "trump_trades": [],

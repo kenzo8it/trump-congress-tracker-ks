@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "POOL",
  "company": {
   "name": "POOL CORP",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Misc Durable Goods",
   "sector": "Other"
  },
- "price_now": 212.08,
- "price_date": "2026-12-11",
+ "price_now": 206.8,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "POOL",
+   "company_name": "POOL CORP",
+   "owner_name": "STOKELY JOHN E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 2502.0,
+   "price": 216.97,
+   "value": 542858.94,
+   "shares_after": 13728.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1207898/0000945841-26-000131.txt",
+   "price_at_trade": 216.45,
+   "price_now": 206.8,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.5
+  },
+  {
+   "ticker": "POOL",
+   "company_name": "POOL CORP",
+   "owner_name": "STOKELY JOHN E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 2502.0,
+   "price": 216.97,
+   "value": 542858.94,
+   "shares_after": 13728.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/945841/0000945841-26-000131.txt",
+   "price_at_trade": 216.45,
+   "price_now": 206.8,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.5
+  },
   {
    "ticker": "POOL",
    "company_name": "POOL CORP",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1318766/0000945841-26-000129.txt",
    "price_at_trade": 217.6,
-   "price_now": 212.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.5
+   "price_now": 206.8,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.0
   },
   {
    "ticker": "POOL",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/945841/0000945841-26-000129.txt",
    "price_at_trade": 217.6,
-   "price_now": 212.08,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.5
+   "price_now": 206.8,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.0
   }
  ],
  "trump_trades": [],

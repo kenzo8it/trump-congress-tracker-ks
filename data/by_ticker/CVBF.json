@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "CVBF",
+ "company": {
+  "name": "CVB FINANCIAL CORP",
+  "cik": 354647,
+  "sic": 6022,
+  "industry": "State Commercial Banks",
+  "sector": "Financials"
+ },
+ "price_now": 19.51,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "CVBF",
+   "company_name": "CVB FINANCIAL CORP",
+   "owner_name": "Borba George A Jr",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 24224.0,
+   "price": 20.6326,
+   "value": 499804.1,
+   "shares_after": 919426.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1562449/0000354647-26-000126.txt",
+   "price_at_trade": 20.64,
+   "price_now": 19.51,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.5
+  },
+  {
+   "ticker": "CVBF",
+   "company_name": "CVB FINANCIAL CORP",
+   "owner_name": "Borba George A Jr",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 24224.0,
+   "price": 20.6326,
+   "value": 499804.1,
+   "shares_after": 919426.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/354647/0000354647-26-000126.txt",
+   "price_at_trade": 20.64,
+   "price_now": 19.51,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.5
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

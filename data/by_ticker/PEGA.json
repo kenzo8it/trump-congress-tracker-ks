@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "PEGA",
  "company": {
   "name": "PEGASYSTEMS INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 27.3,
- "price_date": "2026-12-11",
+ "price_now": 27.75,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PEGA",
+   "company_name": "PEGASYSTEMS INC",
+   "owner_name": "Trefler Leon",
+   "owner_title": "Chief of Clients and Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 3248.0,
+   "price": 29.02,
+   "value": 94256.96,
+   "shares_after": 136163.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1013857/0001480560-26-000026.txt",
+   "price_at_trade": 29.25,
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
+  },
+  {
+   "ticker": "PEGA",
+   "company_name": "PEGASYSTEMS INC",
+   "owner_name": "Trefler Leon",
+   "owner_title": "Chief of Clients and Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 3800.0,
+   "price": 29.03,
+   "value": 110314.0,
+   "shares_after": 132363.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1013857/0001480560-26-000026.txt",
+   "price_at_trade": 29.25,
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
+  },
+  {
+   "ticker": "PEGA",
+   "company_name": "PEGASYSTEMS INC",
+   "owner_name": "Trefler Leon",
+   "owner_title": "Chief of Clients and Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 3248.0,
+   "price": 29.02,
+   "value": 94256.96,
+   "shares_after": 136163.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1480560/0001480560-26-000026.txt",
+   "price_at_trade": 29.25,
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
+  },
+  {
+   "ticker": "PEGA",
+   "company_name": "PEGASYSTEMS INC",
+   "owner_name": "Trefler Leon",
+   "owner_title": "Chief of Clients and Markets",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 3800.0,
+   "price": 29.03,
+   "value": 110314.0,
+   "shares_after": 132363.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1480560/0001480560-26-000026.txt",
+   "price_at_trade": 29.25,
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
+  },
   {
    "ticker": "PEGA",
    "company_name": "PEGASYSTEMS INC",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013857/0001684701-26-000012.txt",
    "price_at_trade": 30.0,
-   "price_now": 27.3,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.5
   },
   {
    "ticker": "PEGA",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1684701/0001684701-26-000012.txt",
    "price_at_trade": 30.0,
-   "price_now": 27.3,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 27.75,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.5
   }
  ],
  "trump_trades": [],

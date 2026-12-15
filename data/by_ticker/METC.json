@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "METC",
+ "company": {
+  "name": "Ramaco Resources, Inc.",
+  "cik": 1687187,
+  "sic": 1220,
+  "industry": "Silver Ores",
+  "sector": "Materials & Mining"
+ },
+ "price_now": 5.47,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "METC",
+   "company_name": "Ramaco Resources, Inc.",
+   "owner_name": "Jenkins Evan H",
+   "owner_title": "Director, Director, CAO, and Secretary",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 8971.787,
+   "price": 5.57,
+   "value": 49972.85,
+   "shares_after": 32295.569,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1687187/0001213900-26-129004.txt",
+   "price_at_trade": 5.59,
+   "price_now": 5.47,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.1
+  },
+  {
+   "ticker": "METC",
+   "company_name": "Ramaco Resources, Inc.",
+   "owner_name": "Jenkins Evan H",
+   "owner_title": "Director, Director, CAO, and Secretary",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-11",
+   "shares": 8971.787,
+   "price": 5.57,
+   "value": 49972.85,
+   "shares_after": 32295.569,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010712/0001213900-26-129004.txt",
+   "price_at_trade": 5.59,
+   "price_now": 5.47,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

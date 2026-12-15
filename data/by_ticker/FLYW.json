@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "FLYW",
  "company": {
   "name": "Flywire Corp",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 22.65,
- "price_date": "2026-12-11",
+ "price_now": 22.38,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,120 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Butterfield Peter",
+   "owner_title": "General Counsel and CCO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 12149.0,
+   "price": 23.9027,
+   "value": 290393.9,
+   "shares_after": 580988.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-078174.txt",
+   "price_at_trade": 23.93,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.5
+  },
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Butterfield Peter",
+   "owner_title": "General Counsel and CCO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 12149.0,
+   "price": 23.9027,
+   "value": 290393.9,
+   "shares_after": 580988.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1862133/0001628280-26-078174.txt",
+   "price_at_trade": 23.93,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.5
+  },
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Kansal Mohit",
+   "owner_title": "Chief Payments Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 11386.0,
+   "price": 24.1689,
+   "value": 275187.1,
+   "shares_after": 442256.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-077719.txt",
+   "price_at_trade": 24.24,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
+  },
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Kansal Mohit",
+   "owner_title": "Chief Payments Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 175.0,
+   "price": 24.475,
+   "value": 4283.12,
+   "shares_after": 442081.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-077719.txt",
+   "price_at_trade": 24.24,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
+  },
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Kansal Mohit",
+   "owner_title": "Chief Payments Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 11386.0,
+   "price": 24.1689,
+   "value": 275187.1,
+   "shares_after": 442256.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2116833/0001628280-26-077719.txt",
+   "price_at_trade": 24.24,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
+  },
+  {
+   "ticker": "FLYW",
+   "company_name": "Flywire Corp",
+   "owner_name": "Kansal Mohit",
+   "owner_title": "Chief Payments Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 175.0,
+   "price": 24.475,
+   "value": 4283.12,
+   "shares_after": 442081.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2116833/0001628280-26-077719.txt",
+   "price_at_trade": 24.24,
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
+  },
   {
    "ticker": "FLYW",
    "company_name": "Flywire Corp",
@@ -35,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-077083.txt",
    "price_at_trade": 23.59,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.0
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "FLYW",
@@ -54,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1862130/0001628280-26-077083.txt",
    "price_at_trade": 23.59,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.0
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "FLYW",
@@ -73,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-076214.txt",
    "price_at_trade": 23.26,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.6
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.8
   },
   {
    "ticker": "FLYW",
@@ -92,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2116833/0001628280-26-076214.txt",
    "price_at_trade": 23.26,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.6
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.8
   },
   {
    "ticker": "FLYW",
@@ -111,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1580560/0001628280-26-074151.txt",
    "price_at_trade": 21.47,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.5
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.2
   },
   {
    "ticker": "FLYW",
@@ -130,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1862946/0001628280-26-074151.txt",
    "price_at_trade": 21.47,
-   "price_now": 22.65,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.5
+   "price_now": 22.38,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 4.2
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "RNST",
  "company": {
   "name": "RENASANT CORP",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 34.46,
- "price_date": "2026-12-11",
+ "price_now": 33.21,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RNST",
+   "company_name": "RENASANT CORP",
+   "owner_name": "Suggs Sean M.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 8929.0,
+   "price": 38.18,
+   "value": 340909.22,
+   "shares_after": 6998.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1741547/0001741547-26-000012.txt",
+   "price_at_trade": 38.07,
+   "price_now": 33.21,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
+  },
+  {
+   "ticker": "RNST",
+   "company_name": "RENASANT CORP",
+   "owner_name": "Suggs Sean M.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 8929.0,
+   "price": 38.18,
+   "value": 340909.22,
+   "shares_after": 6998.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/715072/0001741547-26-000012.txt",
+   "price_at_trade": 38.07,
+   "price_now": 33.21,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
+  },
   {
    "ticker": "RNST",
    "company_name": "RENASANT CORP",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514081/0001514081-26-000007.txt",
    "price_at_trade": 39.68,
-   "price_now": 34.46,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -13.2
+   "price_now": 33.21,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.3
   },
   {
    "ticker": "RNST",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/715072/0001514081-26-000007.txt",
    "price_at_trade": 39.68,
-   "price_now": 34.46,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -13.2
+   "price_now": 33.21,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.3
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "WMB",
  "company": {
   "name": "WILLIAMS COMPANIES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Natural Gas Transmission",
   "sector": "Energy & Utilities"
  },
- "price_now": 68.64,
- "price_date": "2026-12-11",
+ "price_now": 69.36,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 71.72,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.3,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.3,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -74,9 +74,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 66.86,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.7,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.7,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -104,9 +104,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 58.59,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 17.2,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 18.4,
    "days_to_disclose": 35,
    "late_filing": false
   }
@@ -121,10 +121,10 @@
    "ticker": "WMB",
    "est_shares": 119.7,
    "avg_price": 66.86,
-   "price_now": 68.64,
-   "est_position_value": 8213,
-   "total_return_pct": 2.7,
-   "total_return_usd": 213,
+   "price_now": 69.36,
+   "est_position_value": 8300,
+   "total_return_pct": 3.7,
+   "total_return_usd": 299,
    "first_buy": "2026-02-10",
    "last_trade": "2026-02-10"
   }
@@ -133,6 +133,120 @@
   {
    "ticker": "WMB",
    "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "Wilson Terrance Lane",
+   "owner_title": "SVP & General Counsel",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 4000.0,
+   "price": 72.56,
+   "value": 290240.0,
+   "shares_after": 256259.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001703388-26-000030.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "PICKLE DEBBIE L.",
+   "owner_title": "SVP & Chief HR Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 29650.0,
+   "price": 72.43,
+   "value": 2147549.5,
+   "shares_after": 72760.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001757747-26-000007.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "Larsen Larry C",
+   "owner_title": "Executive Vice President & COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 13000.0,
+   "price": 72.94,
+   "value": 948220.0,
+   "shares_after": 85219.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001917558-26-000008.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "Wilson Terrance Lane",
+   "owner_title": "SVP & General Counsel",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 4000.0,
+   "price": 72.56,
+   "value": 290240.0,
+   "shares_after": 256259.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1703388/0001703388-26-000030.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "PICKLE DEBBIE L.",
+   "owner_title": "SVP & Chief HR Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 29650.0,
+   "price": 72.43,
+   "value": 2147549.5,
+   "shares_after": 72760.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1757747/0001757747-26-000007.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
+   "owner_name": "Larsen Larry C",
+   "owner_title": "Executive Vice President & COO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 13000.0,
+   "price": 72.94,
+   "value": 948220.0,
+   "shares_after": 85219.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1917558/0001917558-26-000008.txt",
+   "price_at_trade": 72.05,
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "WMB",
+   "company_name": "WILLIAMS COMPANIES, INC.",
    "owner_name": "Turner Robb E",
    "owner_title": "Director",
    "trade_type": "BUY",
@@ -145,9 +259,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001405444-26-000010.txt",
    "price_at_trade": 65.51,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "WMB",
@@ -164,9 +278,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001405444-26-000010.txt",
    "price_at_trade": 65.51,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "WMB",
@@ -183,9 +297,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405444/0001405444-26-000010.txt",
    "price_at_trade": 65.51,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "WMB",
@@ -202,9 +316,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405444/0001405444-26-000010.txt",
    "price_at_trade": 65.51,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "WMB",
@@ -221,9 +335,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001405444-26-000008.txt",
    "price_at_trade": 63.84,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 7.5
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "WMB",
@@ -240,9 +354,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405444/0001405444-26-000008.txt",
    "price_at_trade": 63.84,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 7.5
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "WMB",
@@ -259,9 +373,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/107263/0001914341-26-000003.txt",
    "price_at_trade": 65.64,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.6
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   },
   {
    "ticker": "WMB",
@@ -278,9 +392,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1914341/0001914341-26-000003.txt",
    "price_at_trade": 65.64,
-   "price_now": 68.64,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.6
+   "price_now": 69.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   }
  ],
  "trump_trades": [],

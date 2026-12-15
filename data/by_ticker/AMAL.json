@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "AMAL",
  "company": {
   "name": "Amalgamated Financial Corp.",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 42.7,
- "price_date": "2026-12-11",
+ "price_now": 41.44,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "AMAL",
+   "company_name": "Amalgamated Financial Corp.",
+   "owner_name": "Fox Lynne P.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 8000.0,
+   "price": 44.13,
+   "value": 353040.0,
+   "shares_after": 18467.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1823608/0001823608-26-000225.txt",
+   "price_at_trade": 43.64,
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.0
+  },
+  {
+   "ticker": "AMAL",
+   "company_name": "Amalgamated Financial Corp.",
+   "owner_name": "Fox Lynne P.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 8000.0,
+   "price": 44.13,
+   "value": 353040.0,
+   "shares_after": 18467.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1848474/0001823608-26-000225.txt",
+   "price_at_trade": 43.64,
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.0
+  },
   {
    "ticker": "AMAL",
    "company_name": "Amalgamated Financial Corp.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1823608/0001823608-26-000223.txt",
    "price_at_trade": 48.52,
-   "price_now": 42.7,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -12.0
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "AMAL",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1978439/0001823608-26-000223.txt",
    "price_at_trade": 48.52,
-   "price_now": 42.7,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -12.0
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "AMAL",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1823608/0001823608-26-000221.txt",
    "price_at_trade": 47.91,
-   "price_now": 42.7,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -10.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -13.5
   },
   {
    "ticker": "AMAL",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1848228/0001823608-26-000221.txt",
    "price_at_trade": 47.91,
-   "price_now": 42.7,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -10.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -13.5
   }
  ],
  "trump_trades": [],

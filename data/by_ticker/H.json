@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "H",
  "company": {
   "name": "Hyatt Hotels Corp",
@@ -8,8 +8,8 @@
   "industry": "Hotels & Motels",
   "sector": "Retail & Consumer"
  },
- "price_now": 191.77,
- "price_date": "2026-12-11",
+ "price_now": 186.45,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,15 +42,91 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 147.11,
-   "price_now": 191.77,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 30.4,
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 26.7,
    "days_to_disclose": 38,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "H",
+   "company_name": "Hyatt Hotels Corp",
+   "owner_name": "Udell David",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 2117.0,
+   "price": 195.0,
+   "value": 412815.0,
+   "shares_after": 16638.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1468174/0001610669-26-000008.txt",
+   "price_at_trade": 195.5,
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.6
+  },
+  {
+   "ticker": "H",
+   "company_name": "Hyatt Hotels Corp",
+   "owner_name": "Udell David",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 3300.0,
+   "price": 195.0,
+   "value": 643500.0,
+   "shares_after": 13338.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1468174/0001610669-26-000008.txt",
+   "price_at_trade": 195.5,
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.6
+  },
+  {
+   "ticker": "H",
+   "company_name": "Hyatt Hotels Corp",
+   "owner_name": "Udell David",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 2117.0,
+   "price": 195.0,
+   "value": 412815.0,
+   "shares_after": 16638.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1610669/0001610669-26-000008.txt",
+   "price_at_trade": 195.5,
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.6
+  },
+  {
+   "ticker": "H",
+   "company_name": "Hyatt Hotels Corp",
+   "owner_name": "Udell David",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 3300.0,
+   "price": 195.0,
+   "value": 643500.0,
+   "shares_after": 13338.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1610669/0001610669-26-000008.txt",
+   "price_at_trade": 195.5,
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.6
+  },
   {
    "ticker": "H",
    "company_name": "Hyatt Hotels Corp",
@@ -66,9 +142,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1196979/0001196979-26-000009.txt",
    "price_at_trade": 190.42,
-   "price_now": 191.77,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.7
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "H",
@@ -85,9 +161,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1468174/0001196979-26-000009.txt",
    "price_at_trade": 190.42,
-   "price_now": 191.77,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.7
+   "price_now": 186.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.1
   }
  ],
  "trump_trades": [],

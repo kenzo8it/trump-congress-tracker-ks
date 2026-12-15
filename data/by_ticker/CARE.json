@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "CARE",
+ "company": {
+  "name": "Carter Bankshares, Inc.",
+  "cik": 1829576,
+  "sic": 6021,
+  "industry": "National Commercial Banks",
+  "sector": "Financials"
+ },
+ "price_now": 25.64,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "CARE",
+   "company_name": "Carter Bankshares, Inc.",
+   "owner_name": "Langs Bradford N.",
+   "owner_title": "PRESIDENT, CHIEF STRATEGY OFCR",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 1200.0,
+   "price": 27.1301,
+   "value": 32556.12,
+   "shares_after": 32042.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1825274/0001825274-26-000014.txt",
+   "price_at_trade": 27.46,
+   "price_now": 25.64,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.6
+  },
+  {
+   "ticker": "CARE",
+   "company_name": "Carter Bankshares, Inc.",
+   "owner_name": "Langs Bradford N.",
+   "owner_title": "PRESIDENT, CHIEF STRATEGY OFCR",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 1200.0,
+   "price": 27.1301,
+   "value": 32556.12,
+   "shares_after": 32042.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1829576/0001825274-26-000014.txt",
+   "price_at_trade": 27.46,
+   "price_now": 25.64,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.6
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

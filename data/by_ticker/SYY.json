@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "SYY",
  "company": {
   "name": "SYSCO CORP",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Groceries & Related Products",
   "sector": "Other"
  },
- "price_now": 78.15,
- "price_date": "2026-12-11",
+ "price_now": 77.43,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.19,
-   "price_now": 78.15,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.3,
+   "price_now": 77.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.3,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.6,
-   "price_now": 78.15,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 7.7,
+   "price_now": 77.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.7,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,15 +102,54 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.6,
-   "price_now": 78.15,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 7.7,
+   "price_now": 77.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.7,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "SYY",
+   "company_name": "SYSCO CORP",
+   "owner_name": "Talton Sheila",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 2797.0,
+   "price": 83.38,
+   "value": 233213.86,
+   "shares_after": 13182.495,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1490478/0001490478-26-000008.txt",
+   "price_at_trade": 83.38,
+   "price_now": 77.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.1
+  },
+  {
+   "ticker": "SYY",
+   "company_name": "SYSCO CORP",
+   "owner_name": "Talton Sheila",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 2797.0,
+   "price": 83.38,
+   "value": 233213.86,
+   "shares_after": 13182.495,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/96021/0001490478-26-000008.txt",
+   "price_at_trade": 83.38,
+   "price_now": 77.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.1
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

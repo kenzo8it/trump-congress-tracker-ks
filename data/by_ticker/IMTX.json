@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "IMTX",
  "company": {
   "name": "Immatics N.V.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 6.03,
- "price_date": "2026-12-11",
+ "price_now": 6.26,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "IMTX",
+   "company_name": "Immatics N.V.",
+   "owner_name": "Reinhardt Carsten Alexander Johannes",
+   "owner_title": "Chief Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 18753.0,
+   "price": 6.34,
+   "value": 118894.02,
+   "shares_after": 47781.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1809196/0000950103-26-019115.txt",
+   "price_at_trade": 6.32,
+   "price_now": 6.26,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.0
+  },
+  {
+   "ticker": "IMTX",
+   "company_name": "Immatics N.V.",
+   "owner_name": "Reinhardt Carsten Alexander Johannes",
+   "owner_title": "Chief Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-10",
+   "shares": 18753.0,
+   "price": 6.34,
+   "value": 118894.02,
+   "shares_after": 47781.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2109115/0000950103-26-019115.txt",
+   "price_at_trade": 6.32,
+   "price_now": 6.26,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.0
+  },
   {
    "ticker": "IMTX",
    "company_name": "Immatics N.V.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1809196/0000950103-26-017950.txt",
    "price_at_trade": 5.95,
-   "price_now": 6.03,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 1.3
+   "price_now": 6.26,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.1
   },
   {
    "ticker": "IMTX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2110595/0000950103-26-017950.txt",
    "price_at_trade": 5.95,
-   "price_now": 6.03,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 1.3
+   "price_now": 6.26,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.1
   }
  ],
  "trump_trades": [],

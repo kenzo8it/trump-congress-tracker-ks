@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "IPAR",
+ "company": {
+  "name": "INTERPARFUMS INC",
+  "cik": 822663,
+  "sic": 2844,
+  "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
+  "sector": "Materials & Mining"
+ },
+ "price_now": 133.88,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "IPAR",
+   "company_name": "INTERPARFUMS INC",
+   "owner_name": "Bouillonnec Herve",
+   "owner_title": "Director, Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 3000.0,
+   "price": 139.771,
+   "value": 419313.0,
+   "shares_after": 1500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1990664/0001753926-26-002364.txt",
+   "price_at_trade": 141.22,
+   "price_now": 133.88,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.2
+  },
+  {
+   "ticker": "IPAR",
+   "company_name": "INTERPARFUMS INC",
+   "owner_name": "Bouillonnec Herve",
+   "owner_title": "Director, Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 3000.0,
+   "price": 139.771,
+   "value": 419313.0,
+   "shares_after": 1500.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/822663/0001753926-26-002364.txt",
+   "price_at_trade": 141.22,
+   "price_now": 133.88,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.2
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

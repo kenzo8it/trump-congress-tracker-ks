@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "TEVA",
  "company": {
   "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 37.24,
- "price_date": "2026-12-11",
+ "price_now": 39.0,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "TEVA",
+   "company_name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "owner_name": "Fox Christine",
+   "owner_title": "EVP, U.S. Commercial",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 29689.0,
+   "price": 39.06,
+   "value": 1159652.34,
+   "shares_after": 63647.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1998173/0001998173-26-000002.txt",
+   "price_at_trade": 39.32,
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "TEVA",
+   "company_name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "owner_name": "Fox Christine",
+   "owner_title": "EVP, U.S. Commercial",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 29689.0,
+   "price": 39.06,
+   "value": 1159652.34,
+   "shares_after": 63647.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/818686/0001998173-26-000002.txt",
+   "price_at_trade": 39.32,
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "TEVA",
+   "company_name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "owner_name": "Fox Christine",
+   "owner_title": "EVP, U.S. Commercial",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 5574.0,
+   "price": 40.1023,
+   "value": 223530.22,
+   "shares_after": 93336.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1998173/0001998173-26-000002.txt",
+   "price_at_trade": 39.07,
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.2
+  },
+  {
+   "ticker": "TEVA",
+   "company_name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "owner_name": "Fox Christine",
+   "owner_title": "EVP, U.S. Commercial",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 5574.0,
+   "price": 40.1023,
+   "value": 223530.22,
+   "shares_after": 93336.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/818686/0001998173-26-000002.txt",
+   "price_at_trade": 39.07,
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.2
+  },
   {
    "ticker": "TEVA",
    "company_name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1673277/0001193125-26-480243.txt",
    "price_at_trade": 39.86,
-   "price_now": 37.24,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.6
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "TEVA",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/818686/0001193125-26-480243.txt",
    "price_at_trade": 39.86,
-   "price_now": 37.24,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.6
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "TEVA",
@@ -73,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1998173/0001193125-26-475606.txt",
    "price_at_trade": 39.23,
-   "price_now": 37.24,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.1
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "TEVA",
@@ -92,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/818686/0001193125-26-475606.txt",
    "price_at_trade": 39.23,
-   "price_now": 37.24,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.1
+   "price_now": 39.0,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.6
   }
  ],
  "trump_trades": [],

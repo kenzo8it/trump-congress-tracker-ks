@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "ASND",
  "company": {
   "name": "Ascendis Pharma A/S",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 269.33,
- "price_date": "2026-12-11",
+ "price_now": 270.29,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ASND",
+   "company_name": "Ascendis Pharma A/S",
+   "owner_name": "BIENAIME JEAN JACQUES",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 1700.0,
+   "price": 280.8375,
+   "value": 477423.75,
+   "shares_after": 1700.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1221590/0001610717-26-000485.txt",
+   "price_at_trade": 280.47,
+   "price_now": 270.29,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.6
+  },
+  {
+   "ticker": "ASND",
+   "company_name": "Ascendis Pharma A/S",
+   "owner_name": "BIENAIME JEAN JACQUES",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 1700.0,
+   "price": 280.8375,
+   "value": 477423.75,
+   "shares_after": 1700.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1612042/0001610717-26-000485.txt",
+   "price_at_trade": 280.47,
+   "price_now": 270.29,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.6
+  },
   {
    "ticker": "ASND",
    "company_name": "Ascendis Pharma A/S",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1612042/0001610717-26-000464.txt",
    "price_at_trade": 271.19,
-   "price_now": 269.33,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.7
+   "price_now": 270.29,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "ASND",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1965755/0001610717-26-000464.txt",
    "price_at_trade": 271.19,
-   "price_now": 269.33,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.7
+   "price_now": 270.29,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.3
   }
  ],
  "trump_trades": [],

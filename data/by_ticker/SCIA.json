@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "SCIA",
+ "company": {
+  "name": "SCI Engineered Materials, Inc.",
+  "cik": 830616,
+  "sic": 3620,
+  "industry": "Electrical Industrial Apparatus",
+  "sector": "Construction & Industrials"
+ },
+ "price_now": 7.49,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "SCIA",
+   "company_name": "SCI Engineered Materials, Inc.",
+   "owner_name": "BLASKIE GERALD S",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 100.0,
+   "price": 8.0,
+   "value": 800.0,
+   "shares_after": 49782.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1275681/0001275681-26-000003.txt",
+   "price_at_trade": 8.0,
+   "price_now": 7.49,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.4
+  },
+  {
+   "ticker": "SCIA",
+   "company_name": "SCI Engineered Materials, Inc.",
+   "owner_name": "BLASKIE GERALD S",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 100.0,
+   "price": 8.0,
+   "value": 800.0,
+   "shares_after": 49782.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/830616/0001275681-26-000003.txt",
+   "price_at_trade": 8.0,
+   "price_now": 7.49,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.4
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

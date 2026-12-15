@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "URSB",
  "company": {
   "name": "URSB Bancorp, Inc.",
@@ -9,7 +9,7 @@
   "sector": "Financials"
  },
  "price_now": 14.0,
- "price_date": "2026-12-11",
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "URSB",
+   "company_name": "URSB Bancorp, Inc.",
+   "owner_name": "Kwasnik John F.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 200.0,
+   "price": 14.59,
+   "value": 2918.0,
+   "shares_after": 14880.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2084261/0001437749-26-039128.txt",
+   "price_at_trade": 14.92,
+   "price_now": 14.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.2
+  },
+  {
+   "ticker": "URSB",
+   "company_name": "URSB Bancorp, Inc.",
+   "owner_name": "Kwasnik John F.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 300.0,
+   "price": 14.92,
+   "value": 4476.0,
+   "shares_after": 15180.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2084261/0001437749-26-039128.txt",
+   "price_at_trade": 14.92,
+   "price_now": 14.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.2
+  },
+  {
+   "ticker": "URSB",
+   "company_name": "URSB Bancorp, Inc.",
+   "owner_name": "Kwasnik John F.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 200.0,
+   "price": 14.59,
+   "value": 2918.0,
+   "shares_after": 14880.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2114053/0001437749-26-039128.txt",
+   "price_at_trade": 14.92,
+   "price_now": 14.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.2
+  },
+  {
+   "ticker": "URSB",
+   "company_name": "URSB Bancorp, Inc.",
+   "owner_name": "Kwasnik John F.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 300.0,
+   "price": 14.92,
+   "value": 4476.0,
+   "shares_after": 15180.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2114053/0001437749-26-039128.txt",
+   "price_at_trade": 14.92,
+   "price_now": 14.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.2
+  },
   {
    "ticker": "URSB",
    "company_name": "URSB Bancorp, Inc.",
@@ -36,7 +112,7 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2084261/0001437749-26-038812.txt",
    "price_at_trade": 15.0,
    "price_now": 14.0,
-   "price_now_date": "2026-12-11",
+   "price_now_date": "2026-12-14",
    "total_return_pct": -6.7
   },
   {
@@ -55,7 +131,7 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2084261/0001437749-26-038813.txt",
    "price_at_trade": 15.0,
    "price_now": 14.0,
-   "price_now_date": "2026-12-11",
+   "price_now_date": "2026-12-14",
    "total_return_pct": -6.7
   },
   {
@@ -74,7 +150,7 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114055/0001437749-26-038812.txt",
    "price_at_trade": 15.0,
    "price_now": 14.0,
-   "price_now_date": "2026-12-11",
+   "price_now_date": "2026-12-14",
    "total_return_pct": -6.7
   },
   {
@@ -93,7 +169,7 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114082/0001437749-26-038813.txt",
    "price_at_trade": 15.0,
    "price_now": 14.0,
-   "price_now_date": "2026-12-11",
+   "price_now_date": "2026-12-14",
    "total_return_pct": -6.7
   }
  ],

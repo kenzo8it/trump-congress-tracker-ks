@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "GEN",
  "company": {
   "name": "Gen Digital Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 31.32,
- "price_date": "2026-12-11",
+ "price_now": 30.57,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 18.65,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 67.9,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 63.9,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.57,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 17.9,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.0,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -106,9 +106,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.71,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 17.2,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 14.4,
    "days_to_disclose": 288,
    "late_filing": true
   },
@@ -138,9 +138,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 26.71,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 17.2,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 14.4,
    "days_to_disclose": 288,
    "late_filing": true
   }
@@ -155,15 +155,91 @@
    "ticker": "GEN",
    "est_shares": 429.0,
    "avg_price": 18.65,
-   "price_now": 31.32,
-   "est_position_value": 13436,
-   "total_return_pct": 67.9,
-   "total_return_usd": 5435,
+   "price_now": 30.57,
+   "est_position_value": 13112,
+   "total_return_pct": 63.9,
+   "total_return_usd": 5111,
    "first_buy": "2026-04-14",
    "last_trade": "2026-04-14"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "KO BRYAN SEUK",
+   "owner_title": "COO, CLO and Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 9641.0,
+   "price": 33.0,
+   "value": 318153.0,
+   "shares_after": 702337.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1800741/0000849399-26-000089.txt",
+   "price_at_trade": 32.81,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.8
+  },
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "KO BRYAN SEUK",
+   "owner_title": "COO, CLO and Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 9641.0,
+   "price": 33.0,
+   "value": 318153.0,
+   "shares_after": 702337.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0000849399-26-000089.txt",
+   "price_at_trade": 32.81,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.8
+  },
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "KO BRYAN SEUK",
+   "owner_title": "COO, CLO and Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 32284.0,
+   "price": 32.07,
+   "value": 1035347.88,
+   "shares_after": 711978.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1800741/0001800741-26-000002.txt",
+   "price_at_trade": 32.27,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.3
+  },
+  {
+   "ticker": "GEN",
+   "company_name": "Gen Digital Inc.",
+   "owner_name": "KO BRYAN SEUK",
+   "owner_title": "COO, CLO and Secretary",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 32284.0,
+   "price": 32.07,
+   "value": 1035347.88,
+   "shares_after": 711978.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0001800741-26-000002.txt",
+   "price_at_trade": 32.27,
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.3
+  },
   {
    "ticker": "GEN",
    "company_name": "Gen Digital Inc.",
@@ -179,9 +255,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1911039/0001911039-26-000004.txt",
    "price_at_trade": 32.27,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.9
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "GEN",
@@ -198,9 +274,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0001911039-26-000004.txt",
    "price_at_trade": 32.27,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.9
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "GEN",
@@ -217,9 +293,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1817767/0000849399-26-000087.txt",
    "price_at_trade": 30.47,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.8
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "GEN",
@@ -236,9 +312,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/849399/0000849399-26-000087.txt",
    "price_at_trade": 30.47,
-   "price_now": 31.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.8
+   "price_now": 30.57,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.3
   }
  ],
  "trump_trades": [],

@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "NNE",
+ "company": {
+  "name": "Nano Nuclear Energy Inc.",
+  "cik": 1923891,
+  "sic": 4911,
+  "industry": "Electric Services",
+  "sector": "Energy & Utilities"
+ },
+ "price_now": 6.78,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "NNE",
+   "company_name": "Nano Nuclear Energy Inc.",
+   "owner_name": "Law Tsun Yee",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 6396.0,
+   "price": 9.8739,
+   "value": 63153.46,
+   "shares_after": 75000.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1923891/0001493152-26-055684.txt",
+   "price_at_trade": 9.96,
+   "price_now": 6.78,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -31.9
+  },
+  {
+   "ticker": "NNE",
+   "company_name": "Nano Nuclear Energy Inc.",
+   "owner_name": "Law Tsun Yee",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 6396.0,
+   "price": 9.8739,
+   "value": 63153.46,
+   "shares_after": 75000.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2021811/0001493152-26-055684.txt",
+   "price_at_trade": 9.96,
+   "price_now": 6.78,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -31.9
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

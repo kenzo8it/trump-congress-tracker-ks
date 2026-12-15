@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "STUB",
  "company": {
   "name": "StubHub Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Miscellaneous Amusement & Recreation",
   "sector": "Retail & Consumer"
  },
- "price_now": 5.07,
- "price_date": "2026-12-11",
+ "price_now": 4.43,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,196 @@
   {
    "ticker": "STUB",
    "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 75000.0,
+   "price": 5.054,
+   "value": 379050.0,
+   "shares_after": 785778.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-078698.txt",
+   "price_at_trade": 5.07,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.6
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 75000.0,
+   "price": 5.054,
+   "value": 379050.0,
+   "shares_after": 785778.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-078698.txt",
+   "price_at_trade": 5.07,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.6
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 52026.0,
+   "price": 5.0575,
+   "value": 263121.49,
+   "shares_after": 860778.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-078698.txt",
+   "price_at_trade": 5.0,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.4
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 52026.0,
+   "price": 5.0575,
+   "value": 263121.49,
+   "shares_after": 860778.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-078698.txt",
+   "price_at_trade": 5.0,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.4
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 600.0,
+   "price": 5.04,
+   "value": 3024.0,
+   "shares_after": 912804.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077979.txt",
+   "price_at_trade": 4.99,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.2
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 600.0,
+   "price": 5.04,
+   "value": 3024.0,
+   "shares_after": 912804.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-077979.txt",
+   "price_at_trade": 4.99,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.2
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Islam Nayaab",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 318780.0,
+   "price": 5.0166,
+   "value": 1599191.75,
+   "shares_after": 6804023.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077978.txt",
+   "price_at_trade": 5.05,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.3
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 3400.0,
+   "price": 5.05,
+   "value": 17170.0,
+   "shares_after": 913404.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077979.txt",
+   "price_at_trade": 5.05,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.3
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Streams Mark",
+   "owner_title": "Director, See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 3400.0,
+   "price": 5.05,
+   "value": 17170.0,
+   "shares_after": 913404.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-077979.txt",
+   "price_at_trade": 5.05,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.3
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
+   "owner_name": "Islam Nayaab",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 318780.0,
+   "price": 5.0166,
+   "value": 1599191.75,
+   "shares_after": 6804023.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2059741/0001628280-26-077978.txt",
+   "price_at_trade": 5.05,
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.3
+  },
+  {
+   "ticker": "STUB",
+   "company_name": "StubHub Holdings, Inc.",
    "owner_name": "Islam Nayaab",
    "owner_title": "See Remarks",
    "trade_type": "SELL",
@@ -35,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077520.txt",
    "price_at_trade": 4.9,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.6
   },
   {
    "ticker": "STUB",
@@ -54,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059741/0001628280-26-077520.txt",
    "price_at_trade": 4.9,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.6
   },
   {
    "ticker": "STUB",
@@ -73,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077520.txt",
    "price_at_trade": 4.9,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.6
   },
   {
    "ticker": "STUB",
@@ -92,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059741/0001628280-26-077520.txt",
    "price_at_trade": 4.9,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.6
   },
   {
    "ticker": "STUB",
@@ -111,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077520.txt",
    "price_at_trade": 5.08,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.2
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "STUB",
@@ -130,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059741/0001628280-26-077520.txt",
    "price_at_trade": 5.08,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.2
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "STUB",
@@ -149,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077286.txt",
    "price_at_trade": 5.08,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.2
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "STUB",
@@ -168,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-077286.txt",
    "price_at_trade": 5.08,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.2
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "STUB",
@@ -187,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-077286.txt",
    "price_at_trade": 5.19,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.3
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "STUB",
@@ -206,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-077286.txt",
    "price_at_trade": 5.19,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.3
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "STUB",
@@ -225,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-076088.txt",
    "price_at_trade": 4.8,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.6
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "STUB",
@@ -244,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-076088.txt",
    "price_at_trade": 4.8,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.6
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -7.7
   },
   {
    "ticker": "STUB",
@@ -263,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-075335.txt",
    "price_at_trade": 4.84,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "STUB",
@@ -282,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1885900/0001628280-26-075335.txt",
    "price_at_trade": 4.84,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.8
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "STUB",
@@ -301,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-075334.txt",
    "price_at_trade": 4.83,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.0
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.3
   },
   {
    "ticker": "STUB",
@@ -320,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2063059/0001628280-26-075334.txt",
    "price_at_trade": 4.83,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.0
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.3
   },
   {
    "ticker": "STUB",
@@ -339,9 +529,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-074600.txt",
    "price_at_trade": 4.89,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.7
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "STUB",
@@ -358,9 +548,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1560034/0001628280-26-074600.txt",
    "price_at_trade": 4.89,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.7
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "STUB",
@@ -377,9 +567,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-074600.txt",
    "price_at_trade": 5.31,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.6
   },
   {
    "ticker": "STUB",
@@ -396,9 +586,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1337634/0001628280-26-074602.txt",
    "price_at_trade": 5.31,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.6
   },
   {
    "ticker": "STUB",
@@ -415,9 +605,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1560034/0001628280-26-074600.txt",
    "price_at_trade": 5.31,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.6
   },
   {
    "ticker": "STUB",
@@ -434,9 +624,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2028011/0001628280-26-074602.txt",
    "price_at_trade": 5.31,
-   "price_now": 5.07,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.5
+   "price_now": 4.43,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.6
   }
  ],
  "trump_trades": [],

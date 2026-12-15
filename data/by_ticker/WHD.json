@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "WHD",
  "company": {
   "name": "Cactus, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Oil & Gas Field Machinery & Equipment",
   "sector": "Construction & Industrials"
  },
- "price_now": 56.83,
- "price_date": "2026-12-11",
+ "price_now": 55.05,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "WHD",
+   "company_name": "Cactus, Inc.",
+   "owner_name": "Rosenthal Gary L",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 13299.0,
+   "price": 61.78,
+   "value": 821612.22,
+   "shares_after": 15823.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1198825/0001628280-26-077956.txt",
+   "price_at_trade": 61.81,
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -10.9
+  },
+  {
+   "ticker": "WHD",
+   "company_name": "Cactus, Inc.",
+   "owner_name": "Rosenthal Gary L",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-08",
+   "shares": 13299.0,
+   "price": 61.78,
+   "value": 821612.22,
+   "shares_after": 15823.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1699136/0001628280-26-077956.txt",
+   "price_at_trade": 61.81,
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -10.9
+  },
   {
    "ticker": "WHD",
    "company_name": "Cactus, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1699136/0001628280-26-077183.txt",
    "price_at_trade": 62.46,
-   "price_now": 56.83,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.9
   },
   {
    "ticker": "WHD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1699136/0001628280-26-077184.txt",
    "price_at_trade": 62.46,
-   "price_now": 56.83,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.9
   },
   {
    "ticker": "WHD",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1701688/0001628280-26-077183.txt",
    "price_at_trade": 62.46,
-   "price_now": 56.83,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.9
   },
   {
    "ticker": "WHD",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1701689/0001628280-26-077184.txt",
    "price_at_trade": 62.46,
-   "price_now": 56.83,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.0
+   "price_now": 55.05,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.9
   }
  ],
  "trump_trades": [],

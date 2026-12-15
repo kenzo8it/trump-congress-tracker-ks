@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "NTRP",
  "company": {
   "name": "NextTrip, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Transportation Services",
   "sector": "Transport & Autos"
  },
- "price_now": 0.76,
- "price_date": "2026-12-11",
+ "price_now": 0.85,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,44 @@
   {
    "ticker": "NTRP",
    "company_name": "NextTrip, Inc.",
+   "owner_name": "Jiang David T",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 384666.0,
+   "price": 1.01,
+   "value": 388512.66,
+   "shares_after": 1966823.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2090185/0001493152-26-055505.txt",
+   "price_at_trade": 1.01,
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.3
+  },
+  {
+   "ticker": "NTRP",
+   "company_name": "NextTrip, Inc.",
+   "owner_name": "Jiang David T",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 384666.0,
+   "price": 1.01,
+   "value": 388512.66,
+   "shares_after": 1966823.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/788611/0001493152-26-055505.txt",
+   "price_at_trade": 1.01,
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -16.3
+  },
+  {
+   "ticker": "NTRP",
+   "company_name": "NextTrip, Inc.",
    "owner_name": "KERBY WILLIAM",
    "owner_title": "Director, Chief executive officer",
    "trade_type": "SELL",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447019/0001493152-26-055064.txt",
    "price_at_trade": 0.8,
-   "price_now": 0.76,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.0
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   },
   {
    "ticker": "NTRP",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447019/0001493152-26-055064.txt",
    "price_at_trade": 0.8,
-   "price_now": 0.76,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.0
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   },
   {
    "ticker": "NTRP",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/788611/0001493152-26-055064.txt",
    "price_at_trade": 0.8,
-   "price_now": 0.76,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.0
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   },
   {
    "ticker": "NTRP",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/788611/0001493152-26-055064.txt",
    "price_at_trade": 0.8,
-   "price_now": 0.76,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -5.0
+   "price_now": 0.85,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 5.7
   }
  ],
  "trump_trades": [],

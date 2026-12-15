@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "PEPG",
  "company": {
   "name": "PepGen Inc.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 4.75,
- "price_date": "2026-12-11",
+ "price_now": 5.04,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PEPG",
+   "company_name": "PepGen Inc.",
+   "owner_name": "Vittiglio Joseph",
+   "owner_title": "Chief Business & Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 2539.0,
+   "price": 4.2506,
+   "value": 10792.27,
+   "shares_after": 63178.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1551776/0001835597-26-000037.txt",
+   "price_at_trade": 4.32,
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 16.7
+  },
+  {
+   "ticker": "PEPG",
+   "company_name": "PepGen Inc.",
+   "owner_name": "Vittiglio Joseph",
+   "owner_title": "Chief Business & Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 2539.0,
+   "price": 4.2506,
+   "value": 10792.27,
+   "shares_after": 63178.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835597/0001835597-26-000037.txt",
+   "price_at_trade": 4.32,
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 16.7
+  },
   {
    "ticker": "PEPG",
    "company_name": "PepGen Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1315082/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   },
   {
    "ticker": "PEPG",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1346824/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   },
   {
    "ticker": "PEPG",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1384859/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   },
   {
    "ticker": "PEPG",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1619841/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   },
   {
    "ticker": "PEPG",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1825376/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   },
   {
    "ticker": "PEPG",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1835597/0001231919-26-001588.txt",
    "price_at_trade": 4.36,
-   "price_now": 4.75,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.9
+   "price_now": 5.04,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 15.6
   }
  ],
  "trump_trades": [],

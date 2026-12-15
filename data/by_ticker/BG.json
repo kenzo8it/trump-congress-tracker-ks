@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "BG",
  "company": {
   "name": "Bunge Global SA",
@@ -8,8 +8,8 @@
   "industry": "Fats & Oils",
   "sector": "Agriculture & Food"
  },
- "price_now": 87.86,
- "price_date": "2026-12-11",
+ "price_now": 86.99,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BG",
+   "company_name": "Bunge Global SA",
+   "owner_name": "Isman Adrian",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 1700.0,
+   "price": 88.01,
+   "value": 149617.0,
+   "shares_after": 5043.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1996862/0001628280-26-078612.txt",
+   "price_at_trade": 88.12,
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.3
+  },
+  {
+   "ticker": "BG",
+   "company_name": "Bunge Global SA",
+   "owner_name": "Isman Adrian",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 1700.0,
+   "price": 88.01,
+   "value": 149617.0,
+   "shares_after": 5043.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2074625/0001628280-26-078612.txt",
+   "price_at_trade": 88.12,
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.3
+  },
   {
    "ticker": "BG",
    "company_name": "Bunge Global SA",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1996862/0001628280-26-076221.txt",
    "price_at_trade": 88.15,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.3
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "BG",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2074676/0001628280-26-076221.txt",
    "price_at_trade": 88.15,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.3
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "BG",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1335617/0001628280-26-076025.txt",
    "price_at_trade": 84.06,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.5
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.5
   },
   {
    "ticker": "BG",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1996862/0001628280-26-076025.txt",
    "price_at_trade": 84.06,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 4.5
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 3.5
   },
   {
    "ticker": "BG",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1996862/0001628280-26-075421.txt",
    "price_at_trade": 90.9,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -3.3
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.3
   },
   {
    "ticker": "BG",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2074676/0001628280-26-075421.txt",
    "price_at_trade": 90.9,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -3.3
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.3
   },
   {
    "ticker": "BG",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1996862/0001628280-26-075421.txt",
    "price_at_trade": 91.75,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.2
   },
   {
    "ticker": "BG",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2074676/0001628280-26-075421.txt",
    "price_at_trade": 91.75,
-   "price_now": 87.86,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -4.2
+   "price_now": 86.99,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.2
   }
  ],
  "trump_trades": [],

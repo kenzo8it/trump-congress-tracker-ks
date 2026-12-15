@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "IBEX",
  "company": {
   "name": "IBEX Ltd",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 62.11,
- "price_date": "2026-12-11",
+ "price_now": 60.36,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "IBEX",
+   "company_name": "IBEX Ltd",
+   "owner_name": "Jones John William",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-14",
+   "shares": 10759.0,
+   "price": 60.2785,
+   "value": 648536.38,
+   "shares_after": 16597.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1720420/0001973680-26-000004.txt",
+   "price_at_trade": 60.23,
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.2
+  },
+  {
+   "ticker": "IBEX",
+   "company_name": "IBEX Ltd",
+   "owner_name": "Jones John William",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-14",
+   "shares": 10759.0,
+   "price": 60.2785,
+   "value": 648536.38,
+   "shares_after": 16597.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1973680/0001973680-26-000004.txt",
+   "price_at_trade": 60.23,
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.2
+  },
+  {
+   "ticker": "IBEX",
+   "company_name": "IBEX Ltd",
+   "owner_name": "Dechant Robert Thomas",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 20000.0,
+   "price": 60.7779,
+   "value": 1215558.0,
+   "shares_after": 297448.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1298255/0001298255-26-000027.txt",
+   "price_at_trade": 61.21,
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.4
+  },
+  {
+   "ticker": "IBEX",
+   "company_name": "IBEX Ltd",
+   "owner_name": "Dechant Robert Thomas",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 20000.0,
+   "price": 60.7779,
+   "value": 1215558.0,
+   "shares_after": 297448.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1720420/0001298255-26-000027.txt",
+   "price_at_trade": 61.21,
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.4
+  },
   {
    "ticker": "IBEX",
    "company_name": "IBEX Ltd",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1720420/0001973684-26-000014.txt",
    "price_at_trade": 60.68,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.4
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "IBEX",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1973684/0001973684-26-000014.txt",
    "price_at_trade": 60.68,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.4
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "IBEX",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1720420/0001974087-26-000015.txt",
    "price_at_trade": 56.38,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.2
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.1
   },
   {
    "ticker": "IBEX",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1974087/0001974087-26-000015.txt",
    "price_at_trade": 56.38,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.2
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.1
   },
   {
    "ticker": "IBEX",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1720420/0001974084-26-000017.txt",
    "price_at_trade": 56.92,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 9.1
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.0
   },
   {
    "ticker": "IBEX",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1974084/0001974084-26-000017.txt",
    "price_at_trade": 56.92,
-   "price_now": 62.11,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 9.1
+   "price_now": 60.36,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.0
   }
  ],
  "trump_trades": [],

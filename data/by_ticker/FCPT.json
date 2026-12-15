@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "FCPT",
  "company": {
   "name": "Four Corners Property Trust, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 22.44,
- "price_date": "2026-12-11",
+ "price_now": 22.23,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Lenehan William H",
    "owner_title": "Director, President and CEO",
    "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 4322.0,
+   "price": 23.1371,
+   "value": 99998.55,
+   "shares_after": 807968.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1548409/0001193125-26-489020.txt",
+   "price_at_trade": 23.19,
+   "price_now": 22.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.2
+  },
+  {
+   "ticker": "FCPT",
+   "company_name": "Four Corners Property Trust, Inc.",
+   "owner_name": "Lenehan William H",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 4322.0,
+   "price": 23.1371,
+   "value": 99998.55,
+   "shares_after": 807968.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1650132/0001193125-26-489020.txt",
+   "price_at_trade": 23.19,
+   "price_now": 22.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -4.2
+  },
+  {
+   "ticker": "FCPT",
+   "company_name": "Four Corners Property Trust, Inc.",
+   "owner_name": "Lenehan William H",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "BUY",
    "traded_date": "2026-12-02",
    "reported_date": "2026-12-02",
    "shares": 6554.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1548409/0001193125-26-485647.txt",
    "price_at_trade": 22.92,
-   "price_now": 22.44,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.1
+   "price_now": 22.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.0
   },
   {
    "ticker": "FCPT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1650132/0001193125-26-485647.txt",
    "price_at_trade": 22.92,
-   "price_now": 22.44,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -2.1
+   "price_now": 22.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.0
   }
  ],
  "trump_trades": [],

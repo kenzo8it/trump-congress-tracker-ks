@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "NBP",
  "company": {
   "name": "NovaBridge Biosciences",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 0.91,
- "price_date": "2026-12-11",
+ "price_now": 0.89,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "NBP",
+   "company_name": "NovaBridge Biosciences",
+   "owner_name": "Cao Sean Wuxiong",
+   "owner_title": "Chief Bus. Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 26696.0,
+   "price": 0.45,
+   "value": 12013.2,
+   "shares_after": 324614.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1778016/0002109966-26-000013.txt",
+   "price_at_trade": 1.03,
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -13.6
+  },
+  {
+   "ticker": "NBP",
+   "company_name": "NovaBridge Biosciences",
+   "owner_name": "Cao Sean Wuxiong",
+   "owner_title": "Chief Bus. Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 26696.0,
+   "price": 0.45,
+   "value": 12013.2,
+   "shares_after": 324614.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2109966/0002109966-26-000013.txt",
+   "price_at_trade": 1.03,
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -13.6
+  },
   {
    "ticker": "NBP",
    "company_name": "NovaBridge Biosciences",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1778016/0002114309-26-000012.txt",
    "price_at_trade": 1.14,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -20.1
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -21.9
   },
   {
    "ticker": "NBP",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114309/0002114309-26-000012.txt",
    "price_at_trade": 1.14,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -20.1
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -21.9
   },
   {
    "ticker": "NBP",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1778016/0002126029-26-000006.txt",
    "price_at_trade": 0.9,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.9
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "NBP",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2126029/0002126029-26-000006.txt",
    "price_at_trade": 0.9,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.9
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "NBP",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1778016/0002126029-26-000006.txt",
    "price_at_trade": 0.82,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.8
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 8.2
   },
   {
    "ticker": "NBP",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2126029/0002126029-26-000006.txt",
    "price_at_trade": 0.82,
-   "price_now": 0.91,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 10.8
+   "price_now": 0.89,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 8.2
   }
  ],
  "trump_trades": [],

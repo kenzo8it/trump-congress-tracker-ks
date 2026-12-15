@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "PAYO",
+ "company": {
+  "name": "Payoneer Global Inc.",
+  "cik": 1845815,
+  "sic": 7389,
+  "industry": "Services-Business Services, NEC",
+  "sector": "Retail & Consumer"
+ },
+ "price_now": 7.2,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "PAYO",
+   "company_name": "Payoneer Global Inc.",
+   "owner_name": "Fridman Michal",
+   "owner_title": "SVP Finance",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 63206.0,
+   "price": 7.21,
+   "value": 455715.26,
+   "shares_after": 140409.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1845815/0000950103-26-019053.txt",
+   "price_at_trade": 7.21,
+   "price_now": 7.2,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "PAYO",
+   "company_name": "Payoneer Global Inc.",
+   "owner_name": "Fridman Michal",
+   "owner_title": "SVP Finance",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-09",
+   "shares": 63206.0,
+   "price": 7.21,
+   "value": 455715.26,
+   "shares_after": 140409.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2121474/0000950103-26-019053.txt",
+   "price_at_trade": 7.21,
+   "price_now": 7.2,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -0.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

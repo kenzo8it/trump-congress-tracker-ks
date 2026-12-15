@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "HNST",
  "company": {
   "name": "Honest Company, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Retail-Catalog & Mail-Order Houses",
   "sector": "Retail & Consumer"
  },
- "price_now": 4.58,
- "price_date": "2026-12-11",
+ "price_now": 4.46,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,120 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "von Kunssberg Etienne",
+   "owner_title": "SVP, Supply Chain",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 4578.0,
+   "price": 4.635,
+   "value": 21219.03,
+   "shares_after": 376322.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-078637.txt",
+   "price_at_trade": 4.63,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "Lynch Alissa Hsu",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 22000.0,
+   "price": 4.59,
+   "value": 100980.0,
+   "shares_after": 292706.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-078652.txt",
+   "price_at_trade": 4.63,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "Lynch Alissa Hsu",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 22000.0,
+   "price": 4.59,
+   "value": 100980.0,
+   "shares_after": 292706.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1875681/0001628280-26-078652.txt",
+   "price_at_trade": 4.63,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "von Kunssberg Etienne",
+   "owner_title": "SVP, Supply Chain",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-09",
+   "reported_date": "2026-12-11",
+   "shares": 4578.0,
+   "price": 4.635,
+   "value": 21219.03,
+   "shares_after": 376322.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2058480/0001628280-26-078637.txt",
+   "price_at_trade": 4.63,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "Sternweis Thomas",
+   "owner_title": "SVP, Enterprise Dev. & Strat.",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 12450.0,
+   "price": 4.68,
+   "value": 58266.0,
+   "shares_after": 360540.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-077971.txt",
+   "price_at_trade": 4.73,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.7
+  },
+  {
+   "ticker": "HNST",
+   "company_name": "Honest Company, Inc.",
+   "owner_name": "Sternweis Thomas",
+   "owner_title": "SVP, Enterprise Dev. & Strat.",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 12450.0,
+   "price": 4.68,
+   "value": 58266.0,
+   "shares_after": 360540.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2016633/0001628280-26-077971.txt",
+   "price_at_trade": 4.73,
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -5.7
+  },
   {
    "ticker": "HNST",
    "company_name": "Honest Company, Inc.",
@@ -35,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075547.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -54,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075548.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -73,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075549.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -92,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075551.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -111,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075552.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -130,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075553.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -149,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1530979/0001628280-26-075554.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -168,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1858823/0001628280-26-075551.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -187,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1961856/0001628280-26-075553.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -206,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2007998/0001628280-26-075547.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -225,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2016592/0001628280-26-075549.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -244,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2016633/0001628280-26-075552.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -263,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2058480/0001628280-26-075554.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "HNST",
@@ -282,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2072401/0001628280-26-075548.txt",
    "price_at_trade": 4.44,
-   "price_now": 4.58,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 3.2
+   "price_now": 4.46,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   }
  ],
  "trump_trades": [],

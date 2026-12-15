@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "KMT",
  "company": {
   "name": "KENNAMETAL INC",
@@ -8,8 +8,8 @@
   "industry": "Machine Tools, Metal Cutting Types",
   "sector": "Construction & Industrials"
  },
- "price_now": 24.48,
- "price_date": "2026-12-11",
+ "price_now": 23.61,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "KMT",
+   "company_name": "KENNAMETAL INC",
+   "owner_name": "Reilly Carlonda R.",
+   "owner_title": "Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 1845.0,
+   "price": 24.455,
+   "value": 45119.47,
+   "shares_after": 52424.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1753234/0001753234-26-000009.txt",
+   "price_at_trade": 24.48,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.6
+  },
+  {
+   "ticker": "KMT",
+   "company_name": "KENNAMETAL INC",
+   "owner_name": "Reilly Carlonda R.",
+   "owner_title": "Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 1845.0,
+   "price": 24.455,
+   "value": 45119.47,
+   "shares_after": 52424.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/55242/0001753234-26-000009.txt",
+   "price_at_trade": 24.48,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.6
+  },
   {
    "ticker": "KMT",
    "company_name": "KENNAMETAL INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1047461/0001047461-26-000003.txt",
    "price_at_trade": 23.17,
-   "price_now": 24.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.7
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "KMT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/55242/0001047461-26-000003.txt",
    "price_at_trade": 23.17,
-   "price_now": 24.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 5.7
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.9
   },
   {
    "ticker": "KMT",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1782435/0001782435-26-000006.txt",
    "price_at_trade": 21.29,
-   "price_now": 24.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 15.0
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 10.9
   },
   {
    "ticker": "KMT",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/55242/0001782435-26-000006.txt",
    "price_at_trade": 21.29,
-   "price_now": 24.48,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 15.0
+   "price_now": 23.61,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 10.9
   }
  ],
  "trump_trades": [],

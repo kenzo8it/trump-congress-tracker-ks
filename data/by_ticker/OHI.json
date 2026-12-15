@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "OHI",
+ "company": {
+  "name": "OMEGA HEALTHCARE INVESTORS INC",
+  "cik": 888491,
+  "sic": 6798,
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real Estate"
+ },
+ "price_now": 48.91,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "OHI",
+   "company_name": "OMEGA HEALTHCARE INVESTORS INC",
+   "owner_name": "Gupta Vikas",
+   "owner_title": "Chief Investment Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 8000.0,
+   "price": 48.5551,
+   "value": 388440.8,
+   "shares_after": 5773.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2051514/0002051514-26-000018.txt",
+   "price_at_trade": 48.65,
+   "price_now": 48.91,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.5
+  },
+  {
+   "ticker": "OHI",
+   "company_name": "OMEGA HEALTHCARE INVESTORS INC",
+   "owner_name": "Gupta Vikas",
+   "owner_title": "Chief Investment Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-08",
+   "shares": 8000.0,
+   "price": 48.5551,
+   "value": 388440.8,
+   "shares_after": 5773.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/888491/0002051514-26-000018.txt",
+   "price_at_trade": 48.65,
+   "price_now": 48.91,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.5
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

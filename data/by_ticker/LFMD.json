@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-15T16:34+00:00",
+ "ticker": "LFMD",
+ "company": {
+  "name": "LifeMD, Inc.",
+  "cik": 948320,
+  "sic": 8011,
+  "industry": "Services-Offices & Clinics of  Doctors of  Medicine",
+  "sector": "Healthcare"
+ },
+ "price_now": 1.45,
+ "price_date": "2026-12-15",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "LFMD",
+   "company_name": "LifeMD, Inc.",
+   "owner_name": "FEBBO WILLIAM J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 69443.0,
+   "price": 1.4468,
+   "value": 100470.13,
+   "shares_after": 519443.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1413987/0000912282-26-001658.txt",
+   "price_at_trade": 1.35,
+   "price_now": 1.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.4
+  },
+  {
+   "ticker": "LFMD",
+   "company_name": "LifeMD, Inc.",
+   "owner_name": "FEBBO WILLIAM J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-14",
+   "shares": 69443.0,
+   "price": 1.4468,
+   "value": 100470.13,
+   "shares_after": 519443.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/948320/0000912282-26-001658.txt",
+   "price_at_trade": 1.35,
+   "price_now": 1.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.4
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

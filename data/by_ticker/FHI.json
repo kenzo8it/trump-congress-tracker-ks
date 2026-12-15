@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "FHI",
  "company": {
   "name": "FEDERATED HERMES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Investment Advice",
   "sector": "Financials"
  },
- "price_now": 60.52,
- "price_date": "2026-12-11",
+ "price_now": 58.23,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FHI",
+   "company_name": "FEDERATED HERMES, INC.",
+   "owner_name": "Nusseibeh Saker Anwar",
+   "owner_title": "CEO, Federated Hermes Limited",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 3000.0,
+   "price": 62.2025,
+   "value": 186607.5,
+   "shares_after": 139456.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-490987.txt",
+   "price_at_trade": 61.93,
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.0
+  },
+  {
+   "ticker": "FHI",
+   "company_name": "FEDERATED HERMES, INC.",
+   "owner_name": "Nusseibeh Saker Anwar",
+   "owner_title": "CEO, Federated Hermes Limited",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-08",
+   "shares": 3000.0,
+   "price": 62.2025,
+   "value": 186607.5,
+   "shares_after": 139456.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744486/0001193125-26-490987.txt",
+   "price_at_trade": 61.93,
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -6.0
+  },
   {
    "ticker": "FHI",
    "company_name": "FEDERATED HERMES, INC.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470230.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470233.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470233.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470234.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470235.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470239.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470241.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1056288/0001193125-26-470244.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1352542/0001193125-26-470235.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1482366/0001193125-26-470244.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -225,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1648530/0001193125-26-470234.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -244,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1676267/0001193125-26-470233.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -263,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1676267/0001193125-26-470233.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -282,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1744486/0001193125-26-470241.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -301,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2031165/0001193125-26-470230.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   },
   {
    "ticker": "FHI",
@@ -320,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2124754/0001193125-26-470239.txt",
    "price_at_trade": 59.16,
-   "price_now": 60.52,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 2.3
+   "price_now": 58.23,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.6
   }
  ],
  "trump_trades": [],

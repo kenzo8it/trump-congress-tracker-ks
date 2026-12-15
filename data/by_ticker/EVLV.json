@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "EVLV",
  "company": {
   "name": "Evolv Technologies Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Computer Peripheral Equipment, NEC",
   "sector": "Technology"
  },
- "price_now": 5.5,
- "price_date": "2026-12-11",
+ "price_now": 5.45,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "EVLV",
+   "company_name": "Evolv Technologies Holdings, Inc.",
+   "owner_name": "Kutsor George C",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 4000.0,
+   "price": 5.12,
+   "value": 20480.0,
+   "shares_after": 91440.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1805385/0002066930-26-000006.txt",
+   "price_at_trade": 5.07,
+   "price_now": 5.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.4
+  },
+  {
+   "ticker": "EVLV",
+   "company_name": "Evolv Technologies Holdings, Inc.",
+   "owner_name": "Kutsor George C",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-10",
+   "reported_date": "2026-12-14",
+   "shares": 4000.0,
+   "price": 5.12,
+   "value": 20480.0,
+   "shares_after": 91440.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2066930/0002066930-26-000006.txt",
+   "price_at_trade": 5.07,
+   "price_now": 5.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 7.4
+  },
   {
    "ticker": "EVLV",
    "company_name": "Evolv Technologies Holdings, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1558255/0001558255-26-000007.txt",
    "price_at_trade": 3.9,
-   "price_now": 5.5,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 41.0
+   "price_now": 5.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 39.6
   },
   {
    "ticker": "EVLV",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1805385/0001558255-26-000007.txt",
    "price_at_trade": 3.9,
-   "price_now": 5.5,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 41.0
+   "price_now": 5.45,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 39.6
   }
  ],
  "trump_trades": [],

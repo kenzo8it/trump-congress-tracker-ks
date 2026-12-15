@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "ARTNA",
  "company": {
   "name": "ARTESIAN RESOURCES CORP",
@@ -8,8 +8,8 @@
   "industry": "Water Supply",
   "sector": "Energy & Utilities"
  },
- "price_now": 32.0,
- "price_date": "2026-12-11",
+ "price_now": 32.27,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "TAYLOR DIAN C",
    "owner_title": "Director",
    "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 2000.0,
+   "price": 31.76,
+   "value": 63520.0,
+   "shares_after": 98021.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1208428/0000863110-26-000126.txt",
+   "price_at_trade": 32.0,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "ARTNA",
+   "company_name": "ARTESIAN RESOURCES CORP",
+   "owner_name": "TAYLOR DIAN C",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-11",
+   "shares": 2000.0,
+   "price": 31.76,
+   "value": 63520.0,
+   "shares_after": 98021.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/863110/0000863110-26-000126.txt",
+   "price_at_trade": 32.0,
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "ARTNA",
+   "company_name": "ARTESIAN RESOURCES CORP",
+   "owner_name": "TAYLOR DIAN C",
+   "owner_title": "Director",
+   "trade_type": "SELL",
    "traded_date": "2026-11-30",
    "reported_date": "2026-12-01",
    "shares": 2000.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1208428/0000863110-26-000124.txt",
    "price_at_trade": 32.14,
-   "price_now": 32.0,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.4
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ARTNA",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/863110/0000863110-26-000124.txt",
    "price_at_trade": 32.14,
-   "price_now": 32.0,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -0.4
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ARTNA",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1208428/0000863110-26-000119.txt",
    "price_at_trade": 31.96,
-   "price_now": 32.0,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.1
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "ARTNA",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/863110/0000863110-26-000119.txt",
    "price_at_trade": 31.96,
-   "price_now": 32.0,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.1
+   "price_now": 32.27,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 1.0
   }
  ],
  "trump_trades": [],

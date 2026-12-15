@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "MELI",
  "company": {
   "name": "MERCADOLIBRE INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 1456.27,
- "price_date": "2026-12-11",
+ "price_now": 1420.84,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 1588.29,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -8.3,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -10.5,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -76,9 +76,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 1607.37,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -9.4,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -11.6,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -108,9 +108,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 1639.47,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -11.2,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -13.3,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -140,9 +140,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 1732.33,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -15.9,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -18.0,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -172,9 +172,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 2147.79,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -32.2,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -33.8,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -204,9 +204,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 1998.21,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -27.1,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -28.9,
    "days_to_disclose": 19,
    "late_filing": false
   },
@@ -234,9 +234,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 1970.73,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -26.1,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -27.9,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -266,9 +266,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 2058.81,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -29.3,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -31.0,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -298,9 +298,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 2024.98,
-   "price_now": 1456.27,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -28.1,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -29.8,
    "days_to_disclose": 32,
    "late_filing": false
   }
@@ -317,15 +317,92 @@
    "ticker": "MELI",
    "est_shares": 22.8,
    "avg_price": 1625.81,
-   "price_now": 1456.27,
-   "est_position_value": 33176,
-   "total_return_pct": -10.4,
-   "total_return_usd": -3862,
+   "price_now": 1420.84,
+   "est_position_value": 32369,
+   "total_return_pct": -12.6,
+   "total_return_usd": -4669,
    "first_buy": "2025-10-17",
    "last_trade": "2026-06-10"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "MELI",
+   "company_name": "MERCADOLIBRE INC",
+   "owner_name": "Sanders Richard A",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 3152.0,
+   "price": 1437.05,
+   "value": 4529581.6,
+   "shares_after": 3660.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1099590/0001628280-26-078478.txt",
+   "price_at_trade": 1479.13,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.9
+  },
+  {
+   "ticker": "MELI",
+   "company_name": "MERCADOLIBRE INC",
+   "owner_name": "Sanders Richard A",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 348.0,
+   "price": 1431.81,
+   "value": 498269.88,
+   "shares_after": 4008.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1099590/0001628280-26-078478.txt",
+   "price_at_trade": 1479.13,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.9
+  },
+  {
+   "ticker": "MELI",
+   "company_name": "MERCADOLIBRE INC",
+   "owner_name": "Sanders Richard A",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 3152.0,
+   "price": 1437.05,
+   "value": 4529581.6,
+   "shares_after": 3660.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1912731/0001628280-26-078478.txt",
+   "price_at_trade": 1479.13,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.9
+  },
+  {
+   "ticker": "MELI",
+   "company_name": "MERCADOLIBRE INC",
+   "owner_name": "Sanders Richard A",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-08",
+   "reported_date": "2026-12-10",
+   "shares": 348.0,
+   "price": 1431.81,
+   "value": 498269.88,
+   "shares_after": 4008.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1912731/0001628280-26-078478.txt",
+   "price_at_trade": 1479.13,
+   "price_now": 1420.84,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.9
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:14+00:00",
+ "updated": "2026-12-15T16:34+00:00",
  "ticker": "APD",
  "company": {
   "name": "Air Products & Chemicals, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Industrial Inorganic Chemicals",
   "sector": "Materials & Mining"
  },
- "price_now": 294.32,
- "price_date": "2026-12-11",
+ "price_now": 288.86,
+ "price_date": "2026-12-15",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 292.53,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 0.6,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -1.3,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 298.25,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -1.3,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.1,
    "days_to_disclose": 15,
    "late_filing": false
   },
@@ -106,9 +106,9 @@
     "House Committee on Natural Resources"
    ],
    "price_at_trade": 298.68,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -1.5,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -3.3,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -136,9 +136,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 271.16,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 8.5,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 6.5,
    "days_to_disclose": 34,
    "late_filing": false
   },
@@ -166,9 +166,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 237.44,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 24.0,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 21.7,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -196,9 +196,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 229.94,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 28.0,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 25.6,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -226,9 +226,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 256.22,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 14.9,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 12.7,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -256,9 +256,9 @@
    "sector": "Materials & Mining",
    "committee_overlap": [],
    "price_at_trade": 231.41,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": 27.2,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": 24.8,
    "days_to_disclose": 34,
    "late_filing": false
   }
@@ -273,10 +273,10 @@
    "ticker": "APD",
    "est_shares": 29.5,
    "avg_price": 271.16,
-   "price_now": 294.32,
-   "est_position_value": 8684,
-   "total_return_pct": 8.5,
-   "total_return_usd": 683,
+   "price_now": 288.86,
+   "est_position_value": 8523,
+   "total_return_pct": 6.5,
+   "total_return_usd": 522,
    "first_buy": "2026-03-05",
    "last_trade": "2026-03-05"
   },
@@ -289,15 +289,53 @@
    "ticker": "APD",
    "est_shares": 7.7,
    "avg_price": 231.41,
-   "price_now": 294.32,
-   "est_position_value": 2280,
-   "total_return_pct": 27.2,
-   "total_return_usd": 487,
+   "price_now": 288.86,
+   "est_position_value": 2238,
+   "total_return_pct": 24.8,
+   "total_return_usd": 445,
    "first_buy": "2025-11-05",
    "last_trade": "2026-07-30"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "APD",
+   "company_name": "Air Products & Chemicals, Inc.",
+   "owner_name": "Schaeffer Melissa N.",
+   "owner_title": "Exec Vice President and CFO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 2383.0,
+   "price": 320.151,
+   "value": 762919.83,
+   "shares_after": 11568.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1876281/0001225208-26-009489.txt",
+   "price_at_trade": 318.48,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.3
+  },
+  {
+   "ticker": "APD",
+   "company_name": "Air Products & Chemicals, Inc.",
+   "owner_name": "Schaeffer Melissa N.",
+   "owner_title": "Exec Vice President and CFO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-04",
+   "reported_date": "2026-12-07",
+   "shares": 2383.0,
+   "price": 320.151,
+   "value": 762919.83,
+   "shares_after": 11568.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2969/0001225208-26-009489.txt",
+   "price_at_trade": 318.48,
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -9.3
+  },
   {
    "ticker": "APD",
    "company_name": "Air Products & Chemicals, Inc.",
@@ -313,9 +351,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2039939/0001225208-26-009025.txt",
    "price_at_trade": 313.9,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.2
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.0
   },
   {
    "ticker": "APD",
@@ -332,9 +370,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2969/0001225208-26-009025.txt",
    "price_at_trade": 313.9,
-   "price_now": 294.32,
-   "price_now_date": "2026-12-11",
-   "total_return_pct": -6.2
+   "price_now": 288.86,
+   "price_now_date": "2026-12-15",
+   "total_return_pct": -8.0
   }
  ],
  "trump_trades": [],
