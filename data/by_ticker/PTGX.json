@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "PTGX",
  "company": {
   "name": "Protagonist Therapeutics, Inc",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 141.68,
- "price_date": "2026-12-15",
+ "price_now": 140.56,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PTGX",
+   "company_name": "Protagonist Therapeutics, Inc",
+   "owner_name": "PATEL DINESH V PH D",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1001.0,
+   "price": 146.95,
+   "value": 147096.95,
+   "shares_after": 521667.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1120477/0001104659-26-137467.txt",
+   "price_at_trade": 146.02,
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -3.7
+  },
+  {
+   "ticker": "PTGX",
+   "company_name": "Protagonist Therapeutics, Inc",
+   "owner_name": "PATEL DINESH V PH D",
+   "owner_title": "Director, President and CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1001.0,
+   "price": 146.95,
+   "value": 147096.95,
+   "shares_after": 521667.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1377121/0001104659-26-137467.txt",
+   "price_at_trade": 146.02,
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -3.7
+  },
   {
    "ticker": "PTGX",
    "company_name": "Protagonist Therapeutics, Inc",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1377121/0001104659-26-134896.txt",
    "price_at_trade": 144.65,
-   "price_now": 141.68,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.1
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "PTGX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1475714/0001104659-26-134896.txt",
    "price_at_trade": 144.65,
-   "price_now": 141.68,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.1
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "PTGX",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1377121/0001104659-26-129244.txt",
    "price_at_trade": 124.83,
-   "price_now": 141.68,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 13.5
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 12.6
   },
   {
    "ticker": "PTGX",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1398940/0001104659-26-129244.txt",
    "price_at_trade": 124.83,
-   "price_now": 141.68,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 13.5
+   "price_now": 140.56,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 12.6
   }
  ],
  "trump_trades": [],

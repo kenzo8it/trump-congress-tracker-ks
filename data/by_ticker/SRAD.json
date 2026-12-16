@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "SRAD",
  "company": {
   "name": "Sportradar Group AG",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming, Data Processing, Etc.",
   "sector": "Technology"
  },
- "price_now": 12.79,
- "price_date": "2026-12-15",
+ "price_now": 12.84,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,44 @@
   {
    "ticker": "SRAD",
    "company_name": "Sportradar Group AG",
+   "owner_name": "MILLER MICHAEL CONNOLLY",
+   "owner_title": "Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1021.0,
+   "price": 12.861,
+   "value": 13131.08,
+   "shares_after": 62495.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1643505/0001104659-26-137367.txt",
+   "price_at_trade": 13.1,
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.0
+  },
+  {
+   "ticker": "SRAD",
+   "company_name": "Sportradar Group AG",
+   "owner_name": "MILLER MICHAEL CONNOLLY",
+   "owner_title": "Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1021.0,
+   "price": 12.861,
+   "value": 13131.08,
+   "shares_after": 62495.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1836470/0001104659-26-137367.txt",
+   "price_at_trade": 13.1,
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.0
+  },
+  {
+   "ticker": "SRAD",
+   "company_name": "Sportradar Group AG",
    "owner_name": "KURTZ WILLIAM",
    "owner_title": "Director",
    "trade_type": "SELL",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1231740/0001104659-26-131601.txt",
    "price_at_trade": 11.86,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.8
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 8.3
   },
   {
    "ticker": "SRAD",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1836470/0001104659-26-131601.txt",
    "price_at_trade": 11.86,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.8
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 8.3
   },
   {
    "ticker": "SRAD",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1231740/0001104659-26-131601.txt",
    "price_at_trade": 11.85,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.9
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 8.4
   },
   {
    "ticker": "SRAD",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1836470/0001104659-26-131601.txt",
    "price_at_trade": 11.85,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.9
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 8.4
   },
   {
    "ticker": "SRAD",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1643505/0001104659-26-129087.txt",
    "price_at_trade": 12.07,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 6.0
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
   },
   {
    "ticker": "SRAD",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1836470/0001104659-26-129087.txt",
    "price_at_trade": 12.07,
-   "price_now": 12.79,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 6.0
+   "price_now": 12.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
   }
  ],
  "trump_trades": [],

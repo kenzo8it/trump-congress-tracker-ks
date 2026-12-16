@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "IT",
  "company": {
   "name": "GARTNER INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Management Services",
   "sector": "Other"
  },
- "price_now": 170.96,
- "price_date": "2026-12-15",
+ "price_now": 176.02,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 149.1,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 14.7,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 18.1,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 166.74,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 2.5,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 5.6,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 248.34,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -31.2,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -29.1,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -132,9 +132,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 248.4,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -31.2,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -29.1,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -162,15 +162,53 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 248.4,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -31.2,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -29.1,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "IT",
+   "company_name": "GARTNER INC",
+   "owner_name": "GRABE WILLIAM O",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 892.0,
+   "price": 178.23,
+   "value": 158981.16,
+   "shares_after": 36501.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1185567/0000749251-26-000355.txt",
+   "price_at_trade": 178.99,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.7
+  },
+  {
+   "ticker": "IT",
+   "company_name": "GARTNER INC",
+   "owner_name": "GRABE WILLIAM O",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 892.0,
+   "price": 178.23,
+   "value": 158981.16,
+   "shares_after": 36501.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000355.txt",
+   "price_at_trade": 178.99,
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.7
+  },
   {
    "ticker": "IT",
    "company_name": "GARTNER INC",
@@ -186,9 +224,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2053986/0000749251-26-000353.txt",
    "price_at_trade": 187.01,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -5.9
   },
   {
    "ticker": "IT",
@@ -205,9 +243,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000353.txt",
    "price_at_trade": 187.01,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -5.9
   },
   {
    "ticker": "IT",
@@ -224,9 +262,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1610073/0000749251-26-000351.txt",
    "price_at_trade": 189.74,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -9.9
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "IT",
@@ -243,9 +281,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000351.txt",
    "price_at_trade": 189.74,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -9.9
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.2
   },
   {
    "ticker": "IT",
@@ -262,9 +300,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1843710/0000749251-26-000349.txt",
    "price_at_trade": 183.4,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.8
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.0
   },
   {
    "ticker": "IT",
@@ -281,9 +319,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000349.txt",
    "price_at_trade": 183.4,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.8
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.0
   },
   {
    "ticker": "IT",
@@ -300,9 +338,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2053986/0000749251-26-000337.txt",
    "price_at_trade": 184.8,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -7.5
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "IT",
@@ -319,9 +357,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000337.txt",
    "price_at_trade": 184.8,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -7.5
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.8
   },
   {
    "ticker": "IT",
@@ -338,9 +376,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2053986/0000749251-26-000334.txt",
    "price_at_trade": 174.49,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.0
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.9
   },
   {
    "ticker": "IT",
@@ -357,9 +395,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/749251/0000749251-26-000334.txt",
    "price_at_trade": 174.49,
-   "price_now": 170.96,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.0
+   "price_now": 176.02,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.9
   }
  ],
  "trump_trades": [],

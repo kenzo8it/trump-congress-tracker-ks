@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "GH",
  "company": {
   "name": "Guardant Health, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Medical Laboratories",
   "sector": "Healthcare"
  },
- "price_now": 167.45,
- "price_date": "2026-12-15",
+ "price_now": 165.89,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Jonathan L. Jackson",
+   "state_district": "IL01",
+   "reported_date": "2026-12-14",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "owner": "joint",
+   "asset": "Guardant Health, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "GH",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-17",
+   "notified_date": "2026-12-02",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "J000309",
+   "party": "Democrat",
+   "state": "IL",
+   "company_name": "Guardant Health, Inc.",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 143.28,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 15.8,
+   "days_to_disclose": 27,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Jonathan L. Jackson",
@@ -42,32 +72,91 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 177.33,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -5.6,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.5,
    "days_to_disclose": 21,
    "late_filing": false
   }
  ],
- "congress_holders": [
-  {
-   "name": "Jonathan L. Jackson",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "IL",
-   "committee_overlap": [],
-   "ticker": "GH",
-   "est_shares": 183.3,
-   "avg_price": 177.33,
-   "price_now": 167.45,
-   "est_position_value": 30690,
-   "total_return_pct": -5.6,
-   "total_return_usd": -1811,
-   "first_buy": "2026-09-28",
-   "last_trade": "2026-09-28"
-  }
- ],
+ "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Hidalgo Medina Manuel",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 780.0,
+   "price": 162.595,
+   "value": 126824.1,
+   "shares_after": 5484.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001865525-26-000034.txt",
+   "price_at_trade": 165.89,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Hidalgo Medina Manuel",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 625.0,
+   "price": 162.9,
+   "value": 101812.5,
+   "shares_after": 4859.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001865525-26-000034.txt",
+   "price_at_trade": 165.89,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Hidalgo Medina Manuel",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 780.0,
+   "price": 162.595,
+   "value": 126824.1,
+   "shares_after": 5484.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1865525/0001865525-26-000034.txt",
+   "price_at_trade": 165.89,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "GH",
+   "company_name": "Guardant Health, Inc.",
+   "owner_name": "Hidalgo Medina Manuel",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 625.0,
+   "price": 162.9,
+   "value": 101812.5,
+   "shares_after": 4859.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1865525/0001865525-26-000034.txt",
+   "price_at_trade": 165.89,
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "GH",
    "company_name": "Guardant Health, Inc.",
@@ -83,9 +172,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001737840-26-000024.txt",
    "price_at_trade": 170.42,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -1.7
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.7
   },
   {
    "ticker": "GH",
@@ -102,9 +191,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1737840/0001737840-26-000024.txt",
    "price_at_trade": 170.42,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -1.7
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.7
   },
   {
    "ticker": "GH",
@@ -121,9 +210,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -140,9 +229,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -159,9 +248,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -178,9 +267,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -197,9 +286,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -216,9 +305,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -235,9 +324,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -254,9 +343,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1752968/0001752968-26-000020.txt",
    "price_at_trade": 160.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.6
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6
   },
   {
    "ticker": "GH",
@@ -273,9 +362,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1214130/0001214130-26-000006.txt",
    "price_at_trade": 145.59,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.0
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "GH",
@@ -292,9 +381,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001214130-26-000006.txt",
    "price_at_trade": 145.59,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.0
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "GH",
@@ -311,9 +400,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -330,9 +419,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -349,9 +438,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -368,9 +457,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -387,9 +476,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -406,9 +495,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -425,9 +514,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -444,9 +533,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -463,9 +552,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -482,9 +571,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652956/0001652956-26-000022.txt",
    "price_at_trade": 145.14,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.4
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 14.3
   },
   {
    "ticker": "GH",
@@ -501,9 +590,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1402256/0001402256-26-000014.txt",
    "price_at_trade": 144.03,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 16.3
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 15.2
   },
   {
    "ticker": "GH",
@@ -520,9 +609,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001402256-26-000014.txt",
    "price_at_trade": 144.03,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 16.3
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 15.2
   },
   {
    "ticker": "GH",
@@ -539,9 +628,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576280/0001968281-26-000029.txt",
    "price_at_trade": 144.03,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 16.3
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 15.2
   },
   {
    "ticker": "GH",
@@ -558,9 +647,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1968281/0001968281-26-000029.txt",
    "price_at_trade": 144.03,
-   "price_now": 167.45,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 16.3
+   "price_now": 165.89,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 15.2
   }
  ],
  "trump_trades": [],

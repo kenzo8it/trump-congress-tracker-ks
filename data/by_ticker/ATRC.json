@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "ATRC",
  "company": {
   "name": "AtriCure, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 59.53,
- "price_date": "2026-12-15",
+ "price_now": 60.15,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 58.05,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 2.5,
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.6,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 47.49,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 25.4,
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 26.7,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 31.46,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 89.2,
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 91.2,
    "days_to_disclose": 35,
    "late_filing": false
   }
@@ -119,15 +119,53 @@
    "ticker": "ATRC",
    "est_shares": 285.0,
    "avg_price": 37.85,
-   "price_now": 59.53,
-   "est_position_value": 16963,
-   "total_return_pct": 57.3,
-   "total_return_usd": 6178,
+   "price_now": 60.15,
+   "est_position_value": 17140,
+   "total_return_pct": 58.9,
+   "total_return_usd": 6355,
    "first_buy": "2026-03-03",
    "last_trade": "2026-09-29"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "ATRC",
+   "company_name": "AtriCure, Inc.",
+   "owner_name": "Telman Deborah H",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 5800.0,
+   "price": 60.0,
+   "value": 348000.0,
+   "shares_after": 22528.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1323885/0001860008-26-000005.txt",
+   "price_at_trade": 59.17,
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 1.7
+  },
+  {
+   "ticker": "ATRC",
+   "company_name": "AtriCure, Inc.",
+   "owner_name": "Telman Deborah H",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 5800.0,
+   "price": 60.0,
+   "value": 348000.0,
+   "shares_after": 22528.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1860008/0001860008-26-000005.txt",
+   "price_at_trade": 59.17,
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 1.7
+  },
   {
    "ticker": "ATRC",
    "company_name": "AtriCure, Inc.",
@@ -143,9 +181,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1323885/0001666600-26-000006.txt",
    "price_at_trade": 61.51,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.2
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "ATRC",
@@ -162,9 +200,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1666600/0001666600-26-000006.txt",
    "price_at_trade": 61.51,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.2
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "ATRC",
@@ -181,9 +219,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1323885/0001862458-26-000015.txt",
    "price_at_trade": 66.02,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -9.8
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "ATRC",
@@ -200,9 +238,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1862458/0001862458-26-000015.txt",
    "price_at_trade": 66.02,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -9.8
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "ATRC",
@@ -219,9 +257,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1323885/0001862458-26-000013.txt",
    "price_at_trade": 54.19,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 9.9
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 11.0
   },
   {
    "ticker": "ATRC",
@@ -238,9 +276,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1862458/0001862458-26-000013.txt",
    "price_at_trade": 54.19,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 9.9
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 11.0
   },
   {
    "ticker": "ATRC",
@@ -257,9 +295,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1323885/0001861996-26-000008.txt",
    "price_at_trade": 53.79,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 10.7
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 11.8
   },
   {
    "ticker": "ATRC",
@@ -276,9 +314,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861996/0001861996-26-000008.txt",
    "price_at_trade": 53.79,
-   "price_now": 59.53,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 10.7
+   "price_now": 60.15,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 11.8
   }
  ],
  "trump_trades": [],

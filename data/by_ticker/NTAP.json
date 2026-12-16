@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "NTAP",
  "company": {
   "name": "NetApp, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Computer Storage Devices",
   "sector": "Technology"
  },
- "price_now": 168.84,
- "price_date": "2026-12-15",
+ "price_now": 164.91,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "NTAP",
+   "company_name": "NetApp, Inc.",
+   "owner_name": "De Lorenzo Daniel",
+   "owner_title": "SVP, Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 2537.0,
+   "price": 172.49,
+   "value": 437607.13,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/0001193125-26-497491.txt",
+   "price_at_trade": 164.13,
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.5
+  },
+  {
+   "ticker": "NTAP",
+   "company_name": "NetApp, Inc.",
+   "owner_name": "De Lorenzo Daniel",
+   "owner_title": "SVP, Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 2537.0,
+   "price": 172.49,
+   "value": 437607.13,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2016949/0001193125-26-497491.txt",
+   "price_at_trade": 164.13,
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.5
+  },
   {
    "ticker": "NTAP",
    "company_name": "NetApp, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/0001193125-26-495942.txt",
    "price_at_trade": 172.75,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.3
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.5
   },
   {
    "ticker": "NTAP",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1911064/0001193125-26-495942.txt",
    "price_at_trade": 172.75,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -2.3
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.5
   },
   {
    "ticker": "NTAP",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/0001193125-26-487029.txt",
    "price_at_trade": 179.74,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.1
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -8.3
   },
   {
    "ticker": "NTAP",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494732/0001193125-26-487029.txt",
    "price_at_trade": 179.74,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.1
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -8.3
   },
   {
    "ticker": "NTAP",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/0001193125-26-467163.txt",
    "price_at_trade": 177.85,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -5.1
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.3
   },
   {
    "ticker": "NTAP",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1817313/0001193125-26-467163.txt",
    "price_at_trade": 177.85,
-   "price_now": 168.84,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -5.1
+   "price_now": 164.91,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.3
   }
  ],
  "trump_trades": [],

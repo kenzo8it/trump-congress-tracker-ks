@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "ICLR",
  "company": {
   "name": "ICON PLC",
@@ -8,8 +8,8 @@
   "industry": "Services-Commercial Physical & Biological Research",
   "sector": "Healthcare"
  },
- "price_now": 199.43,
- "price_date": "2026-12-15",
+ "price_now": 199.01,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 163.15,
-   "price_now": 199.43,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 22.2,
+   "price_now": 199.01,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 22.0,
    "days_to_disclose": 18,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 110.6,
-   "price_now": 199.43,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 80.3,
+   "price_now": 199.01,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 79.9,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -102,54 +102,15 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 80.08,
-   "price_now": 199.43,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 149.0,
+   "price_now": 199.01,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 148.5,
    "days_to_disclose": 28,
    "late_filing": false
   }
  ],
  "congress_holders": [],
- "insider_trades": [
-  {
-   "ticker": "ICLR",
-   "company_name": "ICON PLC",
-   "owner_name": "Murray Ciaran",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-16",
-   "shares": 10000.0,
-   "price": 200.1765,
-   "value": 2001765.0,
-   "shares_after": 7000.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060955/0001628280-26-074195.txt",
-   "price_at_trade": 200.51,
-   "price_now": 199.43,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -0.5
-  },
-  {
-   "ticker": "ICLR",
-   "company_name": "ICON PLC",
-   "owner_name": "Murray Ciaran",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-12",
-   "reported_date": "2026-11-16",
-   "shares": 10000.0,
-   "price": 200.1765,
-   "value": 2001765.0,
-   "shares_after": 7000.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1973437/0001628280-26-074195.txt",
-   "price_at_trade": 200.51,
-   "price_now": 199.43,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -0.5
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

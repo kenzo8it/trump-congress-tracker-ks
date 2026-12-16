@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "DDOG",
  "company": {
   "name": "Datadog, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 181.57,
- "price_date": "2026-12-15",
+ "price_now": 176.0,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Jonathan L. Jackson",
+   "state_district": "IL01",
+   "reported_date": "2026-12-14",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "owner": "joint",
+   "asset": "Datadog, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "DDOG",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-17",
+   "notified_date": "2026-12-02",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "J000309",
+   "party": "Democrat",
+   "state": "IL",
+   "company_name": "Datadog, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 165.18,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.6,
+   "days_to_disclose": 27,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Jonathan L. Jackson",
@@ -42,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 257.75,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -29.6,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -31.7,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 268.7,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -32.4,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -34.5,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 256.92,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -29.3,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -31.5,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 215.15,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.6,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -18.2,
    "days_to_disclose": 20,
    "late_filing": false
   },
@@ -162,9 +192,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 215.15,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.6,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -18.2,
    "days_to_disclose": 20,
    "late_filing": false
   },
@@ -192,9 +222,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 110.57,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 64.2,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 59.2,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -222,9 +252,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 124.52,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 45.8,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 41.3,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -252,9 +282,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 162.81,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 11.5,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 8.1,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -282,9 +312,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 157.07,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.6,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 12.1,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -312,9 +342,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 157.07,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 15.6,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 12.1,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -327,14 +357,14 @@
    "state": "IL",
    "committee_overlap": [],
    "ticker": "DDOG",
-   "est_shares": 310.2,
+   "est_shares": 113.4,
    "avg_price": 267.6,
-   "price_now": 181.57,
-   "est_position_value": 56316,
-   "total_return_pct": -32.1,
-   "total_return_usd": -26685,
+   "price_now": 176.0,
+   "est_position_value": 19959,
+   "total_return_pct": -34.2,
+   "total_return_usd": -10388,
    "first_buy": "2026-09-28",
-   "last_trade": "2026-10-22"
+   "last_trade": "2026-11-17"
   },
   {
    "name": "Maria Elvira Salazar",
@@ -345,10 +375,10 @@
    "ticker": "DDOG",
    "est_shares": 157.1,
    "avg_price": 215.15,
-   "price_now": 181.57,
-   "est_position_value": 28526,
-   "total_return_pct": -15.6,
-   "total_return_usd": -5276,
+   "price_now": 176.0,
+   "est_position_value": 27651,
+   "total_return_pct": -18.2,
+   "total_return_usd": -6151,
    "first_buy": "2026-05-19",
    "last_trade": "2026-09-24"
   }
@@ -357,6 +387,272 @@
   {
    "ticker": "DDOG",
    "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 8017.0,
+   "price": 165.3499,
+   "value": 1325610.15,
+   "shares_after": 212080.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 800.0,
+   "price": 166.2736,
+   "value": 133018.88,
+   "shares_after": 211280.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1000.0,
+   "price": 167.419,
+   "value": 167419.0,
+   "shares_after": 210280.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1195.0,
+   "price": 168.4097,
+   "value": 201249.59,
+   "shares_after": 209085.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 800.0,
+   "price": 169.5775,
+   "value": 135662.0,
+   "shares_after": 208285.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 170.85,
+   "value": 34170.0,
+   "shares_after": 208085.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 171.955,
+   "value": 34391.0,
+   "shares_after": 207885.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 8017.0,
+   "price": 165.3499,
+   "value": 1325610.15,
+   "shares_after": 212080.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 800.0,
+   "price": 166.2736,
+   "value": 133018.88,
+   "shares_after": 211280.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1000.0,
+   "price": 167.419,
+   "value": 167419.0,
+   "shares_after": 210280.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1195.0,
+   "price": 168.4097,
+   "value": 201249.59,
+   "shares_after": 209085.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 800.0,
+   "price": 169.5775,
+   "value": 135662.0,
+   "shares_after": 208285.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 170.85,
+   "value": 34170.0,
+   "shares_after": 208085.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
+   "owner_name": "Walters Sean Michael",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 171.955,
+   "value": 34391.0,
+   "shares_after": 207885.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001903980-26-000002.txt",
+   "price_at_trade": 165.35,
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "DDOG",
+   "company_name": "Datadog, Inc.",
    "owner_name": "Blitzer Adam",
    "owner_title": "Chief Operating Officer",
    "trade_type": "SELL",
@@ -369,9 +665,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -388,9 +684,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -407,9 +703,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -426,9 +722,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -445,9 +741,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -464,9 +760,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -483,9 +779,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -502,9 +798,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -521,9 +817,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -540,9 +836,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -559,9 +855,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -578,9 +874,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -597,9 +893,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -616,9 +912,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -635,9 +931,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -654,9 +950,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -673,9 +969,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -692,9 +988,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -711,9 +1007,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -730,9 +1026,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 190.53,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -4.7
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -7.6
   },
   {
    "ticker": "DDOG",
@@ -749,9 +1045,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1120741/0001561550-26-000356.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -768,9 +1064,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000355.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -787,9 +1083,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000356.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -806,9 +1102,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000357.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -825,9 +1121,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000358.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -844,9 +1140,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000359.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -863,9 +1159,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000360.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -882,9 +1178,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000361.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -901,9 +1197,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000362.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -920,9 +1216,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1757760/0001561550-26-000358.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -939,9 +1235,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783061/0001561550-26-000359.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -958,9 +1254,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000362.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -977,9 +1273,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783990/0001561550-26-000357.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -996,9 +1292,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861590/0001561550-26-000360.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -1015,9 +1311,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1903975/0001561550-26-000361.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -1034,9 +1330,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1903980/0001561550-26-000355.txt",
    "price_at_trade": 188.0,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -3.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "DDOG",
@@ -1053,9 +1349,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1072,9 +1368,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1091,9 +1387,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1110,9 +1406,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1129,9 +1425,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1148,9 +1444,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1167,9 +1463,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1186,9 +1482,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1205,9 +1501,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1224,9 +1520,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1243,9 +1539,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "DDOG",
@@ -1262,9 +1558,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783984/0001561550-26-000328.txt",
    "price_at_trade": 169.02,
-   "price_now": 181.57,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 7.4
+   "price_now": 176.0,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 4.1
   }
  ],
  "trump_trades": [],

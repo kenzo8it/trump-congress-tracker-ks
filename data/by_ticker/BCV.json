@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "BCV",
  "company": {
   "name": "BANCROFT FUND LTD",
@@ -8,8 +8,8 @@
   "industry": "",
   "sector": "Other"
  },
- "price_now": 19.38,
- "price_date": "2026-12-15",
+ "price_now": 19.41,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "GABELLI MARIO J",
    "owner_title": "Director",
    "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 500.0,
+   "price": 19.52,
+   "value": 9760.0,
+   "shares_after": 25000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1185533/0001185533-26-000016.txt",
+   "price_at_trade": 19.41,
+   "price_now": 19.41,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "BCV",
+   "company_name": "BANCROFT FUND LTD",
+   "owner_name": "GABELLI MARIO J",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 500.0,
+   "price": 19.52,
+   "value": 9760.0,
+   "shares_after": 25000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/9521/0001185533-26-000016.txt",
+   "price_at_trade": 19.41,
+   "price_now": 19.41,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "BCV",
+   "company_name": "BANCROFT FUND LTD",
+   "owner_name": "GABELLI MARIO J",
+   "owner_title": "Director",
+   "trade_type": "SELL",
    "traded_date": "2026-12-10",
    "reported_date": "2026-12-14",
    "shares": 200.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1185533/0001185533-26-000013.txt",
    "price_at_trade": 19.67,
-   "price_now": 19.38,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -1.5
+   "price_now": 19.41,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "BCV",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/9521/0001185533-26-000013.txt",
    "price_at_trade": 19.67,
-   "price_now": 19.38,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -1.5
+   "price_now": 19.41,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.3
   }
  ],
  "trump_trades": [],

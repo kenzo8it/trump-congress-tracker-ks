@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -8,14 +8,14 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "counts": {
-  "congress_trades": 5272,
-  "recent_congress_trades": 557,
+  "congress_trades": 5280,
+  "recent_congress_trades": 567,
   "members_with_positions": 47,
-  "insider_trades": 23192,
+  "insider_trades": 23058,
   "trump_trades": 20,
   "sponsor_involvements": 44,
-  "contracts": 149,
-  "tickers": 2398
+  "contracts": 146,
+  "tickers": 2423
  },
  "unparsed_filings": [
   {
@@ -806,26 +806,6 @@
    "filed": "2025-11-14",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221238.pdf",
-   "reason": "scanned paper filing"
-  },
-  {
-   "doc_id": "8221228",
-   "first": "Michael T.",
-   "last": "McCaul",
-   "state_district": "TX10",
-   "filed": "2025-11-10",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221228.pdf",
-   "reason": "scanned paper filing"
-  },
-  {
-   "doc_id": "8221233",
-   "first": "Tony",
-   "last": "Wied",
-   "state_district": "WI08",
-   "filed": "2025-11-10",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221233.pdf",
    "reason": "scanned paper filing"
   }
  ],

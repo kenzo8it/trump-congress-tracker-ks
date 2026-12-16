@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "BBNX",
  "company": {
   "name": "Beta Bionics, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 23.11,
- "price_date": "2026-12-15",
+ "price_now": 21.76,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Saint Sean",
+   "owner_title": "Director, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 5722.0,
+   "price": 20.0,
+   "value": 114440.0,
+   "shares_after": 375838.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048593-26-000015.txt",
+   "price_at_trade": 20.72,
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 5.0
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Saint Sean",
+   "owner_title": "Director, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 5722.0,
+   "price": 20.0,
+   "value": 114440.0,
+   "shares_after": 375838.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048593/0002048593-26-000015.txt",
+   "price_at_trade": 20.72,
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 5.0
+  },
   {
    "ticker": "BBNX",
    "company_name": "Beta Bionics, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000032.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048500-26-000018.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048588-26-000022.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048593-26-000013.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002051384-26-000012.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000032.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048500/0002048500-26-000018.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048588/0002048588-26-000022.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048593/0002048593-26-000013.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2051384/0002051384-26-000012.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 47.0
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 38.4
   },
   {
    "ticker": "BBNX",
@@ -225,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000029.txt",
    "price_at_trade": 16.31,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 41.7
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 33.4
   },
   {
    "ticker": "BBNX",
@@ -244,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000029.txt",
    "price_at_trade": 16.31,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 41.7
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 33.4
   },
   {
    "ticker": "BBNX",
@@ -263,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000027.txt",
    "price_at_trade": 15.21,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 51.9
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 43.1
   },
   {
    "ticker": "BBNX",
@@ -282,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000027.txt",
    "price_at_trade": 15.21,
-   "price_now": 23.11,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 51.9
+   "price_now": 21.76,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 43.1
   }
  ],
  "trump_trades": [],

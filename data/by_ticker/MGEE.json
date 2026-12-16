@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-16T10:10+00:00",
+ "ticker": "MGEE",
+ "company": {
+  "name": "MGE ENERGY INC",
+  "cik": 1161728,
+  "sic": 4900,
+  "industry": "Electric, Gas & Sanitary Services",
+  "sector": "Energy & Utilities"
+ },
+ "price_now": 75.54,
+ "price_date": "2026-12-14",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "MGEE",
+   "company_name": "MGE ENERGY INC",
+   "owner_name": "Berbee James G",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 269.6473,
+   "price": 78.81,
+   "value": 21250.9,
+   "shares_after": 10347.5658,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1161728/0001193125-26-497294.txt",
+   "price_at_trade": 76.73,
+   "price_now": 75.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.6
+  },
+  {
+   "ticker": "MGEE",
+   "company_name": "MGE ENERGY INC",
+   "owner_name": "Berbee James G",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 269.6473,
+   "price": 78.81,
+   "value": 21250.9,
+   "shares_after": 10347.5658,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1732234/0001193125-26-497294.txt",
+   "price_at_trade": 76.73,
+   "price_now": 75.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.6
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

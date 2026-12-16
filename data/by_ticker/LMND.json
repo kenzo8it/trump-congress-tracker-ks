@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "LMND",
  "company": {
   "name": "Lemonade, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Fire, Marine & Casualty Insurance",
   "sector": "Financials"
  },
- "price_now": 37.28,
- "price_date": "2026-12-15",
+ "price_now": 34.84,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "LMND",
+   "company_name": "Lemonade, Inc.",
+   "owner_name": "Wininger Shai",
+   "owner_title": "Director, President",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 28000.0,
+   "price": 36.08,
+   "value": 1010240.0,
+   "shares_after": 4444873.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1691421/0001803365-26-000011.txt",
+   "price_at_trade": 34.84,
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "LMND",
+   "company_name": "Lemonade, Inc.",
+   "owner_name": "Wininger Shai",
+   "owner_title": "Director, President",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 28000.0,
+   "price": 36.08,
+   "value": 1010240.0,
+   "shares_after": 4444873.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1803365/0001803365-26-000011.txt",
+   "price_at_trade": 34.84,
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "LMND",
    "company_name": "Lemonade, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1232142/0001232142-26-000013.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "LMND",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1691421/0001232142-26-000013.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "LMND",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1691421/0001816299-26-000026.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "LMND",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1691421/0002011118-26-000013.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "LMND",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1816299/0001816299-26-000026.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   },
   {
    "ticker": "LMND",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2011118/0002011118-26-000013.txt",
    "price_at_trade": 40.79,
-   "price_now": 37.28,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -8.6
+   "price_now": 34.84,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -14.6
   }
  ],
  "trump_trades": [],

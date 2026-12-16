@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "IEX",
  "company": {
   "name": "IDEX CORP /DE/",
@@ -8,8 +8,8 @@
   "industry": "Pumps & Pumping Equipment",
   "sector": "Construction & Industrials"
  },
- "price_now": 224.32,
- "price_date": "2026-12-15",
+ "price_now": 224.47,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 169.14,
-   "price_now": 224.32,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 32.6,
+   "price_now": 224.47,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 32.7,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 167.99,
-   "price_now": 224.32,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 33.5,
+   "price_now": 224.47,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 33.6,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 167.99,
-   "price_now": 224.32,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 33.5,
+   "price_now": 224.47,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 33.6,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -119,15 +119,54 @@
    "ticker": "IEX",
    "est_shares": 0.3,
    "avg_price": 167.99,
-   "price_now": 224.32,
+   "price_now": 224.47,
    "est_position_value": 73,
-   "total_return_pct": 33.5,
+   "total_return_pct": 33.6,
    "total_return_usd": 18,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "IEX",
+   "company_name": "IDEX CORP /DE/",
+   "owner_name": "Simmons William L.",
+   "owner_title": "Group Executive, FMT & FSDP",
+   "trade_type": "SELL",
+   "traded_date": "2026-10-31",
+   "reported_date": "2026-12-15",
+   "shares": 32.0,
+   "price": 233.84,
+   "value": 7482.88,
+   "shares_after": 2642.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2110290/0000905148-26-005350.txt",
+   "price_at_trade": 233.84,
+   "price_now": 224.47,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.0
+  },
+  {
+   "ticker": "IEX",
+   "company_name": "IDEX CORP /DE/",
+   "owner_name": "Simmons William L.",
+   "owner_title": "Group Executive, FMT & FSDP",
+   "trade_type": "SELL",
+   "traded_date": "2026-10-31",
+   "reported_date": "2026-12-15",
+   "shares": 32.0,
+   "price": 233.84,
+   "value": 7482.88,
+   "shares_after": 2642.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/832101/0000905148-26-005350.txt",
+   "price_at_trade": 233.84,
+   "price_now": 224.47,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -4.0
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

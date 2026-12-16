@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "MTDR",
  "company": {
   "name": "Matador Resources Co",
@@ -8,8 +8,8 @@
   "industry": "Crude Petroleum & Natural Gas",
   "sector": "Energy & Utilities"
  },
- "price_now": 42.61,
- "price_date": "2026-12-15",
+ "price_now": 42.58,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,15 +42,243 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 40.97,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 4.0,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 3.9,
    "days_to_disclose": 35,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-15",
+   "shares": 50.0,
+   "price": 42.65,
+   "value": 2132.5,
+   "shares_after": 70551.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-15",
+   "shares": 50.0,
+   "price": 42.65,
+   "value": 2132.5,
+   "shares_after": 70551.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 883.0,
+   "price": 43.0,
+   "value": 37969.0,
+   "shares_after": 883.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 88.0,
+   "price": 43.2,
+   "value": 3801.6,
+   "shares_after": 2622.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 883.0,
+   "price": 43.0,
+   "value": 37969.0,
+   "shares_after": 883.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Appel Shelley F",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 88.0,
+   "price": 43.2,
+   "value": 3801.6,
+   "shares_after": 2622.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt",
+   "price_at_trade": 42.58,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Stetson Glenn W",
+   "owner_title": "EVP and COO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 750.0,
+   "price": 43.22,
+   "value": 32415.0,
+   "shares_after": 97519.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0002020289-26-000011.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Colodney Benjamin T",
+   "owner_title": "SVP & Chief Accounting Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 250.0,
+   "price": 42.99,
+   "value": 10747.5,
+   "shares_after": 13829.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0002074755-26-000010.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Colodney Benjamin T",
+   "owner_title": "SVP & Chief Accounting Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 42.77,
+   "value": 8554.0,
+   "shares_after": 2850.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0002074755-26-000010.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Stetson Glenn W",
+   "owner_title": "EVP and COO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 750.0,
+   "price": 43.22,
+   "value": 32415.0,
+   "shares_after": 97519.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2020289/0002020289-26-000011.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Colodney Benjamin T",
+   "owner_title": "SVP & Chief Accounting Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 250.0,
+   "price": 42.99,
+   "value": 10747.5,
+   "shares_after": 13829.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2074755/0002074755-26-000010.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
+  {
+   "ticker": "MTDR",
+   "company_name": "Matador Resources Co",
+   "owner_name": "Colodney Benjamin T",
+   "owner_title": "SVP & Chief Accounting Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 200.0,
+   "price": 42.77,
+   "value": 8554.0,
+   "shares_after": 2850.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2074755/0002074755-26-000010.txt",
+   "price_at_trade": 42.61,
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
+  },
   {
    "ticker": "MTDR",
    "company_name": "Matador Resources Co",
@@ -66,9 +294,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000045.txt",
    "price_at_trade": 42.61,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 0.0
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "MTDR",
@@ -85,9 +313,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001934692-26-000010.txt",
    "price_at_trade": 42.61,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 0.0
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "MTDR",
@@ -104,9 +332,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt",
    "price_at_trade": 42.61,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 0.0
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "MTDR",
@@ -123,9 +351,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1934692/0001934692-26-000010.txt",
    "price_at_trade": 42.61,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 0.0
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "MTDR",
@@ -142,8 +370,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000045.txt",
    "price_at_trade": 47.18,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -9.7
   },
   {
@@ -161,8 +389,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt",
    "price_at_trade": 47.18,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -9.7
   },
   {
@@ -180,8 +408,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000043.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -199,8 +427,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001623187-26-000005.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -218,8 +446,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000043.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -237,8 +465,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1623187/0001623187-26-000005.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -256,8 +484,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0002015754-26-000005.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -275,8 +503,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2015754/0002015754-26-000005.txt",
    "price_at_trade": 47.85,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -11.0
   },
   {
@@ -294,9 +522,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000040.txt",
    "price_at_trade": 50.67,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.9
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -16.0
   },
   {
    "ticker": "MTDR",
@@ -313,9 +541,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000040.txt",
    "price_at_trade": 50.67,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.9
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -16.0
   },
   {
    "ticker": "MTDR",
@@ -332,9 +560,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000038.txt",
    "price_at_trade": 47.46,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -10.2
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "MTDR",
@@ -351,9 +579,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000038.txt",
    "price_at_trade": 47.46,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -10.2
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "MTDR",
@@ -370,8 +598,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000036.txt",
    "price_at_trade": 48.63,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -12.4
   },
   {
@@ -389,8 +617,8 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000036.txt",
    "price_at_trade": 48.63,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
    "total_return_pct": -12.4
   },
   {
@@ -408,9 +636,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000034.txt",
    "price_at_trade": 49.37,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -13.7
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -13.8
   },
   {
    "ticker": "MTDR",
@@ -427,9 +655,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000034.txt",
    "price_at_trade": 49.37,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -13.7
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -13.8
   },
   {
    "ticker": "MTDR",
@@ -446,9 +674,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520006/0001540655-26-000031.txt",
    "price_at_trade": 50.5,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.6
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -15.7
   },
   {
    "ticker": "MTDR",
@@ -465,9 +693,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000031.txt",
    "price_at_trade": 50.5,
-   "price_now": 42.61,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -15.6
+   "price_now": 42.58,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -15.7
   }
  ],
  "trump_trades": [],

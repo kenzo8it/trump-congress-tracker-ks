@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "ATNI",
  "company": {
   "name": "ATN International, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Telephone Communications (No Radiotelephone)",
   "sector": "Telecom"
  },
- "price_now": 28.44,
- "price_date": "2026-12-15",
+ "price_now": 28.54,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "PRIOR CORNELIUS B JR",
    "owner_title": "10% owner",
    "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1342.0,
+   "price": 29.0,
+   "value": 38918.0,
+   "shares_after": 17832.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/879585/0000922147-26-000037.txt",
+   "price_at_trade": 28.94,
+   "price_now": 28.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.4
+  },
+  {
+   "ticker": "ATNI",
+   "company_name": "ATN International, Inc.",
+   "owner_name": "PRIOR CORNELIUS B JR",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-15",
+   "shares": 1342.0,
+   "price": 29.0,
+   "value": 38918.0,
+   "shares_after": 17832.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/922147/0000922147-26-000037.txt",
+   "price_at_trade": 28.94,
+   "price_now": 28.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -1.4
+  },
+  {
+   "ticker": "ATNI",
+   "company_name": "ATN International, Inc.",
+   "owner_name": "PRIOR CORNELIUS B JR",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
    "traded_date": "2026-12-08",
    "reported_date": "2026-12-11",
    "shares": 1000.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/879585/0000922147-26-000035.txt",
    "price_at_trade": 28.71,
-   "price_now": 28.44,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -0.9
+   "price_now": 28.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "ATNI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/922147/0000922147-26-000035.txt",
    "price_at_trade": 28.71,
-   "price_now": 28.44,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -0.9
+   "price_now": 28.54,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -0.6
   }
  ],
  "trump_trades": [],

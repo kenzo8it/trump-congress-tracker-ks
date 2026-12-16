@@ -1,0 +1,38 @@
+{
+ "updated": "2026-12-16T10:10+00:00",
+ "ticker": "KBR",
+ "company": {
+  "name": "KBR, INC.",
+  "cik": 1357615,
+  "sic": 1600,
+  "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+  "sector": "Construction & Industrials"
+ },
+ "price_now": 36.37,
+ "price_date": "2026-12-14",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": [
+  {
+   "award_id": "47QFCA27F0006",
+   "recipient": "KBR WYLE SERVICES, LLC",
+   "ticker": "KBR",
+   "amount": 33384444.0,
+   "agency": "General Services Administration",
+   "sub_agency": "Federal Acquisition Service",
+   "start_date": "2026-12-09",
+   "description": "PHASED ARRAY TRACKING RADAR TO INTERCEPT ON TARGET (PATRIOT) TECHNICAL ANALYSIS BRIDGE TASK ORDER",
+   "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QFCA27F0006_4732_47QFCA22D0345_4732"
+  }
+ ]
+}

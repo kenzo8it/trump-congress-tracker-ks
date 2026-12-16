@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "ATEN",
  "company": {
   "name": "A10 Networks, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Computer Communications Equipment",
   "sector": "Technology"
  },
- "price_now": 38.13,
- "price_date": "2026-12-15",
+ "price_now": 37.3,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ATEN",
+   "company_name": "A10 Networks, Inc.",
+   "owner_name": "Weber Robert Scott",
+   "owner_title": "General Counsel",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 898.0,
+   "price": 37.87,
+   "value": 34007.26,
+   "shares_after": 48761.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1580808/0001936128-26-000029.txt",
+   "price_at_trade": 37.3,
+   "price_now": 37.3,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "ATEN",
+   "company_name": "A10 Networks, Inc.",
+   "owner_name": "Weber Robert Scott",
+   "owner_title": "General Counsel",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 898.0,
+   "price": 37.87,
+   "value": 34007.26,
+   "shares_after": 48761.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1936128/0001936128-26-000029.txt",
+   "price_at_trade": 37.3,
+   "price_now": 37.3,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "ATEN",
    "company_name": "A10 Networks, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1580808/0001931555-26-000009.txt",
    "price_at_trade": 32.04,
-   "price_now": 38.13,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 19.0
+   "price_now": 37.3,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 16.4
   },
   {
    "ticker": "ATEN",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1931555/0001931555-26-000009.txt",
    "price_at_trade": 32.04,
-   "price_now": 38.13,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": 19.0
+   "price_now": 37.3,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 16.4
   }
  ],
  "trump_trades": [],

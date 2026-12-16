@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-16T10:10+00:00",
+ "ticker": "NASDAQ:SVC",
+ "company": {},
+ "price_now": null,
+ "price_date": null,
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "NASDAQ:SVC",
+   "company_name": "Service Properties Trust",
+   "owner_name": "PORTNOY ADAM D.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 200000.0,
+   "price": 5.295,
+   "value": 1059000.0,
+   "shares_after": 534557.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1273871/0001104659-26-137466.txt",
+   "price_at_trade": null,
+   "price_now": null,
+   "price_now_date": null,
+   "total_return_pct": null
+  },
+  {
+   "ticker": "NASDAQ:SVC",
+   "company_name": "Service Properties Trust",
+   "owner_name": "PORTNOY ADAM D.",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 200000.0,
+   "price": 5.295,
+   "value": 1059000.0,
+   "shares_after": 534557.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/945394/0001104659-26-137466.txt",
+   "price_at_trade": null,
+   "price_now": null,
+   "price_now_date": null,
+   "total_return_pct": null
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:34+00:00",
+ "updated": "2026-12-16T10:10+00:00",
  "ticker": "CTM",
  "company": {
   "name": "Castellum, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Management Consulting Services",
   "sector": "Other"
  },
- "price_now": 0.39,
- "price_date": "2026-12-15",
+ "price_now": 0.4,
+ "price_date": "2026-12-14",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "CTM",
+   "company_name": "Castellum, Inc.",
+   "owner_name": "Merriman Andrew",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 50000.0,
+   "price": 0.3884,
+   "value": 19420.0,
+   "shares_after": 689927.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1877939/0001877939-26-000106.txt",
+   "price_at_trade": 0.4,
+   "price_now": 0.4,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "CTM",
+   "company_name": "Castellum, Inc.",
+   "owner_name": "Merriman Andrew",
+   "owner_title": "Chief Operating Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-15",
+   "shares": 50000.0,
+   "price": 0.3884,
+   "value": 19420.0,
+   "shares_after": 689927.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2036177/0001877939-26-000106.txt",
+   "price_at_trade": 0.4,
+   "price_now": 0.4,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "CTM",
    "company_name": "Castellum, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1877939/0001877939-26-000104.txt",
    "price_at_trade": 0.42,
-   "price_now": 0.39,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.2
+   "price_now": 0.4,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -5.0
   },
   {
    "ticker": "CTM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1944338/0001877939-26-000104.txt",
    "price_at_trade": 0.42,
-   "price_now": 0.39,
-   "price_now_date": "2026-12-15",
-   "total_return_pct": -6.2
+   "price_now": 0.4,
+   "price_now_date": "2026-12-14",
+   "total_return_pct": -5.0
   }
  ],
  "trump_trades": [],
