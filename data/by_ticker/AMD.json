@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "AMD",
  "company": {
   "name": "ADVANCED MICRO DEVICES INC",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 408.5,
- "price_date": "2026-12-14",
+ "price_now": 454.45,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Advanced Micro Devices, Inc.",
+   "asset_type": "ST",
+   "ticker": "AMD",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "ADVANCED MICRO DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 424.39,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 7.1,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Harriet M. Hageman",
@@ -44,9 +74,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 570.82,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -28.4,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -20.4,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -74,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 484.39,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -15.7,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -6.2,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -104,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 495.76,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -17.6,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.3,
    "days_to_disclose": 49,
    "late_filing": true
   },
@@ -136,9 +166,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 548.13,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -25.5,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -17.1,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -166,9 +196,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 557.89,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -26.8,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -18.5,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -196,9 +226,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 466.38,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -2.6,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -226,9 +256,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 424.1,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -3.7,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 7.2,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -256,9 +286,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 449.7,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -9.2,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.1,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -288,9 +318,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 355.26,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 15.0,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 27.9,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -320,9 +350,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 334.63,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 22.1,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 35.8,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -352,9 +382,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 305.33,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 33.8,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 48.8,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -382,9 +412,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 255.07,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 60.2,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 78.2,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -412,9 +442,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 193.39,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 111.2,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 135.0,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -442,9 +472,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 200.12,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 104.1,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 127.1,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -472,9 +502,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 213.57,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 91.3,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 112.8,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -502,9 +532,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 242.11,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 68.7,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 87.7,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -532,9 +562,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 246.27,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 65.9,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 84.5,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -562,9 +592,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 213.43,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 91.4,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 112.9,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -592,9 +622,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 230.29,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 77.4,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 97.3,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -622,9 +652,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 256.12,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 59.5,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 77.4,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -652,9 +682,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 254.84,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 60.3,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 78.3,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -682,9 +712,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 254.84,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 60.3,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 78.3,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -712,9 +742,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 127.1,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 221.4,
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 257.6,
    "days_to_disclose": 210,
    "late_filing": true
   }
@@ -729,10 +759,10 @@
    "ticker": "AMD",
    "est_shares": 95.4,
    "avg_price": 167.67,
-   "price_now": 408.5,
-   "est_position_value": 38984,
-   "total_return_pct": 143.6,
-   "total_return_usd": 22983,
+   "price_now": 454.45,
+   "est_position_value": 43370,
+   "total_return_pct": 171.0,
+   "total_return_usd": 27369,
    "first_buy": "2025-06-17",
    "last_trade": "2026-02-02"
   },
@@ -743,14 +773,14 @@
    "state": "CA",
    "committee_overlap": [],
    "ticker": "AMD",
-   "est_shares": 180.8,
-   "avg_price": 326.82,
-   "price_now": 408.5,
-   "est_position_value": 73877,
-   "total_return_pct": 25.0,
-   "total_return_usd": 14772,
+   "est_shares": 199.7,
+   "avg_price": 336.03,
+   "price_now": 454.45,
+   "est_position_value": 90754,
+   "total_return_pct": 35.2,
+   "total_return_usd": 23649,
    "first_buy": "2025-11-18",
-   "last_trade": "2026-08-18"
+   "last_trade": "2026-11-20"
   },
   {
    "name": "Josh Gottheimer",
@@ -763,10 +793,10 @@
    "ticker": "AMD",
    "est_shares": 72.6,
    "avg_price": 330.46,
-   "price_now": 408.5,
-   "est_position_value": 29670,
-   "total_return_pct": 23.6,
-   "total_return_usd": 5668,
+   "price_now": 454.45,
+   "est_position_value": 33007,
+   "total_return_pct": 37.5,
+   "total_return_usd": 9006,
    "first_buy": "2026-04-23",
    "last_trade": "2026-05-05"
   },
@@ -779,10 +809,10 @@
    "ticker": "AMD",
    "est_shares": 309.8,
    "avg_price": 242.11,
-   "price_now": 408.5,
-   "est_position_value": 126545,
-   "total_return_pct": 68.7,
-   "total_return_usd": 51544,
+   "price_now": 454.45,
+   "est_position_value": 140779,
+   "total_return_pct": 87.7,
+   "total_return_usd": 65778,
    "first_buy": "2026-02-03",
    "last_trade": "2026-02-03"
   },
@@ -795,10 +825,10 @@
    "ticker": "AMD",
    "est_shares": 0.2,
    "avg_price": 254.84,
-   "price_now": 408.5,
-   "est_position_value": 64,
-   "total_return_pct": 60.3,
-   "total_return_usd": 24,
+   "price_now": 454.45,
+   "est_position_value": 71,
+   "total_return_pct": 78.3,
+   "total_return_usd": 31,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   },
@@ -813,10 +843,10 @@
    "ticker": "AMD",
    "est_shares": 14.6,
    "avg_price": 548.13,
-   "price_now": 408.5,
-   "est_position_value": 5962,
-   "total_return_pct": -25.5,
-   "total_return_usd": -2038,
+   "price_now": 454.45,
+   "est_position_value": 6633,
+   "total_return_pct": -17.1,
+   "total_return_usd": -1367,
    "first_buy": "2026-07-14",
    "last_trade": "2026-07-14"
   }
@@ -837,9 +867,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1768248/0000002488-26-000225.txt",
    "price_at_trade": 420.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.8
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 8.1
   },
   {
    "ticker": "AMD",
@@ -856,9 +886,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000225.txt",
    "price_at_trade": 420.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.8
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 8.1
   },
   {
    "ticker": "AMD",
@@ -875,9 +905,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1267376/0000002488-26-000215.txt",
    "price_at_trade": 503.41,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -18.9
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.7
   },
   {
    "ticker": "AMD",
@@ -894,9 +924,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000215.txt",
    "price_at_trade": 503.41,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -18.9
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.7
   },
   {
    "ticker": "AMD",
@@ -913,9 +943,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -932,9 +962,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -951,9 +981,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -970,9 +1000,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -989,9 +1019,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1008,9 +1038,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1027,9 +1057,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1046,9 +1076,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1065,9 +1095,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1084,9 +1114,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1103,9 +1133,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1122,9 +1152,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1141,9 +1171,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1160,9 +1190,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1179,9 +1209,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1198,9 +1228,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1217,9 +1247,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1236,9 +1266,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1255,9 +1285,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1274,9 +1304,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1293,9 +1323,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1312,9 +1342,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1331,9 +1361,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405109/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1350,9 +1380,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1369,9 +1399,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1388,9 +1418,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1407,9 +1437,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1426,9 +1456,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1445,9 +1475,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1464,9 +1494,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1483,9 +1513,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1502,9 +1532,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1521,9 +1551,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1540,9 +1570,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1559,9 +1589,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1578,9 +1608,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1597,9 +1627,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1616,9 +1646,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1635,9 +1665,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1654,9 +1684,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1673,9 +1703,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1692,9 +1722,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1711,9 +1741,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1730,9 +1760,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1749,9 +1779,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AMD",
@@ -1768,237 +1798,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000213.txt",
    "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 2400.0,
-   "price": 503.4,
-   "value": 1208160.0,
-   "shares_after": 351287.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 239.0,
-   "price": 504.41,
-   "value": 120553.99,
-   "shares_after": 351048.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 465.0,
-   "price": 505.7,
-   "value": 235150.5,
-   "shares_after": 350583.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 5974.0,
-   "price": 507.0,
-   "value": 3028818.0,
-   "shares_after": 344609.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 842.0,
-   "price": 507.5,
-   "value": 427315.0,
-   "shares_after": 343767.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 80.0,
-   "price": 508.2,
-   "value": 40656.0,
-   "shares_after": 343687.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1622864/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 2400.0,
-   "price": 503.4,
-   "value": 1208160.0,
-   "shares_after": 351287.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 239.0,
-   "price": 504.41,
-   "value": 120553.99,
-   "shares_after": 351048.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 465.0,
-   "price": 505.7,
-   "value": 235150.5,
-   "shares_after": 350583.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 5974.0,
-   "price": 507.0,
-   "value": 3028818.0,
-   "shares_after": 344609.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 842.0,
-   "price": 507.5,
-   "value": 427315.0,
-   "shares_after": 343767.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
-  },
-  {
-   "ticker": "AMD",
-   "company_name": "ADVANCED MICRO DEVICES INC",
-   "owner_name": "Norrod Forrest Eugene",
-   "owner_title": "EVP & GM DSG",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 80.0,
-   "price": 508.2,
-   "value": 40656.0,
-   "shares_after": 343687.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/0000002488-26-000211.txt",
-   "price_at_trade": 504.28,
-   "price_now": 408.5,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -19.0
+   "price_now": 454.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -9.9
   }
  ],
  "trump_trades": [
@@ -2015,8 +1817,8 @@
    "source_url": "https://www.benzinga.com/news/politics/26/05/52576337/trump-q1-2026-trade-disclosure-nvidia-amd-palantir-microsoft-oracle",
    "price_at_trade": 213.52,
    "price_basis": "average price over the period",
-   "price_now": 408.5,
-   "total_return_pct": 91.3
+   "price_now": 454.45,
+   "total_return_pct": 112.8
   }
  ],
  "trump_sponsor": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "SKYD",
  "company": {
   "name": "Skydance Corp",
@@ -8,8 +8,8 @@
   "industry": "Television Broadcasting Stations",
   "sector": "Telecom"
  },
- "price_now": 7.74,
- "price_date": "2026-12-14",
+ "price_now": 7.64,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,56 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Skydance Corporation Class B Common Stock",
+   "asset_type": "ST",
+   "ticker": "SKYD",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "Skydance Corp",
+   "sector": "Telecom",
+   "committee_overlap": [],
+   "price_at_trade": 6.2,
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 23.2,
+   "days_to_disclose": 25,
+   "late_filing": false
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "committee_overlap": [],
+   "ticker": "SKYD",
+   "est_shares": 1290.4,
+   "avg_price": 6.2,
+   "price_now": 7.64,
+   "est_position_value": 9859,
+   "total_return_pct": 23.2,
+   "total_return_usd": 1858,
+   "first_buy": "2026-11-20",
+   "last_trade": "2026-11-20"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "SKYD",
@@ -35,9 +83,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000521.txt",
    "price_at_trade": 6.93,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 11.7
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 10.2
   },
   {
    "ticker": "SKYD",
@@ -54,9 +102,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000521.txt",
    "price_at_trade": 6.93,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 11.7
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 10.2
   },
   {
    "ticker": "SKYD",
@@ -73,9 +121,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000520.txt",
    "price_at_trade": 6.45,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.0
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.4
   },
   {
    "ticker": "SKYD",
@@ -92,9 +140,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000520.txt",
    "price_at_trade": 6.45,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.0
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.4
   },
   {
    "ticker": "SKYD",
@@ -111,9 +159,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000513.txt",
    "price_at_trade": 6.45,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.0
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.4
   },
   {
    "ticker": "SKYD",
@@ -130,9 +178,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000513.txt",
    "price_at_trade": 6.45,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.0
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.4
   },
   {
    "ticker": "SKYD",
@@ -149,9 +197,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000515.txt",
    "price_at_trade": 6.52,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.7
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.2
   },
   {
    "ticker": "SKYD",
@@ -168,9 +216,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000515.txt",
    "price_at_trade": 6.52,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.7
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.2
   },
   {
    "ticker": "SKYD",
@@ -187,9 +235,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000513.txt",
    "price_at_trade": 6.44,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.2
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.6
   },
   {
    "ticker": "SKYD",
@@ -206,9 +254,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000513.txt",
    "price_at_trade": 6.44,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.2
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.6
   },
   {
    "ticker": "SKYD",
@@ -225,9 +273,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000510.txt",
    "price_at_trade": 6.53,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.5
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.0
   },
   {
    "ticker": "SKYD",
@@ -244,9 +292,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000510.txt",
    "price_at_trade": 6.53,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.5
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.0
   },
   {
    "ticker": "SKYD",
@@ -263,9 +311,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000510.txt",
    "price_at_trade": 6.5,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 19.1
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.5
   },
   {
    "ticker": "SKYD",
@@ -282,9 +330,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000510.txt",
    "price_at_trade": 6.5,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 19.1
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.5
   },
   {
    "ticker": "SKYD",
@@ -301,9 +349,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000503.txt",
    "price_at_trade": 6.2,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 24.8
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 23.2
   },
   {
    "ticker": "SKYD",
@@ -320,9 +368,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000503.txt",
    "price_at_trade": 6.2,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 24.8
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 23.2
   },
   {
    "ticker": "SKYD",
@@ -339,9 +387,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000503.txt",
    "price_at_trade": 6.34,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 22.1
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "SKYD",
@@ -358,9 +406,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000503.txt",
    "price_at_trade": 6.34,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 22.1
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "SKYD",
@@ -377,9 +425,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1447258/0000895345-26-000494.txt",
    "price_at_trade": 6.92,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 11.8
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 10.4
   },
   {
    "ticker": "SKYD",
@@ -396,9 +444,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/0000895345-26-000494.txt",
    "price_at_trade": 6.92,
-   "price_now": 7.74,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 11.8
+   "price_now": 7.64,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 10.4
   }
  ],
  "trump_trades": [],

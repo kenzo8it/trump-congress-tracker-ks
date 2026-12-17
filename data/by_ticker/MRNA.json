@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "MRNA",
  "company": {
   "name": "Moderna, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 227.18,
- "price_date": "2026-12-14",
+ "price_now": 220.83,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Moderna, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "MRNA",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "Moderna, Inc.",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 195.0,
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 13.2,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 242.08,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -6.2,
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.8,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 194.82,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.6,
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 13.4,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 174.38,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 30.3,
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 26.6,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -132,30 +162,14 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 174.38,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 30.3,
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 26.6,
    "days_to_disclose": 21,
    "late_filing": false
   }
  ],
  "congress_holders": [
-  {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "CA",
-   "committee_overlap": [],
-   "ticker": "MRNA",
-   "est_shares": 33.0,
-   "avg_price": 242.08,
-   "price_now": 227.18,
-   "est_position_value": 7508,
-   "total_return_pct": -6.2,
-   "total_return_usd": -493,
-   "first_buy": "2026-10-20",
-   "last_trade": "2026-10-20"
-  },
   {
    "name": "Maria Elvira Salazar",
    "party": "Republican",
@@ -165,10 +179,10 @@
    "ticker": "MRNA",
    "est_shares": 4.8,
    "avg_price": 174.38,
-   "price_now": 227.18,
-   "est_position_value": 1094,
-   "total_return_pct": 30.3,
-   "total_return_usd": 254,
+   "price_now": 220.83,
+   "est_position_value": 1063,
+   "total_return_pct": 26.6,
+   "total_return_usd": 224,
    "first_buy": "2026-08-19",
    "last_trade": "2026-09-24"
   }
@@ -189,9 +203,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -208,9 +222,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -227,9 +241,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -246,9 +260,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -265,9 +279,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -284,9 +298,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -303,9 +317,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -322,9 +336,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -341,9 +355,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -360,9 +374,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -379,9 +393,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -398,9 +412,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -417,9 +431,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -436,9 +450,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -455,9 +469,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -474,9 +488,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -493,9 +507,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -512,9 +526,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -531,9 +545,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -550,9 +564,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -569,9 +583,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -588,9 +602,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -607,9 +621,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -626,9 +640,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -645,9 +659,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -664,9 +678,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000224.txt",
    "price_at_trade": 245.96,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.6
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "MRNA",
@@ -683,9 +697,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -702,9 +716,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -721,9 +735,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -740,9 +754,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -759,9 +773,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -778,9 +792,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000210.txt",
    "price_at_trade": 206.8,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 9.9
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "MRNA",
@@ -797,9 +811,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/0001682852-26-000210.txt",
    "price_at_trade": 215.27,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.5
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 2.6
   },
   {
    "ticker": "MRNA",
@@ -816,9 +830,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1760669/0001682852-26-000210.txt",
    "price_at_trade": 215.27,
-   "price_now": 227.18,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.5
+   "price_now": 220.83,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 2.6
   }
  ],
  "trump_trades": [],

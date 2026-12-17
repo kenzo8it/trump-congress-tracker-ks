@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "CBZ",
  "company": {},
  "price_now": 54.98,
@@ -12,6 +12,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Josh Gottheimer",
+   "state_district": "NJ05",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+   "owner": "joint",
+   "asset": "CBIZ, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "CBZ",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-03",
+   "notified_date": "2026-12-04",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "G000583",
+   "party": "Democrat",
+   "state": "NJ",
+   "company_name": "CBIZ, Inc. Common Stock",
+   "sector": null,
+   "committee_overlap": [],
+   "price_at_trade": 54.98,
+   "price_now": 54.98,
+   "price_now_date": "2026-10-30",
+   "total_return_pct": 0.0,
+   "days_to_disclose": 42,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",

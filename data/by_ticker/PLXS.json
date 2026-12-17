@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "PLXS",
  "company": {
   "name": "PLEXUS CORP",
@@ -8,8 +8,8 @@
   "industry": "Printed Circuit Boards",
   "sector": "Technology"
  },
- "price_now": 185.0,
- "price_date": "2026-12-14",
+ "price_now": 193.16,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -35,9 +35,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1374160/0001374160-26-000008.txt",
    "price_at_trade": 200.91,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.9
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "PLXS",
@@ -54,9 +54,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001374160-26-000008.txt",
    "price_at_trade": 200.91,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.9
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "PLXS",
@@ -73,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707073/0001707073-26-000009.txt",
    "price_at_trade": 200.91,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.9
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "PLXS",
@@ -92,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001707073-26-000009.txt",
    "price_at_trade": 200.91,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.9
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "PLXS",
@@ -111,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1990156/0001990156-26-000006.txt",
    "price_at_trade": 202.45,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -8.6
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -4.6
   },
   {
    "ticker": "PLXS",
@@ -130,8 +130,65 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001990156-26-000006.txt",
    "price_at_trade": 202.45,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -4.6
+  },
+  {
+   "ticker": "PLXS",
+   "company_name": "PLEXUS CORP",
+   "owner_name": "Kelsey Todd P.",
+   "owner_title": "Director, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-18",
+   "reported_date": "2026-11-20",
+   "shares": 960.0,
+   "price": 209.4856,
+   "value": 201106.18,
+   "shares_after": 61928.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
+   "price_at_trade": 211.22,
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.6
+  },
+  {
+   "ticker": "PLXS",
+   "company_name": "PLEXUS CORP",
+   "owner_name": "Kelsey Todd P.",
+   "owner_title": "Director, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-18",
+   "reported_date": "2026-11-20",
+   "shares": 460.0,
+   "price": 209.983,
+   "value": 96592.18,
+   "shares_after": 61468.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
+   "price_at_trade": 211.22,
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.6
+  },
+  {
+   "ticker": "PLXS",
+   "company_name": "PLEXUS CORP",
+   "owner_name": "Kelsey Todd P.",
+   "owner_title": "Director, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-11-18",
+   "reported_date": "2026-11-20",
+   "shares": 80.0,
+   "price": 211.165,
+   "value": 16893.2,
+   "shares_after": 61388.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
+   "price_at_trade": 211.22,
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
    "total_return_pct": -8.6
   },
   {
@@ -147,68 +204,11 @@
    "value": 201106.18,
    "shares_after": 61928.0,
    "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
-   "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
-  },
-  {
-   "ticker": "PLXS",
-   "company_name": "PLEXUS CORP",
-   "owner_name": "Kelsey Todd P.",
-   "owner_title": "Director, President & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-18",
-   "reported_date": "2026-11-20",
-   "shares": 460.0,
-   "price": 209.983,
-   "value": 96592.18,
-   "shares_after": 61468.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
-   "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
-  },
-  {
-   "ticker": "PLXS",
-   "company_name": "PLEXUS CORP",
-   "owner_name": "Kelsey Todd P.",
-   "owner_title": "Director, President & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-18",
-   "reported_date": "2026-11-20",
-   "shares": 80.0,
-   "price": 211.165,
-   "value": 16893.2,
-   "shares_after": 61388.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1411282/0001411282-26-000027.txt",
-   "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
-  },
-  {
-   "ticker": "PLXS",
-   "company_name": "PLEXUS CORP",
-   "owner_name": "Kelsey Todd P.",
-   "owner_title": "Director, President & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-18",
-   "reported_date": "2026-11-20",
-   "shares": 960.0,
-   "price": 209.4856,
-   "value": 201106.18,
-   "shares_after": 61928.0,
-   "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001411282-26-000027.txt",
    "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.6
   },
   {
    "ticker": "PLXS",
@@ -225,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001411282-26-000027.txt",
    "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.6
   },
   {
    "ticker": "PLXS",
@@ -244,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/785786/0001411282-26-000027.txt",
    "price_at_trade": 211.22,
-   "price_now": 185.0,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -12.4
+   "price_now": 193.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -8.6
   }
  ],
  "trump_trades": [],

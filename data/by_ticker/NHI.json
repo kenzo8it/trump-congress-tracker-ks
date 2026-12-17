@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "NHI",
  "company": {
   "name": "NATIONAL HEALTH INVESTORS INC",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 63.4,
- "price_date": "2026-12-14",
+ "price_now": 60.98,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "National Health Investors, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "NHI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-12",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "NATIONAL HEALTH INVESTORS INC",
+   "sector": "Real Estate",
+   "committee_overlap": [],
+   "price_at_trade": 64.55,
+   "price_now": 60.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -5.5,
+   "days_to_disclose": 33,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 74.27,
-   "price_now": 63.4,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -14.6,
+   "price_now": 60.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -17.9,
    "days_to_disclose": 56,
    "late_filing": true
   },
@@ -72,9 +102,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 77.48,
-   "price_now": 63.4,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -18.2,
+   "price_now": 60.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -21.3,
    "days_to_disclose": 29,
    "late_filing": false
   }
@@ -87,14 +117,14 @@
    "state": "CA",
    "committee_overlap": [],
    "ticker": "NHI",
-   "est_shares": 211.0,
-   "avg_price": 75.84,
-   "price_now": 63.4,
-   "est_position_value": 13376,
-   "total_return_pct": -16.4,
-   "total_return_usd": -2625,
+   "est_shares": 334.9,
+   "avg_price": 71.66,
+   "price_now": 60.98,
+   "est_position_value": 20424,
+   "total_return_pct": -14.9,
+   "total_return_usd": -3578,
    "first_buy": "2026-01-15",
-   "last_trade": "2026-07-10"
+   "last_trade": "2026-11-12"
   }
  ],
  "insider_trades": [
@@ -113,9 +143,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1410716/0000877860-26-000233.txt",
    "price_at_trade": 59.98,
-   "price_now": 63.4,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.7
+   "price_now": 60.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.7
   },
   {
    "ticker": "NHI",
@@ -132,9 +162,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/877860/0000877860-26-000233.txt",
    "price_at_trade": 59.98,
-   "price_now": 63.4,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.7
+   "price_now": 60.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.7
   }
  ],
  "trump_trades": [],

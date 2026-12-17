@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "UFPI",
  "company": {
   "name": "UFP INDUSTRIES INC",
@@ -8,8 +8,8 @@
   "industry": "Sawmills & Planting Mills, General",
   "sector": "Other"
  },
- "price_now": 75.73,
- "price_date": "2026-12-14",
+ "price_now": 71.08,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "UFP Industries, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "UFPI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-12-01",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "UFP INDUSTRIES INC",
+   "sector": "Other",
+   "committee_overlap": [],
+   "price_at_trade": 81.72,
+   "price_now": 71.08,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -13.0,
+   "days_to_disclose": 14,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 98.2,
-   "price_now": 75.73,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -22.9,
+   "price_now": 71.08,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -27.6,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 90.52,
-   "price_now": 75.73,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -16.3,
+   "price_now": 71.08,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -21.5,
    "days_to_disclose": 39,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 89.96,
-   "price_now": 75.73,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -15.8,
+   "price_now": 71.08,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -21.0,
    "days_to_disclose": 19,
    "late_filing": false
   }
@@ -117,14 +147,14 @@
    "state": "CA",
    "committee_overlap": [],
    "ticker": "UFPI",
-   "est_shares": 81.5,
-   "avg_price": 98.2,
-   "price_now": 75.73,
-   "est_position_value": 6170,
-   "total_return_pct": -22.9,
-   "total_return_usd": -1831,
+   "est_shares": 179.4,
+   "avg_price": 89.21,
+   "price_now": 71.08,
+   "est_position_value": 12750,
+   "total_return_pct": -20.3,
+   "total_return_usd": -3251,
    "first_buy": "2026-03-03",
-   "last_trade": "2026-03-03"
+   "last_trade": "2026-12-01"
   }
  ],
  "insider_trades": [],

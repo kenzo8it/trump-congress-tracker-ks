@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "VLTO",
  "company": {
   "name": "Veralto Corp",
@@ -8,8 +8,8 @@
   "industry": "Instruments For Meas & Testing of  Electricity & Elec Signals",
   "sector": "Technology"
  },
- "price_now": 116.52,
- "price_date": "2026-12-14",
+ "price_now": 114.6,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Veralto Corp Common Stock",
+   "asset_type": "ST",
+   "ticker": "VLTO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-11-17",
+   "notified_date": "2026-12-11",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "Veralto Corp",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 118.38,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.2,
+   "days_to_disclose": 28,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Mark Tedford",
@@ -42,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 98.64,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.1,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 16.2,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 97.55,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 19.4,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.5,
    "days_to_disclose": 18,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 96.98,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.1,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 18.2,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 86.08,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 35.4,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 33.1,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -162,9 +192,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 86.33,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 35.0,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.8,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -192,9 +222,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 87.38,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 33.3,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 31.1,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -222,9 +252,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 90.59,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.6,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 26.5,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -252,9 +282,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 88.48,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 31.7,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 29.5,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -282,9 +312,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 98.29,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.5,
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 16.6,
    "days_to_disclose": 16,
    "late_filing": false
   }
@@ -297,14 +327,14 @@
    "state": "CA",
    "committee_overlap": [],
    "ticker": "VLTO",
-   "est_shares": 455.9,
+   "est_shares": 181.4,
    "avg_price": 87.74,
-   "price_now": 116.52,
-   "est_position_value": 53123,
-   "total_return_pct": 32.8,
-   "total_return_usd": 13120,
+   "price_now": 114.6,
+   "est_position_value": 20785,
+   "total_return_pct": 30.6,
+   "total_return_usd": 4871,
    "first_buy": "2026-04-06",
-   "last_trade": "2026-06-24"
+   "last_trade": "2026-11-17"
   }
  ],
  "insider_trades": [
@@ -323,9 +353,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967680/0001991636-26-000008.txt",
    "price_at_trade": 119.25,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.3
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "VLTO",
@@ -342,9 +372,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967680/0001991684-26-000006.txt",
    "price_at_trade": 119.25,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.3
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "VLTO",
@@ -361,9 +391,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1991636/0001991636-26-000008.txt",
    "price_at_trade": 119.25,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.3
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   },
   {
    "ticker": "VLTO",
@@ -380,9 +410,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1991684/0001991684-26-000006.txt",
    "price_at_trade": 119.25,
-   "price_now": 116.52,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.3
+   "price_now": 114.6,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.9
   }
  ],
  "trump_trades": [],

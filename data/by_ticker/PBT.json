@@ -1,0 +1,74 @@
+{
+ "updated": "2026-12-17T02:38+00:00",
+ "ticker": "PBT",
+ "company": {
+  "name": "PBT Land & Minerals, Inc.",
+  "cik": 2142855,
+  "sic": 6792,
+  "industry": "Oil Royalty Traders",
+  "sector": "Financials"
+ },
+ "price_now": 25.37,
+ "price_date": "2026-12-16",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "PBT Land and Minerals, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "PBT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-23",
+   "notified_date": "2026-12-15",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "PBT Land & Minerals, Inc.",
+   "sector": "Financials",
+   "committee_overlap": [],
+   "price_at_trade": 28.24,
+   "price_now": 25.37,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -10.2,
+   "days_to_disclose": 22,
+   "late_filing": false
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "committee_overlap": [],
+   "ticker": "PBT",
+   "est_shares": 283.3,
+   "avg_price": 28.24,
+   "price_now": 25.37,
+   "est_position_value": 7187,
+   "total_return_pct": -10.2,
+   "total_return_usd": -813,
+   "first_buy": "2026-11-23",
+   "last_trade": "2026-11-23"
+  }
+ ],
+ "insider_trades": [],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

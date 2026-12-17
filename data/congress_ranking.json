@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -15,31 +15,9 @@
    "chamber": "House",
    "state": "NY",
    "positions": 1,
-   "est_portfolio_value": 14537,
-   "total_return_pct": 81.7,
-   "total_return_usd": 6536
-  },
-  {
-   "bioguide": "C001055",
-   "name": "Ed Case",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "HI",
-   "positions": 1,
-   "est_portfolio_value": 118299,
-   "total_return_pct": 34.4,
-   "total_return_usd": 30293
-  },
-  {
-   "bioguide": "L000595",
-   "name": "Julia Letlow",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "LA",
-   "positions": 68,
-   "est_portfolio_value": 741051,
-   "total_return_pct": 30.8,
-   "total_return_usd": 174609
+   "est_portfolio_value": 14286,
+   "total_return_pct": 78.6,
+   "total_return_usd": 6285
   },
   {
    "bioguide": "G000591",
@@ -48,9 +26,31 @@
    "chamber": "House",
    "state": "MS",
    "positions": 1,
-   "est_portfolio_value": 10058,
-   "total_return_pct": 25.7,
-   "total_return_usd": 2058
+   "est_portfolio_value": 10795,
+   "total_return_pct": 34.9,
+   "total_return_usd": 2795
+  },
+  {
+   "bioguide": "C001055",
+   "name": "Ed Case",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "HI",
+   "positions": 1,
+   "est_portfolio_value": 116130,
+   "total_return_pct": 32.0,
+   "total_return_usd": 28124
+  },
+  {
+   "bioguide": "L000595",
+   "name": "Julia Letlow",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "LA",
+   "positions": 68,
+   "est_portfolio_value": 747698,
+   "total_return_pct": 32.0,
+   "total_return_usd": 181267
   },
   {
    "bioguide": "M001217",
@@ -59,9 +59,9 @@
    "chamber": "House",
    "state": "FL",
    "positions": 28,
-   "est_portfolio_value": 785927,
-   "total_return_pct": 23.1,
-   "total_return_usd": 147551
+   "est_portfolio_value": 797289,
+   "total_return_pct": 24.9,
+   "total_return_usd": 158917
   },
   {
    "bioguide": "W000798",
@@ -70,9 +70,9 @@
    "chamber": "House",
    "state": "MI",
    "positions": 12,
-   "est_portfolio_value": 366337,
-   "total_return_pct": 18.7,
-   "total_return_usd": 57665
+   "est_portfolio_value": 362140,
+   "total_return_pct": 17.3,
+   "total_return_usd": 53468
   },
   {
    "bioguide": "D000032",
@@ -81,31 +81,20 @@
    "chamber": "House",
    "state": "FL",
    "positions": 13,
-   "est_portfolio_value": 219145,
-   "total_return_pct": 15.0,
-   "total_return_usd": 28597
+   "est_portfolio_value": 221387,
+   "total_return_pct": 16.2,
+   "total_return_usd": 30839
   },
   {
-   "bioguide": "L000566",
-   "name": "Robert E. Latta",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "OH",
-   "positions": 1,
-   "est_portfolio_value": 71977,
-   "total_return_pct": 11.6,
-   "total_return_usd": 7475
-  },
-  {
-   "bioguide": "D000399",
-   "name": "Lloyd Doggett",
+   "bioguide": "J000309",
+   "name": "Jonathan L. Jackson",
    "party": "Democrat",
    "chamber": "House",
-   "state": "TX",
-   "positions": 6,
-   "est_portfolio_value": 213814,
-   "total_return_pct": 11.4,
-   "total_return_usd": 21802
+   "state": "IL",
+   "positions": 13,
+   "est_portfolio_value": 547888,
+   "total_return_pct": 10.1,
+   "total_return_usd": 50385
   },
   {
    "bioguide": "S001212",
@@ -119,26 +108,26 @@
    "total_return_usd": 3174
   },
   {
-   "bioguide": "J000309",
-   "name": "Jonathan L. Jackson",
+   "bioguide": "D000399",
+   "name": "Lloyd Doggett",
    "party": "Democrat",
    "chamber": "House",
-   "state": "IL",
-   "positions": 13,
-   "est_portfolio_value": 541528,
-   "total_return_pct": 8.9,
-   "total_return_usd": 44031
+   "state": "TX",
+   "positions": 6,
+   "est_portfolio_value": 210212,
+   "total_return_pct": 9.5,
+   "total_return_usd": 18200
   },
   {
-   "bioguide": "F000472",
-   "name": "Scott Franklin",
+   "bioguide": "L000566",
+   "name": "Robert E. Latta",
    "party": "Republican",
    "chamber": "House",
-   "state": "FL",
-   "positions": 4,
-   "est_portfolio_value": 52197,
-   "total_return_pct": 8.7,
-   "total_return_usd": 4195
+   "state": "OH",
+   "positions": 1,
+   "est_portfolio_value": 70304,
+   "total_return_pct": 9.0,
+   "total_return_usd": 5801
   },
   {
    "bioguide": "M001208",
@@ -147,20 +136,9 @@
    "chamber": "House",
    "state": "GA",
    "positions": 20,
-   "est_portfolio_value": 126383,
-   "total_return_pct": 7.9,
-   "total_return_usd": 9236
-  },
-  {
-   "bioguide": "F000485",
-   "name": "Clay Fuller",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "GA",
-   "positions": 3,
-   "est_portfolio_value": 78548,
-   "total_return_pct": 7.6,
-   "total_return_usd": 5547
+   "est_portfolio_value": 125166,
+   "total_return_pct": 6.8,
+   "total_return_usd": 8017
   },
   {
    "bioguide": "T000493",
@@ -169,9 +147,31 @@
    "chamber": "House",
    "state": "OK",
    "positions": 1,
-   "est_portfolio_value": 8527,
-   "total_return_pct": 6.6,
-   "total_return_usd": 527
+   "est_portfolio_value": 8501,
+   "total_return_pct": 6.2,
+   "total_return_usd": 500
+  },
+  {
+   "bioguide": "F000485",
+   "name": "Clay Fuller",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "positions": 3,
+   "est_portfolio_value": 77171,
+   "total_return_pct": 5.7,
+   "total_return_usd": 4168
+  },
+  {
+   "bioguide": "F000472",
+   "name": "Scott Franklin",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "FL",
+   "positions": 4,
+   "est_portfolio_value": 50484,
+   "total_return_pct": 5.2,
+   "total_return_usd": 2482
   },
   {
    "bioguide": "M001232",
@@ -180,9 +180,20 @@
    "chamber": "House",
    "state": "MD",
    "positions": 3,
-   "est_portfolio_value": 81084,
-   "total_return_pct": 4.7,
-   "total_return_usd": 3633
+   "est_portfolio_value": 80382,
+   "total_return_pct": 3.8,
+   "total_return_usd": 2931
+  },
+  {
+   "bioguide": "C001123",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "positions": 263,
+   "est_portfolio_value": 5315624,
+   "total_return_pct": 2.7,
+   "total_return_usd": 140470
   },
   {
    "bioguide": "T000490",
@@ -191,42 +202,9 @@
    "chamber": "House",
    "state": "OH",
    "positions": 21,
-   "est_portfolio_value": 616903,
-   "total_return_pct": 2.8,
-   "total_return_usd": 16742
-  },
-  {
-   "bioguide": "C001123",
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "CA",
-   "positions": 268,
-   "est_portfolio_value": 5209158,
-   "total_return_pct": 2.5,
-   "total_return_usd": 125086
-  },
-  {
-   "bioguide": "W000816",
-   "name": "Roger Williams",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "TX",
-   "positions": 2,
-   "est_portfolio_value": 16391,
-   "total_return_pct": 2.4,
-   "total_return_usd": 390
-  },
-  {
-   "bioguide": "P000048",
-   "name": "August Pfluger",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "TX",
-   "positions": 5,
-   "est_portfolio_value": 165640,
-   "total_return_pct": 1.9,
-   "total_return_usd": 3136
+   "est_portfolio_value": 611260,
+   "total_return_pct": 1.8,
+   "total_return_usd": 11098
   },
   {
    "bioguide": "J000310",
@@ -235,20 +213,31 @@
    "chamber": "House",
    "state": "TX",
    "positions": 17,
-   "est_portfolio_value": 130476,
-   "total_return_pct": 0.8,
-   "total_return_usd": 1016
+   "est_portfolio_value": 130048,
+   "total_return_pct": 0.5,
+   "total_return_usd": 587
   },
   {
-   "bioguide": "L000560",
-   "name": "Rick Larsen",
-   "party": "Democrat",
+   "bioguide": "W000816",
+   "name": "Roger Williams",
+   "party": "Republican",
    "chamber": "House",
-   "state": "WA",
-   "positions": 11,
-   "est_portfolio_value": 88303,
-   "total_return_pct": 0.3,
-   "total_return_usd": 300
+   "state": "TX",
+   "positions": 2,
+   "est_portfolio_value": 15966,
+   "total_return_pct": -0.2,
+   "total_return_usd": -35
+  },
+  {
+   "bioguide": "P000048",
+   "name": "August Pfluger",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "TX",
+   "positions": 5,
+   "est_portfolio_value": 162023,
+   "total_return_pct": -0.3,
+   "total_return_usd": -478
   },
   {
    "bioguide": "K000375",
@@ -257,9 +246,9 @@
    "chamber": "House",
    "state": "MA",
    "positions": 2,
-   "est_portfolio_value": 77856,
-   "total_return_pct": -0.2,
-   "total_return_usd": -131
+   "est_portfolio_value": 77153,
+   "total_return_pct": -1.1,
+   "total_return_usd": -832
   },
   {
    "bioguide": "K000398",
@@ -268,9 +257,9 @@
    "chamber": "House",
    "state": "NJ",
    "positions": 9,
-   "est_portfolio_value": 144838,
-   "total_return_pct": -0.4,
-   "total_return_usd": -629
+   "est_portfolio_value": 143357,
+   "total_return_pct": -1.4,
+   "total_return_usd": -2109
   },
   {
    "bioguide": "H001096",
@@ -279,20 +268,9 @@
    "chamber": "House",
    "state": "WY",
    "positions": 41,
-   "est_portfolio_value": 618150,
-   "total_return_pct": -3.0,
-   "total_return_usd": -18802
-  },
-  {
-   "bioguide": "G000583",
-   "name": "Josh Gottheimer",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "NJ",
-   "positions": 35,
-   "est_portfolio_value": 1493649,
-   "total_return_pct": -3.5,
-   "total_return_usd": -53935
+   "est_portfolio_value": 613689,
+   "total_return_pct": -3.7,
+   "total_return_usd": -23257
   },
   {
    "bioguide": "N000189",
@@ -301,20 +279,9 @@
    "chamber": "House",
    "state": "WA",
    "positions": 22,
-   "est_portfolio_value": 165023,
-   "total_return_pct": -3.7,
-   "total_return_usd": -6314
-  },
-  {
-   "bioguide": "M001205",
-   "name": "Carol D. Miller",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "WV",
-   "positions": 1,
-   "est_portfolio_value": 30616,
-   "total_return_pct": -5.8,
-   "total_return_usd": -1885
+   "est_portfolio_value": 163720,
+   "total_return_pct": -4.4,
+   "total_return_usd": -7613
   },
   {
    "bioguide": "A000372",
@@ -323,9 +290,20 @@
    "chamber": "House",
    "state": "GA",
    "positions": 6,
-   "est_portfolio_value": 90553,
-   "total_return_pct": -6.2,
-   "total_return_usd": -5951
+   "est_portfolio_value": 91182,
+   "total_return_pct": -5.5,
+   "total_return_usd": -5323
+  },
+  {
+   "bioguide": "M001205",
+   "name": "Carol D. Miller",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "WV",
+   "positions": 1,
+   "est_portfolio_value": 30722,
+   "total_return_pct": -5.5,
+   "total_return_usd": -1778
   },
   {
    "bioguide": "S000168",
@@ -334,64 +312,9 @@
    "chamber": "House",
    "state": "FL",
    "positions": 43,
-   "est_portfolio_value": 1040245,
-   "total_return_pct": -7.1,
-   "total_return_usd": -79632
-  },
-  {
-   "bioguide": "F000450",
-   "name": "Virginia Foxx",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "NC",
-   "positions": 1,
-   "est_portfolio_value": 7415,
+   "est_portfolio_value": 1038645,
    "total_return_pct": -7.3,
-   "total_return_usd": -585
-  },
-  {
-   "bioguide": "C001068",
-   "name": "Steve Cohen",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "TN",
-   "positions": 2,
-   "est_portfolio_value": 14780,
-   "total_return_pct": -7.6,
-   "total_return_usd": -1220
-  },
-  {
-   "bioguide": "J000307",
-   "name": "John James",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "MI",
-   "positions": 1,
-   "est_portfolio_value": 29673,
-   "total_return_pct": -8.7,
-   "total_return_usd": -2827
-  },
-  {
-   "bioguide": "D000624",
-   "name": "Debbie Dingell",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "MI",
-   "positions": 1,
-   "est_portfolio_value": 7159,
-   "total_return_pct": -10.5,
-   "total_return_usd": -841
-  },
-  {
-   "bioguide": "F000110",
-   "name": "Cleo Fields",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "LA",
-   "positions": 14,
-   "est_portfolio_value": 3428991,
-   "total_return_pct": -10.8,
-   "total_return_usd": -414538
+   "total_return_usd": -81235
   },
   {
    "bioguide": "S001214",
@@ -400,20 +323,75 @@
    "chamber": "House",
    "state": "FL",
    "positions": 1,
-   "est_portfolio_value": 7017,
-   "total_return_pct": -12.3,
-   "total_return_usd": -983
+   "est_portfolio_value": 7405,
+   "total_return_pct": -7.4,
+   "total_return_usd": -595
   },
   {
-   "bioguide": "M001236",
-   "name": "Tim Moore",
+   "bioguide": "J000307",
+   "name": "John James",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "MI",
+   "positions": 1,
+   "est_portfolio_value": 29726,
+   "total_return_pct": -8.5,
+   "total_return_usd": -2775
+  },
+  {
+   "bioguide": "C001068",
+   "name": "Steve Cohen",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "TN",
+   "positions": 2,
+   "est_portfolio_value": 14564,
+   "total_return_pct": -9.0,
+   "total_return_usd": -1436
+  },
+  {
+   "bioguide": "F000110",
+   "name": "Cleo Fields",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "LA",
+   "positions": 14,
+   "est_portfolio_value": 3476175,
+   "total_return_pct": -9.6,
+   "total_return_usd": -367357
+  },
+  {
+   "bioguide": "F000450",
+   "name": "Virginia Foxx",
    "party": "Republican",
    "chamber": "House",
    "state": "NC",
-   "positions": 10,
-   "est_portfolio_value": 265572,
-   "total_return_pct": -16.2,
-   "total_return_usd": -51372
+   "positions": 1,
+   "est_portfolio_value": 7212,
+   "total_return_pct": -9.9,
+   "total_return_usd": -789
+  },
+  {
+   "bioguide": "D000624",
+   "name": "Debbie Dingell",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "MI",
+   "positions": 1,
+   "est_portfolio_value": 7098,
+   "total_return_pct": -11.3,
+   "total_return_usd": -903
+  },
+  {
+   "bioguide": "G000583",
+   "name": "Josh Gottheimer",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "NJ",
+   "positions": 35,
+   "est_portfolio_value": 1492507,
+   "total_return_pct": -13.6,
+   "total_return_usd": -234091
   },
   {
    "bioguide": "P000197",
@@ -422,9 +400,9 @@
    "chamber": "House",
    "state": "CA",
    "positions": 7,
-   "est_portfolio_value": 12043954,
-   "total_return_pct": -18.5,
-   "total_return_usd": -2731053
+   "est_portfolio_value": 12717841,
+   "total_return_pct": -13.9,
+   "total_return_usd": -2057167
   },
   {
    "bioguide": "R000619",
@@ -433,9 +411,9 @@
    "chamber": "House",
    "state": "OH",
    "positions": 9,
-   "est_portfolio_value": 59530,
-   "total_return_pct": -18.7,
-   "total_return_usd": -13651
+   "est_portfolio_value": 61486,
+   "total_return_pct": -16.0,
+   "total_return_usd": -11692
   },
   {
    "bioguide": "M001239",
@@ -444,9 +422,20 @@
    "chamber": "House",
    "state": "VA",
    "positions": 9,
-   "est_portfolio_value": 83866,
-   "total_return_pct": -18.9,
-   "total_return_usd": -19548
+   "est_portfolio_value": 86134,
+   "total_return_pct": -16.7,
+   "total_return_usd": -17281
+  },
+  {
+   "bioguide": "M001236",
+   "name": "Tim Moore",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "NC",
+   "positions": 10,
+   "est_portfolio_value": 262212,
+   "total_return_pct": -17.3,
+   "total_return_usd": -54730
   },
   {
    "bioguide": "T000480",
@@ -455,9 +444,9 @@
    "chamber": "House",
    "state": "SC",
    "positions": 1,
-   "est_portfolio_value": 114507,
-   "total_return_pct": -23.7,
-   "total_return_usd": -35494
+   "est_portfolio_value": 36793,
+   "total_return_pct": -23.5,
+   "total_return_usd": -11320
   },
   {
    "bioguide": "M001204",
@@ -466,20 +455,9 @@
    "chamber": "House",
    "state": "PA",
    "positions": 1,
-   "est_portfolio_value": 24810,
-   "total_return_pct": -23.7,
-   "total_return_usd": -7690
-  },
-  {
-   "bioguide": "M001136",
-   "name": "Lisa C. McClain",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "MI",
-   "positions": 44,
-   "est_portfolio_value": 137060,
-   "total_return_pct": -25.4,
-   "total_return_usd": -46742
+   "est_portfolio_value": 24854,
+   "total_return_pct": -23.5,
+   "total_return_usd": -7646
   },
   {
    "bioguide": "L000597",
@@ -488,9 +466,20 @@
    "chamber": "House",
    "state": "FL",
    "positions": 1,
-   "est_portfolio_value": 22622,
-   "total_return_pct": -30.4,
-   "total_return_usd": -9878
+   "est_portfolio_value": 23628,
+   "total_return_pct": -27.3,
+   "total_return_usd": -8872
+  },
+  {
+   "bioguide": "M001136",
+   "name": "Lisa C. McClain",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "MI",
+   "positions": 44,
+   "est_portfolio_value": 133320,
+   "total_return_pct": -27.5,
+   "total_return_usd": -50487
   },
   {
    "bioguide": "E000296",
@@ -499,9 +488,9 @@
    "chamber": "House",
    "state": "PA",
    "positions": 1,
-   "est_portfolio_value": 5551,
-   "total_return_pct": -30.6,
-   "total_return_usd": -2449
+   "est_portfolio_value": 5536,
+   "total_return_pct": -30.8,
+   "total_return_usd": -2465
   },
   {
    "bioguide": "B001325",
@@ -510,9 +499,9 @@
    "chamber": "House",
    "state": "SC",
    "positions": 1,
-   "est_portfolio_value": 111065,
-   "total_return_pct": -36.5,
-   "total_return_usd": -63936
+   "est_portfolio_value": 104561,
+   "total_return_pct": -40.3,
+   "total_return_usd": -70439
   },
   {
    "bioguide": "G000603",
@@ -521,9 +510,20 @@
    "chamber": "House",
    "state": "TX",
    "positions": 1,
-   "est_portfolio_value": 13622,
-   "total_return_pct": -58.1,
-   "total_return_usd": -18879
+   "est_portfolio_value": 12824,
+   "total_return_pct": -60.5,
+   "total_return_usd": -19676
+  },
+  {
+   "bioguide": "L000560",
+   "name": "Rick Larsen",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "WA",
+   "positions": 11,
+   "est_portfolio_value": 88035,
+   "total_return_pct": 0.0,
+   "total_return_usd": 27
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "KLAC",
  "company": {
   "name": "KLA CORP",
@@ -8,8 +8,8 @@
   "industry": "Optical Instruments & Lenses",
   "sector": "Technology"
  },
- "price_now": 135.3,
- "price_date": "2026-12-14",
+ "price_now": 140.91,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "KLA Corporation - Common Stock",
+   "asset_type": "ST",
+   "ticker": "KLAC",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "KLA CORP",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 126.87,
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 11.1,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "William R. Keating",
@@ -42,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 138.28,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -2.2,
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.9,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -74,9 +104,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 265.49,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -49.0,
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -46.9,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -106,9 +136,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 177.84,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -23.9,
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -20.8,
    "days_to_disclose": 216,
    "late_filing": true
   },
@@ -138,9 +168,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 166.58,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -18.8,
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -15.4,
    "days_to_disclose": 23,
    "late_filing": false
   }
@@ -157,12 +187,28 @@
    "ticker": "KLAC",
    "est_shares": 30.1,
    "avg_price": 265.49,
-   "price_now": 135.3,
-   "est_position_value": 4077,
-   "total_return_pct": -49.0,
-   "total_return_usd": -3923,
+   "price_now": 140.91,
+   "est_position_value": 4246,
+   "total_return_pct": -46.9,
+   "total_return_usd": -3754,
    "first_buy": "2026-07-01",
    "last_trade": "2026-07-01"
+  },
+  {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "committee_overlap": [],
+   "ticker": "KLAC",
+   "est_shares": 63.1,
+   "avg_price": 126.87,
+   "price_now": 140.91,
+   "est_position_value": 8886,
+   "total_return_pct": 11.1,
+   "total_return_usd": 885,
+   "first_buy": "2026-11-20",
+   "last_trade": "2026-11-20"
   },
   {
    "name": "Harriet M. Hageman",
@@ -175,10 +221,10 @@
    "ticker": "KLAC",
    "est_shares": 45.0,
    "avg_price": 177.84,
-   "price_now": 135.3,
-   "est_position_value": 6087,
-   "total_return_pct": -23.9,
-   "total_return_usd": -1914,
+   "price_now": 140.91,
+   "est_position_value": 6339,
+   "total_return_pct": -20.8,
+   "total_return_usd": -1661,
    "first_buy": "2026-04-21",
    "last_trade": "2026-04-21"
   }
@@ -199,9 +245,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1582049/0001193125-26-497462.txt",
    "price_at_trade": 135.3,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 0.0
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "KLAC",
@@ -218,9 +264,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/319201/0001193125-26-497462.txt",
    "price_at_trade": 135.3,
-   "price_now": 135.3,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 0.0
+   "price_now": 140.91,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 4.1
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "NWS",
  "company": {
   "name": "NEWS CORP",
@@ -8,8 +8,8 @@
   "industry": "Newspapers: Publishing or  Publishing & Printing",
   "sector": "Other"
  },
- "price_now": 29.2,
- "price_date": "2026-12-14",
+ "price_now": 28.96,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "News Corporation - Class B Common Stock",
+   "asset_type": "ST",
+   "ticker": "NWS",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "NEWS CORP",
+   "sector": "Other",
+   "committee_overlap": [],
+   "price_at_trade": 27.87,
+   "price_now": 28.96,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 3.9,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,31 +72,14 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 28.74,
-   "price_now": 29.2,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 1.6,
+   "price_now": 28.96,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.8,
    "days_to_disclose": 24,
    "late_filing": false
   }
  ],
- "congress_holders": [
-  {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "CA",
-   "committee_overlap": [],
-   "ticker": "NWS",
-   "est_shares": 278.4,
-   "avg_price": 28.74,
-   "price_now": 29.2,
-   "est_position_value": 8129,
-   "total_return_pct": 1.6,
-   "total_return_usd": 128,
-   "first_buy": "2026-04-14",
-   "last_trade": "2026-04-14"
-  }
- ],
+ "congress_holders": [],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

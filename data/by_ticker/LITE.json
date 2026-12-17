@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "LITE",
  "company": {
   "name": "Lumentum Holdings Inc.",
@@ -8,8 +8,8 @@
   "industry": "Communications Equipment, NEC",
   "sector": "Technology"
  },
- "price_now": 575.05,
- "price_date": "2026-12-14",
+ "price_now": 630.44,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Lumentum Holdings Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "LITE",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "Lumentum Holdings Inc.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 460.54,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 36.9,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Michael A. Rulli",
@@ -44,9 +74,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 626.75,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -8.2,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.6,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -74,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 822.51,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -30.1,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -23.4,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -104,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 732.82,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -21.5,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -14.0,
    "days_to_disclose": 49,
    "late_filing": true
   },
@@ -136,9 +166,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 946.9,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -39.3,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -33.4,
    "days_to_disclose": 12,
    "late_filing": false
   },
@@ -166,30 +196,14 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 852.79,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -32.6,
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -26.1,
    "days_to_disclose": 24,
    "late_filing": false
   }
  ],
  "congress_holders": [
-  {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "CA",
-   "committee_overlap": [],
-   "ticker": "LITE",
-   "est_shares": 9.7,
-   "avg_price": 822.51,
-   "price_now": 575.05,
-   "est_position_value": 5593,
-   "total_return_pct": -30.1,
-   "total_return_usd": -2407,
-   "first_buy": "2026-04-14",
-   "last_trade": "2026-10-20"
-  },
   {
    "name": "Josh Gottheimer",
    "party": "Democrat",
@@ -201,10 +215,10 @@
    "ticker": "LITE",
    "est_shares": 8.4,
    "avg_price": 946.9,
-   "price_now": 575.05,
-   "est_position_value": 4859,
-   "total_return_pct": -39.3,
-   "total_return_usd": -3142,
+   "price_now": 630.44,
+   "est_position_value": 5327,
+   "total_return_pct": -33.4,
+   "total_return_usd": -2674,
    "first_buy": "2026-05-22",
    "last_trade": "2026-05-22"
   }
@@ -225,9 +239,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 476.58,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.7
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.3
   },
   {
    "ticker": "LITE",
@@ -244,9 +258,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 476.58,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 20.7
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.3
   },
   {
    "ticker": "LITE",
@@ -263,9 +277,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 487.12,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.1
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 29.4
   },
   {
    "ticker": "LITE",
@@ -282,9 +296,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 487.12,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 18.1
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 29.4
   },
   {
    "ticker": "LITE",
@@ -301,9 +315,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 544.38,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.6
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 15.8
   },
   {
    "ticker": "LITE",
@@ -320,9 +334,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 544.38,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.6
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 15.8
   },
   {
    "ticker": "LITE",
@@ -339,9 +353,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000017.txt",
    "price_at_trade": 460.54,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 24.9
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 36.9
   },
   {
    "ticker": "LITE",
@@ -358,9 +372,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000017.txt",
    "price_at_trade": 460.54,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 24.9
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 36.9
   },
   {
    "ticker": "LITE",
@@ -377,9 +391,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000017.txt",
    "price_at_trade": 535.15,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 7.5
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.8
   },
   {
    "ticker": "LITE",
@@ -396,9 +410,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000017.txt",
    "price_at_trade": 535.15,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 7.5
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 17.8
   },
   {
    "ticker": "LITE",
@@ -415,9 +429,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000017.txt",
    "price_at_trade": 551.07,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 4.4
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 14.4
   },
   {
    "ticker": "LITE",
@@ -434,9 +448,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000017.txt",
    "price_at_trade": 551.07,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 4.4
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 14.4
   },
   {
    "ticker": "LITE",
@@ -453,9 +467,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001688179-26-000001.txt",
    "price_at_trade": 551.07,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 4.4
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 14.4
   },
   {
    "ticker": "LITE",
@@ -472,123 +486,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1688179/0001688179-26-000001.txt",
    "price_at_trade": 551.07,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 4.4
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "Wupen Yuen",
-   "owner_title": "PRESIDENT, GLOBAL BUS. UNITS",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-17",
-   "shares": 500.0,
-   "price": 566.38,
-   "value": 283190.0,
-   "shares_after": 104900.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000016.txt",
-   "price_at_trade": 559.97,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 2.7
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "HURLSTON MICHAEL E.",
-   "owner_title": "Director, President and CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-17",
-   "shares": 548.0,
-   "price": 566.38,
-   "value": 310376.24,
-   "shares_after": 179418.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1573338/0001573338-26-000022.txt",
-   "price_at_trade": 559.97,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 2.7
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "Wupen Yuen",
-   "owner_title": "PRESIDENT, GLOBAL BUS. UNITS",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-17",
-   "shares": 500.0,
-   "price": 566.38,
-   "value": 283190.0,
-   "shares_after": 104900.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000016.txt",
-   "price_at_trade": 559.97,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 2.7
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "HURLSTON MICHAEL E.",
-   "owner_title": "Director, President and CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-17",
-   "shares": 548.0,
-   "price": 566.38,
-   "value": 310376.24,
-   "shares_after": 179418.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001573338-26-000022.txt",
-   "price_at_trade": 559.97,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 2.7
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "Wupen Yuen",
-   "owner_title": "PRESIDENT, GLOBAL BUS. UNITS",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 500.0,
-   "price": 553.93,
-   "value": 276965.0,
-   "shares_after": 105400.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000016.txt",
-   "price_at_trade": 546.0,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.3
-  },
-  {
-   "ticker": "LITE",
-   "company_name": "Lumentum Holdings Inc.",
-   "owner_name": "Wupen Yuen",
-   "owner_title": "PRESIDENT, GLOBAL BUS. UNITS",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-16",
-   "reported_date": "2026-11-17",
-   "shares": 500.0,
-   "price": 553.93,
-   "value": 276965.0,
-   "shares_after": 105400.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000016.txt",
-   "price_at_trade": 546.0,
-   "price_now": 575.05,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 5.3
+   "price_now": 630.44,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 14.4
   }
  ],
  "trump_trades": [],

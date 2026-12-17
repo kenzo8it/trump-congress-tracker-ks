@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:10+00:00",
+ "updated": "2026-12-17T02:38+00:00",
  "ticker": "COHR",
  "company": {
   "name": "COHERENT CORP.",
@@ -8,8 +8,8 @@
   "industry": "Optical Instruments & Lenses",
   "sector": "Technology"
  },
- "price_now": 252.12,
- "price_date": "2026-12-14",
+ "price_now": 258.98,
+ "price_date": "2026-12-16",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Gilbert Ray Cisneros, Jr.",
+   "state_district": "CA31",
+   "reported_date": "2026-12-15",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "owner": "self",
+   "asset": "Coherent Corp.",
+   "asset_type": "ST",
+   "ticker": "COHR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "C001123",
+   "party": "Democrat",
+   "state": "CA",
+   "company_name": "COHERENT CORP.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 187.22,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 306.43,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -17.7,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -15.5,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 272.04,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -7.3,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -4.8,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 131.96,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 91.1,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 96.3,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 132.71,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 90.0,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 95.1,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -162,9 +192,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 132.71,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 90.0,
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 95.1,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -177,14 +207,14 @@
    "state": "CA",
    "committee_overlap": [],
    "ticker": "COHR",
-   "est_shares": 3.3,
-   "avg_price": 272.04,
-   "price_now": 252.12,
-   "est_position_value": 832,
-   "total_return_pct": -7.3,
-   "total_return_usd": -66,
+   "est_shares": 46.0,
+   "avg_price": 193.3,
+   "price_now": 258.98,
+   "est_position_value": 11922,
+   "total_return_pct": 34.0,
+   "total_return_usd": 3023,
    "first_buy": "2026-03-25",
-   "last_trade": "2026-08-18"
+   "last_trade": "2026-11-20"
   }
  ],
  "insider_trades": [
@@ -203,9 +233,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1661122/0000899140-26-001431.txt",
    "price_at_trade": 265.86,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -5.2
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "COHR",
@@ -222,9 +252,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001431.txt",
    "price_at_trade": 265.86,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": -5.2
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "COHR",
@@ -241,9 +271,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1902257/0000899140-26-001425.txt",
    "price_at_trade": 242.64,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 3.9
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "COHR",
@@ -260,9 +290,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001425.txt",
    "price_at_trade": 242.64,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 3.9
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 6.7
   },
   {
    "ticker": "COHR",
@@ -279,9 +309,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -298,9 +328,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -317,9 +347,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -336,9 +366,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -355,9 +385,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -374,9 +404,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -393,9 +423,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -412,9 +442,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -431,9 +461,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -450,9 +480,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -469,9 +499,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -488,9 +518,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -507,9 +537,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -526,9 +556,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -545,9 +575,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -564,9 +594,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -583,9 +613,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -602,9 +632,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001416.txt",
    "price_at_trade": 196.19,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -621,9 +651,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -640,9 +670,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -659,9 +689,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -678,9 +708,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -697,9 +727,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -716,9 +746,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -735,9 +765,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -754,9 +784,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -773,9 +803,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -792,9 +822,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -811,9 +841,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -830,9 +860,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -849,9 +879,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -868,9 +898,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -887,9 +917,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -906,9 +936,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 196.24,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 28.5
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 32.0
   },
   {
    "ticker": "COHR",
@@ -925,9 +955,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -944,9 +974,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -963,9 +993,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -982,9 +1012,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1001,9 +1031,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1020,9 +1050,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1039,9 +1069,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1058,9 +1088,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1077,9 +1107,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1096,9 +1126,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1115,9 +1145,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1134,9 +1164,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1153,9 +1183,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1172,9 +1202,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1191,9 +1221,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1210,9 +1240,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1229,9 +1259,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1248,9 +1278,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001413.txt",
    "price_at_trade": 215.81,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 16.8
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 20.0
   },
   {
    "ticker": "COHR",
@@ -1267,9 +1297,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1286,9 +1316,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1305,9 +1335,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1324,9 +1354,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1343,9 +1373,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1362,9 +1392,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1381,9 +1411,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1400,9 +1430,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1240386/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1419,9 +1449,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1438,9 +1468,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1457,9 +1487,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1476,9 +1506,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1495,9 +1525,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1514,9 +1544,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1533,9 +1563,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   },
   {
    "ticker": "COHR",
@@ -1552,9 +1582,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/820318/0000899140-26-001411.txt",
    "price_at_trade": 187.22,
-   "price_now": 252.12,
-   "price_now_date": "2026-12-14",
-   "total_return_pct": 34.7
+   "price_now": 258.98,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 38.3
   }
  ],
  "trump_trades": [],
