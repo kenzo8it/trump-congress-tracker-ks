@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "OPEN",
  "company": {
   "name": "Opendoor Technologies Inc.",
@@ -52,7 +52,46 @@
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "OPEN",
+   "company_name": "Opendoor Technologies Inc.",
+   "owner_name": "Nejatian Kasra",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 229886.0,
+   "price": 0.884,
+   "value": 203219.22,
+   "shares_after": 229886.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/0001962729-26-000010.txt",
+   "price_at_trade": 0.93,
+   "price_now": 0.92,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -1.1
+  },
+  {
+   "ticker": "OPEN",
+   "company_name": "Opendoor Technologies Inc.",
+   "owner_name": "Nejatian Kasra",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 229886.0,
+   "price": 0.884,
+   "value": 203219.22,
+   "shares_after": 229886.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1962729/0001962729-26-000010.txt",
+   "price_at_trade": 0.93,
+   "price_now": 0.92,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -1.1
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

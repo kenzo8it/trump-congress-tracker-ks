@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "BA",
  "company": {
   "name": "BOEING CO",
@@ -622,46 +622,7 @@
    "last_trade": "2026-09-24"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "BA",
-   "company_name": "BOEING CO",
-   "owner_name": "JOHRI AKHIL",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-18",
-   "shares": 3000.0,
-   "price": 166.689,
-   "value": 500067.0,
-   "shares_after": 3150.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/0001225208-26-009059.txt",
-   "price_at_trade": 163.91,
-   "price_now": 150.52,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -8.2
-  },
-  {
-   "ticker": "BA",
-   "company_name": "BOEING CO",
-   "owner_name": "JOHRI AKHIL",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-18",
-   "shares": 3000.0,
-   "price": 166.689,
-   "value": 500067.0,
-   "shares_after": 3150.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1517450/0001225208-26-009059.txt",
-   "price_at_trade": 163.91,
-   "price_now": 150.52,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -8.2
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

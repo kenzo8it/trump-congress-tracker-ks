@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "BL",
  "company": {
   "name": "BLACKLINE, INC.",
@@ -127,7 +127,46 @@
    "last_trade": "2025-10-31"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "BL",
+   "company_name": "BLACKLINE, INC.",
+   "owner_name": "Stalick Michelle D",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 780.0,
+   "price": 25.005,
+   "value": 19503.9,
+   "shares_after": 33060.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1603300/0001666134-26-000113.txt",
+   "price_at_trade": 24.73,
+   "price_now": 24.07,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -2.7
+  },
+  {
+   "ticker": "BL",
+   "company_name": "BLACKLINE, INC.",
+   "owner_name": "Stalick Michelle D",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 780.0,
+   "price": 25.005,
+   "value": 19503.9,
+   "shares_after": 33060.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1666134/0001666134-26-000113.txt",
+   "price_at_trade": 24.73,
+   "price_now": 24.07,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -2.7
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

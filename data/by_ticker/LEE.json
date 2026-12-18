@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "LEE",
  "company": {
   "name": "LEE ENTERPRISES, Inc",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "LEE",
+   "company_name": "LEE ENTERPRISES, Inc",
+   "owner_name": "Hoffmann David Henry",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 5689.0,
+   "price": 7.28,
+   "value": 41415.92,
+   "shares_after": 746617.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2111899/0001183010-26-000085.txt",
+   "price_at_trade": 6.99,
+   "price_now": 7.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 2.4
+  },
+  {
+   "ticker": "LEE",
+   "company_name": "LEE ENTERPRISES, Inc",
+   "owner_name": "Hoffmann David Henry",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 5689.0,
+   "price": 7.28,
+   "value": 41415.92,
+   "shares_after": 746617.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/58361/0001183010-26-000085.txt",
+   "price_at_trade": 6.99,
+   "price_now": 7.16,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 2.4
+  },
   {
    "ticker": "LEE",
    "company_name": "LEE ENTERPRISES, Inc",

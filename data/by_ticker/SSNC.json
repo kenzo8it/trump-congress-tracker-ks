@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "SSNC",
  "company": {
   "name": "SS&C Technologies Holdings Inc",
@@ -140,7 +140,46 @@
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "SSNC",
+   "company_name": "SS&C Technologies Holdings Inc",
+   "owner_name": "BOULANGER NORMAND A",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 15000.0,
+   "price": 76.0511,
+   "value": 1140766.5,
+   "shares_after": 529504.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1194386/0001193125-26-499461.txt",
+   "price_at_trade": 75.02,
+   "price_now": 74.72,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "SSNC",
+   "company_name": "SS&C Technologies Holdings Inc",
+   "owner_name": "BOULANGER NORMAND A",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 15000.0,
+   "price": 76.0511,
+   "value": 1140766.5,
+   "shares_after": 529504.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1402436/0001193125-26-499461.txt",
+   "price_at_trade": 75.02,
+   "price_now": 74.72,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.4
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

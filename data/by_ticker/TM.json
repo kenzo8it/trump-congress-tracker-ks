@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "TM",
  "company": {
   "name": "TOYOTA MOTOR CORP/",
@@ -50,7 +50,46 @@
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "TM",
+   "company_name": "TOYOTA MOTOR CORP/",
+   "owner_name": "Sato Koji",
+   "owner_title": "Vice Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 100000.0,
+   "price": 21.2,
+   "value": 2120000.0,
+   "shares_after": 467600.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1094517/0000947871-26-001107.txt",
+   "price_at_trade": 210.01,
+   "price_now": 202.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.5
+  },
+  {
+   "ticker": "TM",
+   "company_name": "TOYOTA MOTOR CORP/",
+   "owner_name": "Sato Koji",
+   "owner_title": "Vice Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 100000.0,
+   "price": 21.2,
+   "value": 2120000.0,
+   "shares_after": 467600.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2119473/0000947871-26-001107.txt",
+   "price_at_trade": 210.01,
+   "price_now": 202.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.5
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

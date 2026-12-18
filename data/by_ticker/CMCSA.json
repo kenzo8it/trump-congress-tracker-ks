@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "CMCSA",
  "company": {
   "name": "COMCAST CORP",
@@ -487,7 +487,84 @@
    "last_trade": "2026-11-20"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "CMCSA",
+   "company_name": "COMCAST CORP",
+   "owner_name": "Cavanagh Michael J",
+   "owner_title": "Director, Co-CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 38633.0,
+   "price": 25.8505,
+   "value": 998682.37,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1166691/0001225208-26-009701.txt",
+   "price_at_trade": 25.79,
+   "price_now": 25.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "CMCSA",
+   "company_name": "COMCAST CORP",
+   "owner_name": "Cavanagh Michael J",
+   "owner_title": "Director, Co-CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 171000.0,
+   "price": 25.8352,
+   "value": 4417819.2,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1166691/0001225208-26-009701.txt",
+   "price_at_trade": 25.79,
+   "price_now": 25.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "CMCSA",
+   "company_name": "COMCAST CORP",
+   "owner_name": "Cavanagh Michael J",
+   "owner_title": "Director, Co-CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 38633.0,
+   "price": 25.8505,
+   "value": 998682.37,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1304481/0001225208-26-009701.txt",
+   "price_at_trade": 25.79,
+   "price_now": 25.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "CMCSA",
+   "company_name": "COMCAST CORP",
+   "owner_name": "Cavanagh Michael J",
+   "owner_title": "Director, Co-CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 171000.0,
+   "price": 25.8352,
+   "value": 4417819.2,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1304481/0001225208-26-009701.txt",
+   "price_at_trade": 25.79,
+   "price_now": 25.59,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.8
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [
   {

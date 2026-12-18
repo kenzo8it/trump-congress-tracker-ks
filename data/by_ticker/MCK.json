@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "MCK",
  "company": {
   "name": "MCKESSON CORP",
@@ -447,7 +447,46 @@
    "last_trade": "2026-07-08"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "MCK",
+   "company_name": "MCKESSON CORP",
+   "owner_name": "Smith LeAnn B",
+   "owner_title": "EVP & Chief HR Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1177.0,
+   "price": 1054.04,
+   "value": 1240605.08,
+   "shares_after": 3621.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1955547/0000927653-26-000297.txt",
+   "price_at_trade": 1043.31,
+   "price_now": 1036.58,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.6
+  },
+  {
+   "ticker": "MCK",
+   "company_name": "MCKESSON CORP",
+   "owner_name": "Smith LeAnn B",
+   "owner_title": "EVP & Chief HR Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1177.0,
+   "price": 1054.04,
+   "value": 1240605.08,
+   "shares_after": 3621.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/0000927653-26-000297.txt",
+   "price_at_trade": 1043.31,
+   "price_now": 1036.58,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.6
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "TOST",
  "company": {
   "name": "Toast, Inc.",
@@ -72,6 +72,44 @@
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "TOST",
+   "company_name": "Toast, Inc.",
+   "owner_name": "Hawkins Mark J",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 43000.0,
+   "price": 32.884,
+   "value": 1414012.0,
+   "shares_after": 58860.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1430437/0001650164-26-000247.txt",
+   "price_at_trade": 32.45,
+   "price_now": 31.43,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.1
+  },
+  {
+   "ticker": "TOST",
+   "company_name": "Toast, Inc.",
+   "owner_name": "Hawkins Mark J",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 43000.0,
+   "price": 32.884,
+   "value": 1414012.0,
+   "shares_after": 58860.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1650164/0001650164-26-000247.txt",
+   "price_at_trade": 32.45,
+   "price_now": 31.43,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.1
+  },
   {
    "ticker": "TOST",
    "company_name": "Toast, Inc.",

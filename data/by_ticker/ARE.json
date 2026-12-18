@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "ARE",
  "company": {
   "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
@@ -187,7 +187,46 @@
    "last_trade": "2026-11-20"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "ARE",
+   "company_name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+   "owner_name": "Hakman Joseph",
+   "owner_title": "Co-Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 13250.0,
+   "price": 38.47,
+   "value": 509727.5,
+   "shares_after": 85910.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1035443/0001778861-26-000011.txt",
+   "price_at_trade": 38.88,
+   "price_now": 38.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -1.1
+  },
+  {
+   "ticker": "ARE",
+   "company_name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+   "owner_name": "Hakman Joseph",
+   "owner_title": "Co-Chief Operating Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 13250.0,
+   "price": 38.47,
+   "value": 509727.5,
+   "shares_after": 85910.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1778861/0001778861-26-000011.txt",
+   "price_at_trade": 38.88,
+   "price_now": 38.45,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -1.1
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

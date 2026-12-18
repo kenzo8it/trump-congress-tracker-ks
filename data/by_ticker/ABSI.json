@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-18T01:50+00:00",
+ "ticker": "ABSI",
+ "company": {
+  "name": "Absci Corp",
+  "cik": 1672688,
+  "sic": 8731,
+  "industry": "Services-Commercial Physical & Biological Research",
+  "sector": "Healthcare"
+ },
+ "price_now": 7.87,
+ "price_date": "2026-12-16",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "ABSI",
+   "company_name": "Absci Corp",
+   "owner_name": "VAN HOUTEN FRANS",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-16",
+   "shares": 50000.0,
+   "price": 7.13,
+   "value": 356500.0,
+   "shares_after": 123420.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/0001672688-26-000160.txt",
+   "price_at_trade": 7.87,
+   "price_now": 7.87,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "ABSI",
+   "company_name": "Absci Corp",
+   "owner_name": "VAN HOUTEN FRANS",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-16",
+   "shares": 50000.0,
+   "price": 7.13,
+   "value": 356500.0,
+   "shares_after": 123420.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1978991/0001672688-26-000160.txt",
+   "price_at_trade": 7.87,
+   "price_now": 7.87,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.0
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

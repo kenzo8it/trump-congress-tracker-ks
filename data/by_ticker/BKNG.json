@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "BKNG",
  "company": {
   "name": "Booking Holdings Inc.",
@@ -247,7 +247,46 @@
    "last_trade": "2026-05-15"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "BKNG",
+   "company_name": "Booking Holdings Inc.",
+   "owner_name": "Pisano Paulo",
+   "owner_title": "CHIEF HUMAN RESOURCES OFFICER",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1500.0,
+   "price": 155.14,
+   "value": 232710.0,
+   "shares_after": 67400.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/0001875741-26-000014.txt",
+   "price_at_trade": 146.51,
+   "price_now": 146.09,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.3
+  },
+  {
+   "ticker": "BKNG",
+   "company_name": "Booking Holdings Inc.",
+   "owner_name": "Pisano Paulo",
+   "owner_title": "CHIEF HUMAN RESOURCES OFFICER",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1500.0,
+   "price": 155.14,
+   "value": 232710.0,
+   "shares_after": 67400.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1875741/0001875741-26-000014.txt",
+   "price_at_trade": 146.51,
+   "price_now": 146.09,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.3
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

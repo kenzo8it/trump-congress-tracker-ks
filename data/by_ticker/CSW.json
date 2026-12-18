@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "CSW",
  "company": {
   "name": "CSW INDUSTRIALS, INC.",
@@ -263,7 +263,46 @@
    "last_trade": "2025-11-17"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "CSW",
+   "company_name": "CSW INDUSTRIALS, INC.",
+   "owner_name": "Armes Joseph B",
+   "owner_title": "Director, Chairman, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1500.0,
+   "price": 276.982,
+   "value": 415473.0,
+   "shares_after": 61083.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1413614/0001413614-26-000017.txt",
+   "price_at_trade": 270.4,
+   "price_now": 274.52,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "CSW",
+   "company_name": "CSW INDUSTRIALS, INC.",
+   "owner_name": "Armes Joseph B",
+   "owner_title": "Director, Chairman, President & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 1500.0,
+   "price": 276.982,
+   "value": 415473.0,
+   "shares_after": 61083.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1624794/0001413614-26-000017.txt",
+   "price_at_trade": 270.4,
+   "price_now": 274.52,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 1.5
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

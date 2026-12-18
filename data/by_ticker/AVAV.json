@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "AVAV",
  "company": {
   "name": "AeroVironment Inc",
@@ -199,7 +199,46 @@
    "last_trade": "2026-07-02"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "AVAV",
+   "company_name": "AeroVironment Inc",
+   "owner_name": "Shackley Brian Charles",
+   "owner_title": "SVP, Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 100.0,
+   "price": 130.63,
+   "value": 13063.0,
+   "shares_after": 7688.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1368622/0001790261-26-000022.txt",
+   "price_at_trade": 127.53,
+   "price_now": 123.46,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.2
+  },
+  {
+   "ticker": "AVAV",
+   "company_name": "AeroVironment Inc",
+   "owner_name": "Shackley Brian Charles",
+   "owner_title": "SVP, Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 100.0,
+   "price": 130.63,
+   "value": 13063.0,
+   "shares_after": 7688.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1790261/0001790261-26-000022.txt",
+   "price_at_trade": 127.53,
+   "price_now": 123.46,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.2
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

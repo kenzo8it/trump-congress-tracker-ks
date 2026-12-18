@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "HLT",
  "company": {
   "name": "Hilton Worldwide Holdings Inc.",
@@ -67,7 +67,46 @@
    "last_trade": "2026-06-15"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "HLT",
+   "company_name": "Hilton Worldwide Holdings Inc.",
+   "owner_name": "Fuentes Laura",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 5500.0,
+   "price": 362.94,
+   "value": 1996170.0,
+   "shares_after": 27958.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1585689/0001827369-26-000010.txt",
+   "price_at_trade": 351.64,
+   "price_now": 350.29,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "HLT",
+   "company_name": "Hilton Worldwide Holdings Inc.",
+   "owner_name": "Fuentes Laura",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-16",
+   "shares": 5500.0,
+   "price": 362.94,
+   "value": 1996170.0,
+   "shares_after": 27958.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1827369/0001827369-26-000010.txt",
+   "price_at_trade": 351.64,
+   "price_now": 350.29,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -0.4
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:38+00:00",
+ "updated": "2026-12-18T01:50+00:00",
  "ticker": "ATO",
  "company": {
   "name": "ATMOS ENERGY CORP",
@@ -71,7 +71,46 @@
    "last_trade": "2025-12-02"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "ATO",
+   "company_name": "ATMOS ENERGY CORP",
+   "owner_name": "Ale John C.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 444.0,
+   "price": 166.72,
+   "value": 74023.68,
+   "shares_after": 638.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1548336/0000731802-26-000163.txt",
+   "price_at_trade": 165.84,
+   "price_now": 160.9,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.0
+  },
+  {
+   "ticker": "ATO",
+   "company_name": "ATMOS ENERGY CORP",
+   "owner_name": "Ale John C.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-16",
+   "shares": 444.0,
+   "price": 166.72,
+   "value": 74023.68,
+   "shares_after": 638.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731802/0000731802-26-000163.txt",
+   "price_at_trade": 165.84,
+   "price_now": 160.9,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -3.0
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

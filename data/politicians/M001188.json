@@ -1,0 +1,155 @@
+{
+ "updated": "2026-12-18T01:50+00:00",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "member": {
+  "bioguide": "M001188",
+  "name": "Grace Meng",
+  "first": "Grace",
+  "last": "Meng",
+  "nickname": null,
+  "chamber": "House",
+  "state": "NY",
+  "district": 6,
+  "party": "Democrat",
+  "committees": [
+   {
+    "code": "HSAP",
+    "name": "House Committee on Appropriations",
+    "parent": "HSAP",
+    "title": null,
+    "sectors": [
+     "ALL"
+    ]
+   },
+   {
+    "code": "HSAP19",
+    "name": "House Committee on Appropriations — Commerce, Justice, Science, and Related Agencies",
+    "parent": "HSAP",
+    "title": "Ranking Member",
+    "sectors": [
+     "ALL"
+    ]
+   },
+   {
+    "code": "HSAP04",
+    "name": "House Committee on Appropriations — National Security, Department of State, and Related Programs",
+    "parent": "HSAP",
+    "title": null,
+    "sectors": [
+     "ALL"
+    ]
+   }
+  ]
+ },
+ "positions": [
+  {
+   "ticker": "GOOGL",
+   "est_shares": 60.4,
+   "avg_price": 265.09,
+   "price_now": 266.0,
+   "est_position_value": 16056,
+   "total_return_pct": 0.3,
+   "total_return_usd": 55,
+   "first_buy": "2026-11-20",
+   "last_trade": "2026-11-20"
+  }
+ ],
+ "trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Grace Meng",
+   "state_district": "NY06",
+   "reported_date": "2026-12-16",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "owner": "child",
+   "asset": "Alphabet Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "GOOGL",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-11-20",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001188",
+   "party": "Democrat",
+   "state": "NY",
+   "company_name": "Alphabet Inc.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 265.09,
+   "price_now": 266.0,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.3,
+   "days_to_disclose": 26,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Grace Meng",
+   "state_district": "NY06",
+   "reported_date": "2026-12-16",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "owner": "joint",
+   "asset": "Alphabet Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "GOOGL",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-11-20",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001188",
+   "party": "Democrat",
+   "state": "NY",
+   "company_name": "Alphabet Inc.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 265.09,
+   "price_now": 266.0,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": 0.3,
+   "days_to_disclose": 26,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Grace Meng",
+   "state_district": "NY06",
+   "reported_date": "2026-12-16",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "owner": "spouse",
+   "asset": "L3Harris Technologies, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "LHX",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-16",
+   "notified_date": "2026-11-16",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001188",
+   "party": "Democrat",
+   "state": "NY",
+   "company_name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+   "sector": "Defense & Aerospace",
+   "committee_overlap": [],
+   "price_at_trade": 260.54,
+   "price_now": 256.42,
+   "price_now_date": "2026-12-16",
+   "total_return_pct": -1.6,
+   "days_to_disclose": 30,
+   "late_filing": false
+  }
+ ]
+}
