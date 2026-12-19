@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "BBNX",
  "company": {
   "name": "Beta Bionics, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 23.47,
- "price_date": "2026-12-16",
+ "price_now": 24.68,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Jones Christy",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 2512.0,
+   "price": 23.0,
+   "value": 57776.0,
+   "shares_after": 24588.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048467-26-000011.txt",
+   "price_at_trade": 24.18,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.1
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Jones Christy",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 2512.0,
+   "price": 23.0,
+   "value": 57776.0,
+   "shares_after": 24588.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048467/0002048467-26-000011.txt",
+   "price_at_trade": 24.18,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.1
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-17",
+   "shares": 775.0,
+   "price": 21.0,
+   "value": 16275.0,
+   "shares_after": 101537.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000041.txt",
+   "price_at_trade": 21.76,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 13.4
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-14",
+   "reported_date": "2026-12-17",
+   "shares": 775.0,
+   "price": 21.0,
+   "value": 16275.0,
+   "shares_after": 101537.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000041.txt",
+   "price_at_trade": 21.76,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 13.4
+  },
   {
    "ticker": "BBNX",
    "company_name": "Beta Bionics, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048588-26-000024.txt",
    "price_at_trade": 21.76,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 7.9
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 13.4
   },
   {
    "ticker": "BBNX",
@@ -54,9 +130,47 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048588/0002048588-26-000024.txt",
    "price_at_trade": 21.76,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 7.9
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 13.4
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-17",
+   "shares": 3179.0,
+   "price": 20.0,
+   "value": 63580.0,
+   "shares_after": 101537.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000041.txt",
+   "price_at_trade": 20.72,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 19.1
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-11",
+   "reported_date": "2026-12-17",
+   "shares": 3179.0,
+   "price": 20.0,
+   "value": 63580.0,
+   "shares_after": 101537.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000041.txt",
+   "price_at_trade": 20.72,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 19.1
   },
   {
    "ticker": "BBNX",
@@ -73,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048593-26-000015.txt",
    "price_at_trade": 20.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 13.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 19.1
   },
   {
    "ticker": "BBNX",
@@ -92,9 +206,123 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048593/0002048593-26-000015.txt",
    "price_at_trade": 20.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 13.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 19.1
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 1817.0,
+   "price": 15.4597,
+   "value": 28090.27,
+   "shares_after": 104865.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 1340.0,
+   "price": 17.0203,
+   "value": 22807.2,
+   "shares_after": 103525.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 451.0,
+   "price": 17.4966,
+   "value": 7890.97,
+   "shares_after": 103074.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 1817.0,
+   "price": 15.4597,
+   "value": 28090.27,
+   "shares_after": 104865.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 1340.0,
+   "price": 17.0203,
+   "value": 22807.2,
+   "shares_after": 103525.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
+  },
+  {
+   "ticker": "BBNX",
+   "company_name": "Beta Bionics, Inc.",
+   "owner_name": "Hopman Mark",
+   "owner_title": "Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-17",
+   "shares": 451.0,
+   "price": 17.4966,
+   "value": 7890.97,
+   "shares_after": 103074.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000041.txt",
+   "price_at_trade": 17.05,
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 44.8
   },
   {
    "ticker": "BBNX",
@@ -111,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000032.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -130,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048500-26-000018.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -149,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048588-26-000022.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -168,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048593-26-000013.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -187,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002051384-26-000012.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -206,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000032.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -225,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048500/0002048500-26-000018.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -244,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048588/0002048588-26-000022.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -263,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048593/0002048593-26-000013.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -282,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2051384/0002051384-26-000012.txt",
    "price_at_trade": 15.72,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 49.3
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 57.0
   },
   {
    "ticker": "BBNX",
@@ -301,9 +529,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1674632/0002048497-26-000029.txt",
    "price_at_trade": 16.31,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 43.9
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 51.3
   },
   {
    "ticker": "BBNX",
@@ -320,9 +548,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2048497/0002048497-26-000029.txt",
    "price_at_trade": 16.31,
-   "price_now": 23.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 43.9
+   "price_now": 24.68,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 51.3
   }
  ],
  "trump_trades": [],

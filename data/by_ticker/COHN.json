@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "COHN",
  "company": {
   "name": "Cohen & Co Inc.",
@@ -8,8 +8,8 @@
   "industry": "Security Brokers, Dealers & Flotation Companies",
   "sector": "Financials"
  },
- "price_now": 8.18,
- "price_date": "2026-12-16",
+ "price_now": 8.25,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,82 @@
    "owner_name": "Pooler Joseph W. Jr.",
    "owner_title": "EVP, CFO and Treasurer",
    "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1585.0,
+   "price": 8.2717,
+   "value": 13110.64,
+   "shares_after": 44980.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-138130.txt",
+   "price_at_trade": 8.18,
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "COHN",
+   "company_name": "Cohen & Co Inc.",
+   "owner_name": "Pooler Joseph W. Jr.",
+   "owner_title": "EVP, CFO and Treasurer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1585.0,
+   "price": 8.2717,
+   "value": 13110.64,
+   "shares_after": 44980.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-138130.txt",
+   "price_at_trade": 8.18,
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "COHN",
+   "company_name": "Cohen & Co Inc.",
+   "owner_name": "Pooler Joseph W. Jr.",
+   "owner_title": "EVP, CFO and Treasurer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1401.0,
+   "price": 8.3242,
+   "value": 11662.2,
+   "shares_after": 46565.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-138130.txt",
+   "price_at_trade": 8.32,
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "COHN",
+   "company_name": "Cohen & Co Inc.",
+   "owner_name": "Pooler Joseph W. Jr.",
+   "owner_title": "EVP, CFO and Treasurer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1401.0,
+   "price": 8.3242,
+   "value": 11662.2,
+   "shares_after": 46565.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-138130.txt",
+   "price_at_trade": 8.32,
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "COHN",
+   "company_name": "Cohen & Co Inc.",
+   "owner_name": "Pooler Joseph W. Jr.",
+   "owner_title": "EVP, CFO and Treasurer",
+   "trade_type": "SELL",
    "traded_date": "2026-12-11",
    "reported_date": "2026-12-14",
    "shares": 1131.0,
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-137032.txt",
    "price_at_trade": 8.0,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 2.3
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 3.1
   },
   {
    "ticker": "COHN",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-137032.txt",
    "price_at_trade": 8.0,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 2.3
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 3.1
   },
   {
    "ticker": "COHN",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-137032.txt",
    "price_at_trade": 8.05,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 1.6
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "COHN",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-137032.txt",
    "price_at_trade": 8.05,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 1.6
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "COHN",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-136010.txt",
    "price_at_trade": 8.42,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -2.9
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "COHN",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-136010.txt",
    "price_at_trade": 8.42,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -2.9
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "COHN",
@@ -149,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-136010.txt",
    "price_at_trade": 8.19,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.1
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "COHN",
@@ -168,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-136010.txt",
    "price_at_trade": 8.19,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.1
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "COHN",
@@ -187,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-136010.txt",
    "price_at_trade": 8.47,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -3.4
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "COHN",
@@ -206,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1478247/0001104659-26-136010.txt",
    "price_at_trade": 8.47,
-   "price_now": 8.18,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -3.4
+   "price_now": 8.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   }
  ],
  "trump_trades": [],

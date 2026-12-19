@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-19T01:37+00:00",
+ "ticker": "TY",
+ "company": {
+  "name": "TRI-CONTINENTAL Corp",
+  "cik": 99614,
+  "sic": null,
+  "industry": "",
+  "sector": null
+ },
+ "price_now": 29.65,
+ "price_date": "2026-12-18",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "TY",
+   "company_name": "TRI-CONTINENTAL Corp",
+   "owner_name": "Clarke Michael G",
+   "owner_title": "President and PEO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 100.0,
+   "price": 28.73,
+   "value": 2873.0,
+   "shares_after": 100.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1291099/0001140361-26-048428.txt",
+   "price_at_trade": 28.71,
+   "price_now": 29.65,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.3
+  },
+  {
+   "ticker": "TY",
+   "company_name": "TRI-CONTINENTAL Corp",
+   "owner_name": "Clarke Michael G",
+   "owner_title": "President and PEO",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 100.0,
+   "price": 28.73,
+   "value": 2873.0,
+   "shares_after": 100.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/99614/0001140361-26-048428.txt",
+   "price_at_trade": 28.71,
+   "price_now": 29.65,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.3
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

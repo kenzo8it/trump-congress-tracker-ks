@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "PGNY",
  "company": {
   "name": "Progyny, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Misc Health & Allied Services, NEC",
   "sector": "Healthcare"
  },
- "price_now": 35.16,
- "price_date": "2026-12-16",
+ "price_now": 36.33,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PGNY",
+   "company_name": "Progyny, Inc.",
+   "owner_name": "GORDON KEVIN K",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 3700.0,
+   "price": 35.5,
+   "value": 131350.0,
+   "shares_after": 11327.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1218483/0001551306-26-000199.txt",
+   "price_at_trade": 35.07,
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 3.6
+  },
+  {
+   "ticker": "PGNY",
+   "company_name": "Progyny, Inc.",
+   "owner_name": "GORDON KEVIN K",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 3700.0,
+   "price": 35.5,
+   "value": 131350.0,
+   "shares_after": 11327.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000199.txt",
+   "price_at_trade": 35.07,
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 3.6
+  },
   {
    "ticker": "PGNY",
    "company_name": "Progyny, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000195.txt",
    "price_at_trade": 37.92,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.2
   },
   {
    "ticker": "PGNY",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956339/0001551306-26-000195.txt",
    "price_at_trade": 37.92,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.2
   },
   {
    "ticker": "PGNY",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000195.txt",
    "price_at_trade": 36.78,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.4
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "PGNY",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000197.txt",
    "price_at_trade": 36.78,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.4
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "PGNY",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576147/0001551306-26-000197.txt",
    "price_at_trade": 36.78,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.4
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "PGNY",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956339/0001551306-26-000195.txt",
    "price_at_trade": 36.78,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.4
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "PGNY",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000187.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -168,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000187.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -187,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -206,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -225,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -244,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -263,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576145/0001551306-26-000187.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -282,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576145/0001551306-26-000187.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -301,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576147/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -320,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576147/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -339,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576147/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -358,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1576147/0001551306-26-000189.txt",
    "price_at_trade": 35.52,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.0
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.3
   },
   {
    "ticker": "PGNY",
@@ -377,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1551306/0001551306-26-000185.txt",
    "price_at_trade": 36.7,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.2
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "PGNY",
@@ -396,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956339/0001551306-26-000185.txt",
    "price_at_trade": 36.7,
-   "price_now": 35.16,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.2
+   "price_now": 36.33,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.0
   }
  ],
  "trump_trades": [],

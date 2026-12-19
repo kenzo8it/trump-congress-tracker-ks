@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "LIF",
  "company": {
   "name": "Life360, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 34.6,
- "price_date": "2026-12-16",
+ "price_now": 37.85,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Antonoff Lauren",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 15000.0,
+   "price": 34.38,
+   "value": 515700.0,
+   "shares_after": 291069.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000219.txt",
+   "price_at_trade": 34.6,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 9.4
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Antonoff Lauren",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 15000.0,
+   "price": 34.38,
+   "value": 515700.0,
+   "shares_after": 291069.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1942029/0001581760-26-000219.txt",
+   "price_at_trade": 34.6,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 9.4
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Wiadrowski David",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 5000.0,
+   "price": 37.32,
+   "value": 186600.0,
+   "shares_after": 39495.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000217.txt",
+   "price_at_trade": 35.8,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.7
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Wiadrowski David",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 5000.0,
+   "price": 37.32,
+   "value": 186600.0,
+   "shares_after": 39495.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1932666/0001581760-26-000217.txt",
+   "price_at_trade": 35.8,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.7
+  },
   {
    "ticker": "LIF",
    "company_name": "Life360, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000211.txt",
    "price_at_trade": 39.48,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -12.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "LIF",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932661/0001581760-26-000211.txt",
    "price_at_trade": 39.48,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -12.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "LIF",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000209.txt",
    "price_at_trade": 39.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.5
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "LIF",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000209.txt",
    "price_at_trade": 39.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.5
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "LIF",
@@ -111,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000209.txt",
    "price_at_trade": 39.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.5
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "LIF",
@@ -130,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000209.txt",
    "price_at_trade": 39.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.5
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "LIF",
@@ -149,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000209.txt",
    "price_at_trade": 38.3,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.7
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "LIF",
@@ -168,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000209.txt",
    "price_at_trade": 38.3,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.7
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "LIF",
@@ -187,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000209.txt",
    "price_at_trade": 38.3,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.7
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "LIF",
@@ -206,8 +282,65 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000209.txt",
    "price_at_trade": 38.3,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Haro Alex",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 75000.0,
+   "price": 41.29,
+   "value": 3096750.0,
+   "shares_after": 50000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000203.txt",
+   "price_at_trade": 41.63,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Haro Alex",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-04",
+   "shares": 75000.0,
+   "price": 41.29,
+   "value": 3096750.0,
+   "shares_after": 50000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1932626/0001581760-26-000203.txt",
+   "price_at_trade": 41.63,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
+  },
+  {
+   "ticker": "LIF",
+   "company_name": "Life360, Inc.",
+   "owner_name": "Haro Alex",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 75000.0,
+   "price": 40.12,
+   "value": 3009000.0,
+   "shares_after": 125000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000203.txt",
+   "price_at_trade": 41.93,
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
    "total_return_pct": -9.7
   },
   {
@@ -216,63 +349,6 @@
    "owner_name": "Haro Alex",
    "owner_title": "Director",
    "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-04",
-   "shares": 75000.0,
-   "price": 41.29,
-   "value": 3096750.0,
-   "shares_after": 50000.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000203.txt",
-   "price_at_trade": 41.63,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.9
-  },
-  {
-   "ticker": "LIF",
-   "company_name": "Life360, Inc.",
-   "owner_name": "Haro Alex",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-04",
-   "shares": 75000.0,
-   "price": 41.29,
-   "value": 3096750.0,
-   "shares_after": 50000.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1932626/0001581760-26-000203.txt",
-   "price_at_trade": 41.63,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.9
-  },
-  {
-   "ticker": "LIF",
-   "company_name": "Life360, Inc.",
-   "owner_name": "Haro Alex",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-02",
-   "reported_date": "2026-12-04",
-   "shares": 75000.0,
-   "price": 40.12,
-   "value": 3009000.0,
-   "shares_after": 125000.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000203.txt",
-   "price_at_trade": 41.93,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -17.5
-  },
-  {
-   "ticker": "LIF",
-   "company_name": "Life360, Inc.",
-   "owner_name": "Haro Alex",
-   "owner_title": "Director",
-   "trade_type": "SELL",
    "traded_date": "2026-12-02",
    "reported_date": "2026-12-04",
    "shares": 75000.0,
@@ -282,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932626/0001581760-26-000203.txt",
    "price_at_trade": 41.93,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -17.5
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.7
   },
   {
    "ticker": "LIF",
@@ -301,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1185999/0001581760-26-000197.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -320,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1185999/0001581760-26-000197.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -339,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000195.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -358,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000197.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -377,9 +453,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000197.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -396,9 +472,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1933232/0001581760-26-000195.txt",
    "price_at_trade": 41.08,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.8
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "LIF",
@@ -415,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000191.txt",
    "price_at_trade": 38.93,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.1
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "LIF",
@@ -434,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000191.txt",
    "price_at_trade": 38.93,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.1
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "LIF",
@@ -453,9 +529,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000191.txt",
    "price_at_trade": 40.4,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -14.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "LIF",
@@ -472,9 +548,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/0001581760-26-000191.txt",
    "price_at_trade": 40.4,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -14.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "LIF",
@@ -491,9 +567,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000191.txt",
    "price_at_trade": 40.4,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -14.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "LIF",
@@ -510,9 +586,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1932498/0001581760-26-000191.txt",
    "price_at_trade": 40.4,
-   "price_now": 34.6,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -14.4
+   "price_now": 37.85,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.3
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "ALLT",
  "company": {
   "name": "Allot Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Computer Communications Equipment",
   "sector": "Technology"
  },
- "price_now": 8.99,
- "price_date": "2026-12-16",
+ "price_now": 9.11,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ALLT",
+   "company_name": "Allot Ltd.",
+   "owner_name": "Makov Efrat",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 6000.0,
+   "price": 9.0,
+   "value": 54000.0,
+   "shares_after": 37198.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1365767/0001976408-26-001058.txt",
+   "price_at_trade": 8.95,
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.8
+  },
+  {
+   "ticker": "ALLT",
+   "company_name": "Allot Ltd.",
+   "owner_name": "Makov Efrat",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 6000.0,
+   "price": 9.0,
+   "value": 54000.0,
+   "shares_after": 37198.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1728659/0001976408-26-001058.txt",
+   "price_at_trade": 8.95,
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.8
+  },
   {
    "ticker": "ALLT",
    "company_name": "Allot Ltd.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1365767/0001976408-26-001049.txt",
    "price_at_trade": 9.05,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.7
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "ALLT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101666/0001976408-26-001049.txt",
    "price_at_trade": 9.05,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.7
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "ALLT",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1365767/0001976408-26-001034.txt",
    "price_at_trade": 9.29,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -3.2
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "ALLT",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2072237/0001976408-26-001034.txt",
    "price_at_trade": 9.29,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -3.2
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.9
   },
   {
    "ticker": "ALLT",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1365767/0001976408-26-001013.txt",
    "price_at_trade": 9.14,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.6
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.3
   },
   {
    "ticker": "ALLT",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2072237/0001976408-26-001013.txt",
    "price_at_trade": 9.14,
-   "price_now": 8.99,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.6
+   "price_now": 9.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.3
   }
  ],
  "trump_trades": [],

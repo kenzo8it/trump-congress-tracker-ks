@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "ABSI",
  "company": {
   "name": "Absci Corp",
@@ -8,8 +8,8 @@
   "industry": "Services-Commercial Physical & Biological Research",
   "sector": "Healthcare"
  },
- "price_now": 7.87,
- "price_date": "2026-12-16",
+ "price_now": 8.88,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ABSI",
+   "company_name": "Absci Corp",
+   "owner_name": "Pangalos Menelas N",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 20949.0,
+   "price": 7.2,
+   "value": 150832.8,
+   "shares_after": 263357.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/0001672688-26-000162.txt",
+   "price_at_trade": 7.87,
+   "price_now": 8.88,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 12.8
+  },
+  {
+   "ticker": "ABSI",
+   "company_name": "Absci Corp",
+   "owner_name": "Pangalos Menelas N",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 20949.0,
+   "price": 7.2,
+   "value": 150832.8,
+   "shares_after": 263357.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2001873/0001672688-26-000162.txt",
+   "price_at_trade": 7.87,
+   "price_now": 8.88,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 12.8
+  },
   {
    "ticker": "ABSI",
    "company_name": "Absci Corp",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1672688/0001672688-26-000160.txt",
    "price_at_trade": 7.87,
-   "price_now": 7.87,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.0
+   "price_now": 8.88,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 12.8
   },
   {
    "ticker": "ABSI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1978991/0001672688-26-000160.txt",
    "price_at_trade": 7.87,
-   "price_now": 7.87,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.0
+   "price_now": 8.88,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 12.8
   }
  ],
  "trump_trades": [],

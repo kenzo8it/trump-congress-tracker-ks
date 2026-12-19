@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "MTZ",
  "company": {
   "name": "MASTEC INC",
@@ -8,8 +8,8 @@
   "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
   "sector": "Construction & Industrials"
  },
- "price_now": 171.47,
- "price_date": "2026-12-16",
+ "price_now": 186.99,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Thomas H. Kean, Jr.",
+   "state_district": "NJ07",
+   "reported_date": "2026-12-17",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "owner": "self",
+   "asset": "MasTec, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "MTZ",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-03",
+   "notified_date": "2026-12-02",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "K000398",
+   "party": "Republican",
+   "state": "NJ",
+   "company_name": "MASTEC INC",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 198.1,
+   "price_now": 186.99,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.6,
+   "days_to_disclose": 44,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Thomas H. Kean, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 266.26,
-   "price_now": 171.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -35.6,
+   "price_now": 186.99,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -29.8,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 204.16,
-   "price_now": 171.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.0,
+   "price_now": 186.99,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.4,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -102,9 +132,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 213.95,
-   "price_now": 171.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -19.9,
+   "price_now": 186.99,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -12.6,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -132,9 +162,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 213.95,
-   "price_now": 171.47,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -19.9,
+   "price_now": 186.99,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -12.6,
    "days_to_disclose": 22,
    "late_filing": false
   }
@@ -147,14 +177,14 @@
    "state": "NJ",
    "committee_overlap": [],
    "ticker": "MTZ",
-   "est_shares": 30.0,
-   "avg_price": 266.26,
-   "price_now": 171.47,
-   "est_position_value": 5152,
-   "total_return_pct": -35.6,
-   "total_return_usd": -2848,
+   "est_shares": 70.4,
+   "avg_price": 227.18,
+   "price_now": 186.99,
+   "est_position_value": 13170,
+   "total_return_pct": -17.7,
+   "total_return_usd": -2831,
    "first_buy": "2026-08-21",
-   "last_trade": "2026-08-21"
+   "last_trade": "2026-11-03"
   }
  ],
  "insider_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "AFL",
  "company": {
   "name": "AFLAC INC",
@@ -8,8 +8,8 @@
   "industry": "Accident & Health Insurance",
   "sector": "Financials"
  },
- "price_now": 112.38,
- "price_date": "2026-12-16",
+ "price_now": 113.31,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -23,6 +23,120 @@
   {
    "ticker": "AFL",
    "company_name": "AFLAC INC",
+   "owner_name": "Lloyd Karole",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 5323.0,
+   "price": 111.64,
+   "value": 594259.72,
+   "shares_after": 45244.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1694416/0000004977-26-000116.txt",
+   "price_at_trade": 112.38,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Lloyd Karole",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 5323.0,
+   "price": 111.64,
+   "value": 594259.72,
+   "shares_after": 45244.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0000004977-26-000116.txt",
+   "price_at_trade": 112.38,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 6300.0,
+   "price": 111.67,
+   "value": 703521.0,
+   "shares_after": 49799899.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-138639.txt",
+   "price_at_trade": 111.52,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.6
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 4400.0,
+   "price": 112.49,
+   "value": 494956.0,
+   "shares_after": 49795499.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-138639.txt",
+   "price_at_trade": 111.52,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.6
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 6300.0,
+   "price": 111.67,
+   "value": 703521.0,
+   "shares_after": 49799899.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-138639.txt",
+   "price_at_trade": 111.52,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.6
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 4400.0,
+   "price": 112.49,
+   "value": 494956.0,
+   "shares_after": 49795499.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-138639.txt",
+   "price_at_trade": 111.52,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.6
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
    "owner_name": "Japan Post Holdings Co., Ltd.",
    "owner_title": "10% owner",
    "trade_type": "SELL",
@@ -35,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -54,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -73,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -92,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -111,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -130,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -149,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -168,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137670.txt",
    "price_at_trade": 112.19,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "AFL",
@@ -187,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -206,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -225,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -244,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -263,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -282,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-137180.txt",
    "price_at_trade": 117.03,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.2
   },
   {
    "ticker": "AFL",
@@ -301,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -320,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -339,9 +453,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -358,9 +472,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -377,9 +491,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -396,9 +510,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -415,9 +529,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -434,9 +548,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -453,9 +567,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -472,9 +586,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136806.txt",
    "price_at_trade": 119.77,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.2
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -5.4
   },
   {
    "ticker": "AFL",
@@ -491,9 +605,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136562.txt",
    "price_at_trade": 124.53,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.0
   },
   {
    "ticker": "AFL",
@@ -510,9 +624,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136562.txt",
    "price_at_trade": 124.53,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.0
   },
   {
    "ticker": "AFL",
@@ -529,9 +643,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136562.txt",
    "price_at_trade": 124.53,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.0
   },
   {
    "ticker": "AFL",
@@ -548,9 +662,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136562.txt",
    "price_at_trade": 124.53,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.0
   },
   {
    "ticker": "AFL",
@@ -567,9 +681,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1144994/0000004977-26-000114.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -586,9 +700,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136133.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -605,9 +719,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-136133.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -624,9 +738,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0000004977-26-000114.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -643,9 +757,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136133.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -662,9 +776,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-136133.txt",
    "price_at_trade": 125.01,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -681,9 +795,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135816.txt",
    "price_at_trade": 124.88,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -700,9 +814,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135816.txt",
    "price_at_trade": 124.88,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -719,9 +833,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135816.txt",
    "price_at_trade": 124.88,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -738,9 +852,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135816.txt",
    "price_at_trade": 124.88,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -757,9 +871,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "AFL",
@@ -776,9 +890,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "AFL",
@@ -795,9 +909,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "AFL",
@@ -814,9 +928,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "AFL",
@@ -833,9 +947,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
   },
   {
    "ticker": "AFL",
@@ -852,8 +966,141 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135477.txt",
    "price_at_trade": 123.9,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.5
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 2523.0,
+   "price": 121.94,
+   "value": 307654.62,
+   "shares_after": 49890076.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 2584.0,
+   "price": 122.78,
+   "value": 317263.52,
+   "shares_after": 49887492.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 5393.0,
+   "price": 123.49,
+   "value": 665981.57,
+   "shares_after": 49882099.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 2523.0,
+   "price": 121.94,
+   "value": 307654.62,
+   "shares_after": 49890076.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 2584.0,
+   "price": 122.78,
+   "value": 317263.52,
+   "shares_after": 49887492.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-07",
+   "shares": 5393.0,
+   "price": 123.49,
+   "value": 665981.57,
+   "shares_after": 49882099.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
+   "price_at_trade": 123.51,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.3
+  },
+  {
+   "ticker": "AFL",
+   "company_name": "AFLAC INC",
+   "owner_name": "Japan Post Holdings Co., Ltd.",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-02",
+   "reported_date": "2026-12-04",
+   "shares": 14130.0,
+   "price": 125.12,
+   "value": 1767945.6,
+   "shares_after": 49893669.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134601.txt",
+   "price_at_trade": 124.95,
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
    "total_return_pct": -9.3
   },
   {
@@ -862,139 +1109,6 @@
    "owner_name": "Japan Post Holdings Co., Ltd.",
    "owner_title": "10% owner",
    "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 2523.0,
-   "price": 121.94,
-   "value": 307654.62,
-   "shares_after": 49890076.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 2584.0,
-   "price": 122.78,
-   "value": 317263.52,
-   "shares_after": 49887492.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 5393.0,
-   "price": 123.49,
-   "value": 665981.57,
-   "shares_after": 49882099.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 2523.0,
-   "price": 121.94,
-   "value": 307654.62,
-   "shares_after": 49890076.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 2584.0,
-   "price": 122.78,
-   "value": 317263.52,
-   "shares_after": 49887492.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-03",
-   "reported_date": "2026-12-07",
-   "shares": 5393.0,
-   "price": 123.49,
-   "value": 665981.57,
-   "shares_after": 49882099.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-135070.txt",
-   "price_at_trade": 123.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.0
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-02",
-   "reported_date": "2026-12-04",
-   "shares": 14130.0,
-   "price": 125.12,
-   "value": 1767945.6,
-   "shares_after": 49893669.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134601.txt",
-   "price_at_trade": 124.95,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
    "traded_date": "2026-12-02",
    "reported_date": "2026-12-04",
    "shares": 1070.0,
@@ -1004,9 +1118,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134601.txt",
    "price_at_trade": 124.95,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -1023,9 +1137,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-134601.txt",
    "price_at_trade": 124.95,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -1042,9 +1156,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-134601.txt",
    "price_at_trade": 124.95,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.3
   },
   {
    "ticker": "AFL",
@@ -1061,9 +1175,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1080,9 +1194,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1099,9 +1213,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1118,9 +1232,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1137,9 +1251,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1156,9 +1270,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-134141.txt",
    "price_at_trade": 124.61,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.1
   },
   {
    "ticker": "AFL",
@@ -1175,9 +1289,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-133617.txt",
    "price_at_trade": 126.28,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "AFL",
@@ -1194,9 +1308,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-133617.txt",
    "price_at_trade": 126.28,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "AFL",
@@ -1213,9 +1327,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-133617.txt",
    "price_at_trade": 126.28,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "AFL",
@@ -1232,9 +1346,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-133617.txt",
    "price_at_trade": 126.28,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.0
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "AFL",
@@ -1251,9 +1365,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-133106.txt",
    "price_at_trade": 127.44,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1270,9 +1384,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-133106.txt",
    "price_at_trade": 127.44,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1289,9 +1403,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-133106.txt",
    "price_at_trade": 127.44,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1308,9 +1422,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-133106.txt",
    "price_at_trade": 127.44,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.8
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1327,9 +1441,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1346,9 +1460,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1365,9 +1479,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1384,9 +1498,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1403,9 +1517,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1422,9 +1536,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132806.txt",
    "price_at_trade": 127.51,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -11.1
   },
   {
    "ticker": "AFL",
@@ -1441,9 +1555,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1460,9 +1574,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1479,9 +1593,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1498,9 +1612,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1517,9 +1631,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1536,9 +1650,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132480.txt",
    "price_at_trade": 125.78,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.7
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.9
   },
   {
    "ticker": "AFL",
@@ -1555,9 +1669,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132138.txt",
    "price_at_trade": 125.0,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -1574,9 +1688,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-132138.txt",
    "price_at_trade": 125.0,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -1593,9 +1707,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132138.txt",
    "price_at_trade": 125.0,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -1612,9 +1726,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-132138.txt",
    "price_at_trade": 125.0,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.1
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "AFL",
@@ -1631,9 +1745,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1650,9 +1764,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1669,9 +1783,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1688,9 +1802,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1707,9 +1821,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1726,9 +1840,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-131642.txt",
    "price_at_trade": 124.32,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "AFL",
@@ -1745,9 +1859,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-130860.txt",
    "price_at_trade": 124.76,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.2
   },
   {
    "ticker": "AFL",
@@ -1764,9 +1878,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-130860.txt",
    "price_at_trade": 124.76,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.2
   },
   {
    "ticker": "AFL",
@@ -1783,9 +1897,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-130860.txt",
    "price_at_trade": 124.76,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.2
   },
   {
    "ticker": "AFL",
@@ -1802,9 +1916,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-130860.txt",
    "price_at_trade": 124.76,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -9.9
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.2
   },
   {
    "ticker": "AFL",
@@ -1821,9 +1935,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-130427.txt",
    "price_at_trade": 125.27,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.5
   },
   {
    "ticker": "AFL",
@@ -1840,9 +1954,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-130427.txt",
    "price_at_trade": 125.27,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.5
   },
   {
    "ticker": "AFL",
@@ -1859,9 +1973,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-130427.txt",
    "price_at_trade": 125.27,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.3
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.5
   },
   {
    "ticker": "AFL",
@@ -1878,85 +1992,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-130427.txt",
    "price_at_trade": 125.27,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.3
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-19",
-   "shares": 17830.0,
-   "price": 127.86,
-   "value": 2279743.8,
-   "shares_after": 50041069.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-129961.txt",
-   "price_at_trade": 127.08,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.6
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-19",
-   "shares": 1670.0,
-   "price": 128.86,
-   "value": 215196.2,
-   "shares_after": 50039399.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-129961.txt",
-   "price_at_trade": 127.08,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.6
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-19",
-   "shares": 17830.0,
-   "price": 127.86,
-   "value": 2279743.8,
-   "shares_after": 50041069.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-129961.txt",
-   "price_at_trade": 127.08,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.6
-  },
-  {
-   "ticker": "AFL",
-   "company_name": "AFLAC INC",
-   "owner_name": "Japan Post Holdings Co., Ltd.",
-   "owner_title": "10% owner",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-17",
-   "reported_date": "2026-11-19",
-   "shares": 1670.0,
-   "price": 128.86,
-   "value": 215196.2,
-   "shares_after": 50039399.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/4977/0001104659-26-129961.txt",
-   "price_at_trade": 127.08,
-   "price_now": 112.38,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -11.6
+   "price_now": 113.31,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.5
   }
  ],
  "trump_trades": [],

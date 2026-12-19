@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -94,10 +94,10 @@
    "ticker": "KO",
    "est_shares": 115.8,
    "avg_price": 69.08,
-   "price_now": 93.14,
-   "est_position_value": 10787,
-   "total_return_pct": 34.8,
-   "total_return_usd": 2787,
+   "price_now": 92.79,
+   "est_position_value": 10746,
+   "total_return_pct": 34.3,
+   "total_return_usd": 2746,
    "first_buy": "2025-12-03",
    "last_trade": "2025-12-03"
   },
@@ -105,10 +105,10 @@
    "ticker": "META",
    "est_shares": 13.1,
    "avg_price": 611.36,
-   "price_now": 677.91,
-   "est_position_value": 8871,
-   "total_return_pct": 10.9,
-   "total_return_usd": 871,
+   "price_now": 703.8,
+   "est_position_value": 9210,
+   "total_return_pct": 15.1,
+   "total_return_usd": 1210,
    "first_buy": "2025-09-18",
    "last_trade": "2026-05-06"
   },
@@ -116,10 +116,10 @@
    "ticker": "EQIX",
    "est_shares": 7.7,
    "avg_price": 1032.49,
-   "price_now": 1034.4,
-   "est_position_value": 8015,
-   "total_return_pct": 0.2,
-   "total_return_usd": 15,
+   "price_now": 1049.55,
+   "est_position_value": 8133,
+   "total_return_pct": 1.7,
+   "total_return_usd": 132,
    "first_buy": "2026-08-07",
    "last_trade": "2026-08-07"
   },
@@ -127,43 +127,43 @@
    "ticker": "NVDA",
    "est_shares": 50.0,
    "avg_price": 183.45,
-   "price_now": 123.28,
-   "est_position_value": 6166,
-   "total_return_pct": -32.8,
-   "total_return_usd": -3010,
+   "price_now": 137.77,
+   "est_position_value": 6891,
+   "total_return_pct": -24.9,
+   "total_return_usd": -2285,
    "first_buy": "2025-08-01",
    "last_trade": "2026-10-28"
-  },
-  {
-   "ticker": "GS",
-   "est_shares": 7.8,
-   "avg_price": 1031.82,
-   "price_now": 792.94,
-   "est_position_value": 6148,
-   "total_return_pct": -23.2,
-   "total_return_usd": -1852,
-   "first_buy": "2026-09-03",
-   "last_trade": "2026-09-03"
   },
   {
    "ticker": "MSFT",
    "est_shares": 14.4,
    "avg_price": 554.73,
-   "price_now": 422.29,
-   "est_position_value": 6090,
-   "total_return_pct": -23.9,
-   "total_return_usd": -1910,
+   "price_now": 439.2,
+   "est_position_value": 6334,
+   "total_return_pct": -20.8,
+   "total_return_usd": -1666,
    "first_buy": "2026-02-05",
    "last_trade": "2026-11-04"
+  },
+  {
+   "ticker": "GS",
+   "est_shares": 7.8,
+   "avg_price": 1031.82,
+   "price_now": 814.51,
+   "est_position_value": 6316,
+   "total_return_pct": -21.1,
+   "total_return_usd": -1685,
+   "first_buy": "2026-09-03",
+   "last_trade": "2026-09-03"
   },
   {
    "ticker": "ORCL",
    "est_shares": 52.3,
    "avg_price": 153.1,
-   "price_now": 112.42,
-   "est_position_value": 5875,
-   "total_return_pct": -26.6,
-   "total_return_usd": -2126,
+   "price_now": 120.01,
+   "est_position_value": 6271,
+   "total_return_pct": -21.6,
+   "total_return_usd": -1729,
    "first_buy": "2025-01-14",
    "last_trade": "2025-01-14"
   },
@@ -171,10 +171,10 @@
    "ticker": "MU",
    "est_shares": 6.6,
    "avg_price": 1213.18,
-   "price_now": 801.79,
-   "est_position_value": 5288,
-   "total_return_pct": -33.9,
-   "total_return_usd": -2713,
+   "price_now": 859.81,
+   "est_position_value": 5670,
+   "total_return_pct": -29.1,
+   "total_return_usd": -2330,
    "first_buy": "2026-06-25",
    "last_trade": "2026-06-25"
   },
@@ -182,10 +182,10 @@
    "ticker": "KLAC",
    "est_shares": 30.1,
    "avg_price": 265.49,
-   "price_now": 140.91,
-   "est_position_value": 4246,
-   "total_return_pct": -46.9,
-   "total_return_usd": -3754,
+   "price_now": 151.3,
+   "est_position_value": 4559,
+   "total_return_pct": -43.0,
+   "total_return_usd": -3441,
    "first_buy": "2026-07-01",
    "last_trade": "2026-07-01"
   }
@@ -217,9 +217,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 288.71,
-   "price_now": 266.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.9,
+   "price_now": 279.92,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -3.0,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -247,9 +247,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 1062.37,
-   "price_now": 1013.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -4.6,
+   "price_now": 1019.7,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.0,
    "days_to_disclose": 6,
    "late_filing": false
   },
@@ -279,9 +279,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 1416.27,
-   "price_now": 1331.11,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.0,
+   "price_now": 1325.0,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.4,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -311,9 +311,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 626.75,
-   "price_now": 630.44,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.6,
+   "price_now": 699.42,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.6,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -343,9 +343,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 554.73,
-   "price_now": 422.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -23.9,
+   "price_now": 439.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -20.8,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -375,9 +375,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 215.04,
-   "price_now": 123.28,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -42.7,
+   "price_now": 137.77,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -35.9,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -407,9 +407,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 336.65,
-   "price_now": 261.96,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -22.2,
+   "price_now": 275.29,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -18.2,
    "days_to_disclose": 3,
    "late_filing": false
   },
@@ -437,9 +437,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 36.81,
-   "price_now": 30.79,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.4,
+   "price_now": 31.04,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -15.7,
    "days_to_disclose": 3,
    "late_filing": false
   },
@@ -467,9 +467,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 1031.82,
-   "price_now": 792.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -23.2,
+   "price_now": 814.51,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -21.1,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -499,9 +499,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 508.24,
-   "price_now": 422.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.9,
+   "price_now": 439.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -13.6,
    "days_to_disclose": 4,
    "late_filing": false
   },
@@ -529,9 +529,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 88.66,
-   "price_now": 74.24,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.3,
+   "price_now": 76.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -13.2,
    "days_to_disclose": 29,
    "late_filing": false
   },
@@ -559,9 +559,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 253.77,
-   "price_now": 244.88,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -3.5,
+   "price_now": 251.97,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.7,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -589,9 +589,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 1032.49,
-   "price_now": 1034.4,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.2,
+   "price_now": 1049.55,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.7,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -621,9 +621,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 347.57,
-   "price_now": 266.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -23.5,
+   "price_now": 279.92,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -19.5,
    "days_to_disclose": 1,
    "late_filing": false
   },
@@ -653,9 +653,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 353.15,
-   "price_now": 266.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -24.7,
+   "price_now": 279.92,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -20.7,
    "days_to_disclose": 39,
    "late_filing": false
   },
@@ -685,9 +685,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 343.22,
-   "price_now": 266.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -22.5,
+   "price_now": 279.92,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -18.4,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -717,9 +717,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 178.77,
-   "price_now": 266.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 48.8,
+   "price_now": 279.92,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 56.6,
    "days_to_disclose": 400,
    "late_filing": true
   },
@@ -747,9 +747,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 223.41,
-   "price_now": 250.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 12.0,
+   "price_now": 259.43,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 16.1,
    "days_to_disclose": 400,
    "late_filing": true
   },
@@ -777,9 +777,9 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 227.01,
-   "price_now": 250.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 10.3,
+   "price_now": 259.43,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 14.3,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -809,9 +809,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 274.7,
-   "price_now": 326.57,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 18.9,
+   "price_now": 328.73,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 19.7,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -841,9 +841,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 267.62,
-   "price_now": 326.57,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 22.0,
+   "price_now": 328.73,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 22.8,
    "days_to_disclose": 284,
    "late_filing": true
   },
@@ -873,9 +873,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 201.25,
-   "price_now": 326.57,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 62.3,
+   "price_now": 328.73,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 63.3,
    "days_to_disclose": 371,
    "late_filing": true
   },
@@ -903,9 +903,9 @@
    "sector": "Agriculture & Food",
    "committee_overlap": [],
    "price_at_trade": 69.08,
-   "price_now": 93.14,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 34.8,
+   "price_now": 92.79,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 34.3,
    "days_to_disclose": 247,
    "late_filing": true
   },
@@ -933,9 +933,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 72.93,
-   "price_now": 87.78,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.4,
+   "price_now": 88.11,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.8,
    "days_to_disclose": 1,
    "late_filing": false
   },
@@ -965,9 +965,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 1039.83,
-   "price_now": 1331.11,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 28.0,
+   "price_now": 1325.0,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4,
    "days_to_disclose": 248,
    "late_filing": true
   },
@@ -997,9 +997,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 1188.59,
-   "price_now": 1331.11,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 12.0,
+   "price_now": 1325.0,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.5,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -1029,9 +1029,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 1073.86,
-   "price_now": 1331.11,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 24.0,
+   "price_now": 1325.0,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 23.4,
    "days_to_disclose": 217,
    "late_filing": true
   },
@@ -1059,9 +1059,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 601.5,
-   "price_now": 767.07,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 27.5,
+   "price_now": 805.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.9,
    "days_to_disclose": 305,
    "late_filing": true
   },
@@ -1091,9 +1091,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 265.49,
-   "price_now": 140.91,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -46.9,
+   "price_now": 151.3,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -43.0,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -1123,9 +1123,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 650.89,
-   "price_now": 677.91,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.2,
+   "price_now": 703.8,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 8.1,
    "days_to_disclose": 210,
    "late_filing": true
   },
@@ -1155,9 +1155,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 611.36,
-   "price_now": 677.91,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 10.9,
+   "price_now": 703.8,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.1,
    "days_to_disclose": 93,
    "late_filing": true
   },
@@ -1187,9 +1187,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 776.49,
-   "price_now": 677.91,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -12.7,
+   "price_now": 703.8,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -9.4,
    "days_to_disclose": 323,
    "late_filing": true
   },
@@ -1219,9 +1219,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 1213.18,
-   "price_now": 801.79,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -33.9,
+   "price_now": 859.81,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -29.1,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -1251,9 +1251,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 351.49,
-   "price_now": 422.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.1,
+   "price_now": 439.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 25.0,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -1283,9 +1283,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 394.86,
-   "price_now": 422.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 6.9,
+   "price_now": 439.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.2,
    "days_to_disclose": 168,
    "late_filing": true
   },
@@ -1315,9 +1315,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 390.43,
-   "price_now": 422.29,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 8.2,
+   "price_now": 439.2,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 12.5,
    "days_to_disclose": 183,
    "late_filing": true
   },
@@ -1347,9 +1347,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 195.21,
-   "price_now": 123.28,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -36.8,
+   "price_now": 137.77,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -29.4,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -1379,9 +1379,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 173.02,
-   "price_now": 123.28,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -28.7,
+   "price_now": 137.77,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -20.4,
    "days_to_disclose": 371,
    "late_filing": true
   },
@@ -1411,9 +1411,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 177.15,
-   "price_now": 123.28,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -30.4,
+   "price_now": 137.77,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -22.2,
    "days_to_disclose": 372,
    "late_filing": true
   },
@@ -1443,9 +1443,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 153.1,
-   "price_now": 112.42,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -26.6,
+   "price_now": 120.01,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -21.6,
    "days_to_disclose": 570,
    "late_filing": true
   },
@@ -1475,9 +1475,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 133.79,
-   "price_now": 182.96,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 36.8,
+   "price_now": 194.8,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 45.6,
    "days_to_disclose": 93,
    "late_filing": true
   },
@@ -1507,9 +1507,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 177.49,
-   "price_now": 182.96,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 3.1,
+   "price_now": 194.8,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 9.8,
    "days_to_disclose": 210,
    "late_filing": true
   },
@@ -1539,9 +1539,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 22.52,
-   "price_now": 25.5,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 13.2,
+   "price_now": 26.01,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.5,
    "days_to_disclose": 619,
    "late_filing": true
   },
@@ -1569,9 +1569,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 92.63,
-   "price_now": 104.07,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 12.3,
+   "price_now": 106.56,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.0,
    "days_to_disclose": 457,
    "late_filing": true
   },
@@ -1601,9 +1601,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 225.99,
-   "price_now": 75.91,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -66.4,
+   "price_now": 79.14,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -65.0,
    "days_to_disclose": 599,
    "late_filing": true
   },
@@ -1633,9 +1633,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 520.96,
-   "price_now": 698.45,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 34.1,
+   "price_now": 712.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 36.7,
    "days_to_disclose": 603,
    "late_filing": true
   }

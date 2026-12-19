@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-19T01:37+00:00",
+ "ticker": "FRPT",
+ "company": {
+  "name": "Freshpet, Inc.",
+  "cik": 1611647,
+  "sic": 2040,
+  "industry": "Grain Mill Products",
+  "sector": "Agriculture & Food"
+ },
+ "price_now": 62.36,
+ "price_date": "2026-12-17",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "FRPT",
+   "company_name": "Freshpet, Inc.",
+   "owner_name": "Walsh Cathal",
+   "owner_title": "SVP-Managing Director, Europe",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 9428.0,
+   "price": 58.41,
+   "value": 550689.48,
+   "shares_after": 12618.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1611647/0000929638-26-004743.txt",
+   "price_at_trade": 58.63,
+   "price_now": 62.36,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 6.4
+  },
+  {
+   "ticker": "FRPT",
+   "company_name": "Freshpet, Inc.",
+   "owner_name": "Walsh Cathal",
+   "owner_title": "SVP-Managing Director, Europe",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 9428.0,
+   "price": 58.41,
+   "value": 550689.48,
+   "shares_after": 12618.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1623774/0000929638-26-004743.txt",
+   "price_at_trade": 58.63,
+   "price_now": 62.36,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 6.4
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

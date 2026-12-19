@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "ALKT",
  "company": {
   "name": "ALKAMI TECHNOLOGY, INC.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 11.2,
- "price_date": "2026-12-16",
+ "price_now": 11.66,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 13.35,
-   "price_now": 11.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -16.1,
+   "price_now": 11.66,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -12.7,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -72,15 +72,54 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 20.07,
-   "price_now": 11.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -44.2,
+   "price_now": 11.66,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -41.9,
    "days_to_disclose": 32,
    "late_filing": false
   }
  ],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "ALKT",
+   "company_name": "ALKAMI TECHNOLOGY, INC.",
+   "owner_name": "Yastine Barbara A.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-05-14",
+   "reported_date": "2026-12-17",
+   "shares": 20552.0,
+   "price": 16.341,
+   "value": 335840.23,
+   "shares_after": 71561.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1506757/0001506757-26-000006.txt",
+   "price_at_trade": 16.62,
+   "price_now": 11.66,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -29.8
+  },
+  {
+   "ticker": "ALKT",
+   "company_name": "ALKAMI TECHNOLOGY, INC.",
+   "owner_name": "Yastine Barbara A.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-05-14",
+   "reported_date": "2026-12-17",
+   "shares": 20552.0,
+   "price": 16.341,
+   "value": 335840.23,
+   "shares_after": 71561.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1529274/0001506757-26-000006.txt",
+   "price_at_trade": 16.62,
+   "price_now": 11.66,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -29.8
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "MAMA",
  "company": {
   "name": "Mama's Creations, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Sausages & Other Prepared Meat Products",
   "sector": "Agriculture & Food"
  },
- "price_now": 9.06,
- "price_date": "2026-12-16",
+ "price_now": 9.87,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "MAMA",
+   "company_name": "Mama's Creations, Inc.",
+   "owner_name": "HALVIN FRED",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1000.0,
+   "price": 8.88,
+   "value": 8880.0,
+   "shares_after": 3200.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520358/0002134303-26-000007.txt",
+   "price_at_trade": 8.89,
+   "price_now": 9.87,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
+  {
+   "ticker": "MAMA",
+   "company_name": "Mama's Creations, Inc.",
+   "owner_name": "HALVIN FRED",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1000.0,
+   "price": 8.88,
+   "value": 8880.0,
+   "shares_after": 3200.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2134303/0002134303-26-000007.txt",
+   "price_at_trade": 8.89,
+   "price_now": 9.87,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
   {
    "ticker": "MAMA",
    "company_name": "Mama's Creations, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1485478/0001485478-26-000004.txt",
    "price_at_trade": 8.56,
-   "price_now": 9.06,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.8
+   "price_now": 9.87,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.3
   },
   {
    "ticker": "MAMA",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1520358/0001485478-26-000004.txt",
    "price_at_trade": 8.56,
-   "price_now": 9.06,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.8
+   "price_now": 9.87,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.3
   }
  ],
  "trump_trades": [],

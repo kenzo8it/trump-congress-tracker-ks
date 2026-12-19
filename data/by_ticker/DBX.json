@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "DBX",
  "company": {
   "name": "DROPBOX, INC.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 36.2,
- "price_date": "2026-12-16",
+ "price_now": 35.34,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 27.38,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 32.2,
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 29.1,
    "days_to_disclose": 266,
    "late_filing": true
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 25.79,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 40.4,
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 37.0,
    "days_to_disclose": 447,
    "late_filing": true
   }
@@ -89,10 +89,10 @@
    "ticker": "DBX",
    "est_shares": 18.0,
    "avg_price": 25.79,
-   "price_now": 36.2,
-   "est_position_value": 652,
-   "total_return_pct": 40.4,
-   "total_return_usd": 188,
+   "price_now": 35.34,
+   "est_position_value": 637,
+   "total_return_pct": 37.0,
+   "total_return_usd": 172,
    "first_buy": "2024-10-23",
    "last_trade": "2025-04-22"
   }
@@ -101,6 +101,44 @@
   {
    "ticker": "DBX",
    "company_name": "DROPBOX, INC.",
+   "owner_name": "Schubach Sarah Elizabeth",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1276.0,
+   "price": 36.66,
+   "value": 46778.16,
+   "shares_after": 119592.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0002075704-26-000050.txt",
+   "price_at_trade": 36.1,
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.1
+  },
+  {
+   "ticker": "DBX",
+   "company_name": "DROPBOX, INC.",
+   "owner_name": "Schubach Sarah Elizabeth",
+   "owner_title": "Chief Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1276.0,
+   "price": 36.66,
+   "value": 46778.16,
+   "shares_after": 119592.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2075704/0002075704-26-000050.txt",
+   "price_at_trade": 36.1,
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.1
+  },
+  {
+   "ticker": "DBX",
+   "company_name": "DROPBOX, INC.",
    "owner_name": "Houston Andrew",
    "owner_title": "Director, Co-CEO, 10% owner",
    "trade_type": "SELL",
@@ -113,9 +151,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001734563-26-000029.txt",
    "price_at_trade": 36.87,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.8
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "DBX",
@@ -132,9 +170,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001734563-26-000029.txt",
    "price_at_trade": 36.87,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.8
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "DBX",
@@ -151,9 +189,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1734563/0001734563-26-000029.txt",
    "price_at_trade": 36.87,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.8
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "DBX",
@@ -170,9 +208,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1734563/0001734563-26-000029.txt",
    "price_at_trade": 36.87,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.8
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "DBX",
@@ -189,9 +227,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0002075704-26-000047.txt",
    "price_at_trade": 35.88,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.9
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "DBX",
@@ -208,9 +246,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2075704/0002075704-26-000047.txt",
    "price_at_trade": 35.88,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.9
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "DBX",
@@ -227,9 +265,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001647550-26-000005.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -246,9 +284,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001734563-26-000028.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -265,9 +303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001807571-26-000013.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -284,9 +322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0001807571-26-000013.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -303,9 +341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/0002075704-26-000046.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -322,9 +360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1647550/0001647550-26-000005.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -341,9 +379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1734563/0001734563-26-000028.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -360,9 +398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1807571/0001807571-26-000013.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -379,9 +417,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1807571/0001807571-26-000013.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "DBX",
@@ -398,9 +436,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2075704/0002075704-26-000046.txt",
    "price_at_trade": 34.66,
-   "price_now": 36.2,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 4.4
+   "price_now": 35.34,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.0
   }
  ],
  "trump_trades": [],

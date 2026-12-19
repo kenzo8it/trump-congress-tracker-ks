@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-19T01:37+00:00",
+ "ticker": "JMIA",
+ "company": {
+  "name": "Jumia Technologies AG",
+  "cik": 1756708,
+  "sic": 5961,
+  "industry": "Retail-Catalog & Mail-Order Houses",
+  "sector": "Retail & Consumer"
+ },
+ "price_now": 4.4,
+ "price_date": "2026-12-17",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "JMIA",
+   "company_name": "Jumia Technologies AG",
+   "owner_name": "Hiridjee Hassanein Shahreza",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 300000.0,
+   "price": 4.3737,
+   "value": 1312110.0,
+   "shares_after": 13419635.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1756708/0002069822-26-000002.txt",
+   "price_at_trade": 4.37,
+   "price_now": 4.4,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
+  },
+  {
+   "ticker": "JMIA",
+   "company_name": "Jumia Technologies AG",
+   "owner_name": "Hiridjee Hassanein Shahreza",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 300000.0,
+   "price": 4.3737,
+   "value": 1312110.0,
+   "shares_after": 13419635.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2118544/0002069822-26-000002.txt",
+   "price_at_trade": 4.37,
+   "price_now": 4.4,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.7
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

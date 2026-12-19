@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "HAWK",
  "company": {
   "name": "HawkEye 360, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 18.66,
- "price_date": "2026-12-16",
+ "price_now": 19.25,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Zeitouni Patrick Elie",
    "owner_title": "Chief Strategy Officer",
    "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1100.0,
+   "price": 19.85,
+   "value": 21835.0,
+   "shares_after": 85046.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1750704/0002127470-26-000010.txt",
+   "price_at_trade": 19.19,
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.3
+  },
+  {
+   "ticker": "HAWK",
+   "company_name": "HawkEye 360, Inc.",
+   "owner_name": "Zeitouni Patrick Elie",
+   "owner_title": "Chief Strategy Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 1100.0,
+   "price": 19.85,
+   "value": 21835.0,
+   "shares_after": 85046.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2127470/0002127470-26-000010.txt",
+   "price_at_trade": 19.19,
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.3
+  },
+  {
+   "ticker": "HAWK",
+   "company_name": "HawkEye 360, Inc.",
+   "owner_name": "Zeitouni Patrick Elie",
+   "owner_title": "Chief Strategy Officer",
+   "trade_type": "SELL",
    "traded_date": "2026-12-09",
    "reported_date": "2026-12-11",
    "shares": 2700.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1750704/0002127470-26-000008.txt",
    "price_at_trade": 18.93,
-   "price_now": 18.66,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.4
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.7
   },
   {
    "ticker": "HAWK",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2127470/0002127470-26-000008.txt",
    "price_at_trade": 18.93,
-   "price_now": 18.66,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -1.4
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.7
   },
   {
    "ticker": "HAWK",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1695566/0001695566-26-000015.txt",
    "price_at_trade": 19.73,
-   "price_now": 18.66,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.4
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.4
   },
   {
    "ticker": "HAWK",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1750704/0001695566-26-000015.txt",
    "price_at_trade": 19.73,
-   "price_now": 18.66,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.4
+   "price_now": 19.25,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.4
   }
  ],
  "trump_trades": [],

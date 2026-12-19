@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-19T01:37+00:00",
+ "ticker": "MQY",
+ "company": {
+  "name": "BLACKROCK MUNIYIELD QUALITY FUND, INC.",
+  "cik": 890196,
+  "sic": 0,
+  "industry": "",
+  "sector": "Other"
+ },
+ "price_now": 9.79,
+ "price_date": "2026-12-18",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "MQY",
+   "company_name": "BLACKROCK MUNIYIELD QUALITY FUND, INC.",
+   "owner_name": "KESTER W CARL",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 831.0,
+   "price": 9.88,
+   "value": 8210.28,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1141904/0001193125-26-500619.txt",
+   "price_at_trade": 9.78,
+   "price_now": 9.79,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.1
+  },
+  {
+   "ticker": "MQY",
+   "company_name": "BLACKROCK MUNIYIELD QUALITY FUND, INC.",
+   "owner_name": "KESTER W CARL",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 831.0,
+   "price": 9.88,
+   "value": 8210.28,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/890196/0001193125-26-500619.txt",
+   "price_at_trade": 9.78,
+   "price_now": 9.79,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

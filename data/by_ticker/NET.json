@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "NET",
  "company": {
   "name": "Cloudflare, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 348.51,
- "price_date": "2026-12-16",
+ "price_now": 366.05,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 301.36,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.6,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.5,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 166.88,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 108.8,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 119.3,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -104,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 177.35,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 96.5,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 106.4,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -134,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 202.66,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 72.0,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 80.6,
    "days_to_disclose": 19,
    "late_filing": false
   },
@@ -164,9 +164,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 196.53,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 77.3,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 86.3,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -194,9 +194,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 210.01,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 65.9,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 74.3,
    "days_to_disclose": 32,
    "late_filing": false
   }
@@ -211,15 +211,471 @@
    "ticker": "NET",
    "est_shares": 57.9,
    "avg_price": 189.32,
-   "price_now": 348.51,
-   "est_position_value": 20175,
-   "total_return_pct": 84.1,
-   "total_return_usd": 9216,
+   "price_now": 366.05,
+   "est_position_value": 21191,
+   "total_return_pct": 93.4,
+   "total_return_usd": 10231,
    "first_buy": "2025-10-17",
    "last_trade": "2026-08-18"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 120.0,
+   "price": 355.3867,
+   "value": 42646.4,
+   "shares_after": 111451.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 400.0,
+   "price": 356.8069,
+   "value": 142722.76,
+   "shares_after": 111051.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 440.0,
+   "price": 357.9291,
+   "value": 157488.8,
+   "shares_after": 110611.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 800.0,
+   "price": 358.9429,
+   "value": 287154.32,
+   "shares_after": 109811.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1480.0,
+   "price": 359.9641,
+   "value": 532746.87,
+   "shares_after": 108331.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1170.0,
+   "price": 360.8063,
+   "value": 422143.37,
+   "shares_after": 107161.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 870.0,
+   "price": 361.8692,
+   "value": 314826.2,
+   "shares_after": 106291.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1119.0,
+   "price": 362.8318,
+   "value": 406008.78,
+   "shares_after": 105172.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1480.0,
+   "price": 363.9726,
+   "value": 538679.45,
+   "shares_after": 103692.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 2237.0,
+   "price": 365.1192,
+   "value": 816771.65,
+   "shares_after": 101455.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 2023.0,
+   "price": 366.0927,
+   "value": 740605.53,
+   "shares_after": 99432.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 361.0,
+   "price": 366.7032,
+   "value": 132379.86,
+   "shares_after": 99071.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1473289/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 120.0,
+   "price": 355.3867,
+   "value": 42646.4,
+   "shares_after": 111451.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 400.0,
+   "price": 356.8069,
+   "value": 142722.76,
+   "shares_after": 111051.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 440.0,
+   "price": 357.9291,
+   "value": 157488.8,
+   "shares_after": 110611.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 800.0,
+   "price": 358.9429,
+   "value": 287154.32,
+   "shares_after": 109811.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1480.0,
+   "price": 359.9641,
+   "value": 532746.87,
+   "shares_after": 108331.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1170.0,
+   "price": 360.8063,
+   "value": 422143.37,
+   "shares_after": 107161.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 870.0,
+   "price": 361.8692,
+   "value": 314826.2,
+   "shares_after": 106291.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1119.0,
+   "price": 362.8318,
+   "value": 406008.78,
+   "shares_after": 105172.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 1480.0,
+   "price": 363.9726,
+   "value": 538679.45,
+   "shares_after": 103692.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 2237.0,
+   "price": 365.1192,
+   "value": 816771.65,
+   "shares_after": 101455.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 2023.0,
+   "price": 366.0927,
+   "value": 740605.53,
+   "shares_after": 99432.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "NET",
+   "company_name": "Cloudflare, Inc.",
+   "owner_name": "SEIFERT THOMAS J",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 361.0,
+   "price": 366.7032,
+   "value": 132379.86,
+   "shares_after": 99071.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001473289-26-000035.txt",
+   "price_at_trade": 366.05,
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "NET",
    "company_name": "Cloudflare, Inc.",
@@ -235,9 +691,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786926-26-000008.txt",
    "price_at_trade": 348.51,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.0
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "NET",
@@ -254,9 +710,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786926/0001786926-26-000008.txt",
    "price_at_trade": 348.51,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 0.0
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "NET",
@@ -273,9 +729,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -292,9 +748,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -311,9 +767,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -330,9 +786,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -349,9 +805,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -368,9 +824,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -387,9 +843,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -406,9 +862,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -425,9 +881,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -444,9 +900,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -463,9 +919,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -482,9 +938,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -501,9 +957,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -520,9 +976,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -539,9 +995,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -558,9 +1014,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -577,9 +1033,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -596,9 +1052,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -615,9 +1071,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -634,9 +1090,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -653,9 +1109,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -672,9 +1128,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136349.txt",
    "price_at_trade": 330.87,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 5.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "NET",
@@ -691,9 +1147,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -710,9 +1166,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -729,9 +1185,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -748,9 +1204,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -767,9 +1223,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -786,9 +1242,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -805,9 +1261,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -824,9 +1280,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -843,9 +1299,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -862,9 +1318,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -881,9 +1337,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -900,9 +1356,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -919,9 +1375,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -938,9 +1394,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -957,9 +1413,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -976,9 +1432,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -995,9 +1451,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1014,9 +1470,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1033,9 +1489,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1052,9 +1508,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1071,9 +1527,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1090,9 +1546,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1109,9 +1565,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1128,9 +1584,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 349.6,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.7
   },
   {
    "ticker": "NET",
@@ -1147,9 +1603,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1166,9 +1622,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1185,9 +1641,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1204,9 +1660,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1223,9 +1679,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1242,9 +1698,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1261,9 +1717,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1280,9 +1736,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1299,9 +1755,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1318,9 +1774,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1337,9 +1793,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1356,9 +1812,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1375,9 +1831,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1394,9 +1850,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1413,9 +1869,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1432,9 +1888,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1451,9 +1907,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1470,9 +1926,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1489,9 +1945,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1508,9 +1964,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1527,9 +1983,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1546,9 +2002,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1565,9 +2021,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1584,9 +2040,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001104659-26-136348.txt",
    "price_at_trade": 376.0,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.6
   },
   {
    "ticker": "NET",
@@ -1603,9 +2059,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1622,9 +2078,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1641,9 +2097,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1660,9 +2116,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1679,9 +2135,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1698,9 +2154,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000030.txt",
    "price_at_trade": 373.65,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -6.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -2.0
   },
   {
    "ticker": "NET",
@@ -1717,9 +2173,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1736,9 +2192,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1755,9 +2211,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1774,9 +2230,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1366574/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1793,9 +2249,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1812,9 +2268,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1831,9 +2287,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1850,9 +2306,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001366574-26-000028.txt",
    "price_at_trade": 287.29,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 21.3
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 27.4
   },
   {
    "ticker": "NET",
@@ -1869,9 +2325,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1888,9 +2344,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1907,9 +2363,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1926,9 +2382,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1945,9 +2401,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1964,9 +2420,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -1983,9 +2439,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2002,9 +2458,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2021,9 +2477,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2040,9 +2496,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2059,9 +2515,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2078,9 +2534,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2097,9 +2553,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2116,9 +2572,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2135,9 +2591,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2154,9 +2610,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2173,9 +2629,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2192,9 +2648,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2211,9 +2667,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2230,9 +2686,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2249,9 +2705,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2268,9 +2724,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2287,9 +2743,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2306,9 +2762,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2325,9 +2781,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2344,9 +2800,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000031.txt",
    "price_at_trade": 274.96,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 26.7
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 33.1
   },
   {
    "ticker": "NET",
@@ -2363,9 +2819,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2382,9 +2838,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2401,9 +2857,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2420,9 +2876,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2439,9 +2895,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2458,9 +2914,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2477,9 +2933,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2496,9 +2952,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2515,9 +2971,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2534,9 +2990,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2553,9 +3009,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2572,9 +3028,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2591,9 +3047,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2610,9 +3066,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2629,9 +3085,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2648,9 +3104,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2667,9 +3123,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2686,9 +3142,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 303.68,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 14.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 20.5
   },
   {
    "ticker": "NET",
@@ -2705,9 +3161,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2724,9 +3180,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2743,9 +3199,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2762,9 +3218,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2781,9 +3237,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2800,9 +3256,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2819,9 +3275,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2838,9 +3294,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2857,9 +3313,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2876,9 +3332,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2895,9 +3351,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2914,9 +3370,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2933,9 +3389,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2952,9 +3408,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2971,9 +3427,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -2990,9 +3446,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -3009,9 +3465,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -3028,9 +3484,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -3047,9 +3503,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   },
   {
    "ticker": "NET",
@@ -3066,47 +3522,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1786951/0001786951-26-000029.txt",
    "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
-  },
-  {
-   "ticker": "NET",
-   "company_name": "Cloudflare, Inc.",
-   "owner_name": "Hawkins Mark J",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-18",
-   "reported_date": "2026-11-19",
-   "shares": 600.0,
-   "price": 291.09,
-   "value": 174654.0,
-   "shares_after": 10032.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1430437/0001430437-26-000020.txt",
-   "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
-  },
-  {
-   "ticker": "NET",
-   "company_name": "Cloudflare, Inc.",
-   "owner_name": "Hawkins Mark J",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-18",
-   "reported_date": "2026-11-19",
-   "shares": 600.0,
-   "price": 291.09,
-   "value": 174654.0,
-   "shares_after": 10032.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/0001430437-26-000020.txt",
-   "price_at_trade": 300.91,
-   "price_now": 348.51,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 15.8
+   "price_now": 366.05,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 21.6
   }
  ],
  "trump_trades": [],

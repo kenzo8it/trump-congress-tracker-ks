@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "DINO",
  "company": {
   "name": "HF Sinclair Corp",
@@ -8,8 +8,8 @@
   "industry": "Pipe Lines (No Natural Gas)",
   "sector": "Transport & Autos"
  },
- "price_now": 81.69,
- "price_date": "2026-12-16",
+ "price_now": 85.74,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Transport & Autos",
    "committee_overlap": [],
    "price_at_trade": 49.46,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 65.2,
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 73.4,
    "days_to_disclose": 20,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Transport & Autos",
    "committee_overlap": [],
    "price_at_trade": 41.51,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 96.8,
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 106.6,
    "days_to_disclose": 158,
    "late_filing": true
   },
@@ -102,15 +102,53 @@
    "sector": "Transport & Autos",
    "committee_overlap": [],
    "price_at_trade": 39.21,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 108.3,
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 118.7,
    "days_to_disclose": 447,
    "late_filing": true
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "DINO",
+   "company_name": "HF Sinclair Corp",
+   "owner_name": "White Scott Stephen",
+   "owner_title": "SVP, Operations",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1054.0,
+   "price": 81.69,
+   "value": 86101.26,
+   "shares_after": 10288.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1915657/0001193125-26-501600.txt",
+   "price_at_trade": 81.69,
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.0
+  },
+  {
+   "ticker": "DINO",
+   "company_name": "HF Sinclair Corp",
+   "owner_name": "White Scott Stephen",
+   "owner_title": "SVP, Operations",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1054.0,
+   "price": 81.69,
+   "value": 86101.26,
+   "shares_after": 10288.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2145994/0001193125-26-501600.txt",
+   "price_at_trade": 81.69,
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.0
+  },
   {
    "ticker": "DINO",
    "company_name": "HF Sinclair Corp",
@@ -126,9 +164,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1915657/0001193125-26-496164.txt",
    "price_at_trade": 82.0,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.4
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.6
   },
   {
    "ticker": "DINO",
@@ -145,9 +183,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2131642/0001193125-26-496164.txt",
    "price_at_trade": 82.0,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -0.4
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.6
   },
   {
    "ticker": "DINO",
@@ -164,9 +202,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1915657/0001193125-26-485543.txt",
    "price_at_trade": 91.35,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.6
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.1
   },
   {
    "ticker": "DINO",
@@ -183,9 +221,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2145603/0001193125-26-485543.txt",
    "price_at_trade": 91.35,
-   "price_now": 81.69,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -10.6
+   "price_now": 85.74,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -6.1
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "PLUG",
  "company": {
   "name": "PLUG POWER INC",
@@ -8,8 +8,8 @@
   "industry": "Electrical Industrial Apparatus",
   "sector": "Construction & Industrials"
  },
- "price_now": 1.0,
- "price_date": "2026-12-16",
+ "price_now": 1.07,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "PLUG",
+   "company_name": "PLUG POWER INC",
+   "owner_name": "Crespo Jose Luis",
+   "owner_title": "Director, CEO & President",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 50000.0,
+   "price": 1.005,
+   "value": 50250.0,
+   "shares_after": 457332.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/0001104659-26-138483.txt",
+   "price_at_trade": 1.0,
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 7.0
+  },
+  {
+   "ticker": "PLUG",
+   "company_name": "PLUG POWER INC",
+   "owner_name": "Crespo Jose Luis",
+   "owner_title": "Director, CEO & President",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 50000.0,
+   "price": 1.005,
+   "value": 50250.0,
+   "shares_after": 457332.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1893770/0001104659-26-138483.txt",
+   "price_at_trade": 1.0,
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 7.0
+  },
+  {
+   "ticker": "PLUG",
+   "company_name": "PLUG POWER INC",
+   "owner_name": "Conway Gerard L JR",
+   "owner_title": "Gen. Coun, Corp Sec., Exec. VP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 32580.0,
+   "price": 1.018,
+   "value": 33166.44,
+   "shares_after": 226902.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/0001104659-26-138568.txt",
+   "price_at_trade": 1.01,
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.9
+  },
+  {
+   "ticker": "PLUG",
+   "company_name": "PLUG POWER INC",
+   "owner_name": "Conway Gerard L JR",
+   "owner_title": "Gen. Coun, Corp Sec., Exec. VP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 32580.0,
+   "price": 1.018,
+   "value": 33166.44,
+   "shares_after": 226902.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1308706/0001104659-26-138568.txt",
+   "price_at_trade": 1.01,
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 5.9
+  },
   {
    "ticker": "PLUG",
    "company_name": "PLUG POWER INC",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/0001104659-26-133110.txt",
    "price_at_trade": 1.09,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -8.3
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.8
   },
   {
    "ticker": "PLUG",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1893770/0001104659-26-133110.txt",
    "price_at_trade": 1.09,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -8.3
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.8
   },
   {
    "ticker": "PLUG",
@@ -73,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/0001104659-26-132479.txt",
    "price_at_trade": 0.93,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 7.5
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "PLUG",
@@ -92,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1224978/0001104659-26-132479.txt",
    "price_at_trade": 0.93,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 7.5
+   "price_now": 1.07,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 15.1
   }
  ],
  "trump_trades": [],

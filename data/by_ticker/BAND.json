@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "BAND",
  "company": {
   "name": "Bandwidth Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 38.46,
- "price_date": "2026-12-16",
+ "price_now": 41.44,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BAND",
+   "company_name": "Bandwidth Inc.",
+   "owner_name": "Roush Lukas M.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1500.0,
+   "price": 40.0,
+   "value": 60000.0,
+   "shares_after": 59102.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001758209-26-000024.txt",
+   "price_at_trade": 38.46,
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 7.7
+  },
+  {
+   "ticker": "BAND",
+   "company_name": "Bandwidth Inc.",
+   "owner_name": "Roush Lukas M.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 1500.0,
+   "price": 40.0,
+   "value": 60000.0,
+   "shares_after": 59102.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1758209/0001758209-26-000024.txt",
+   "price_at_trade": 38.46,
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 7.7
+  },
   {
    "ticker": "BAND",
    "company_name": "Bandwidth Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001804735-26-000032.txt",
    "price_at_trade": 39.53,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -2.7
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.8
   },
   {
    "ticker": "BAND",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1804735/0001804735-26-000032.txt",
    "price_at_trade": 39.53,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -2.7
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 4.8
   },
   {
    "ticker": "BAND",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -168,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -187,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1807759/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -206,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1807759/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -225,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1807759/0001807759-26-000026.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -244,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967808/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -263,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967808/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -282,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967808/0001967808-26-000036.txt",
    "price_at_trade": 41.52,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -7.4
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "BAND",
@@ -301,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405026/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "BAND",
@@ -320,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405026/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "BAND",
@@ -339,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1405026/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "BAND",
@@ -358,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "BAND",
@@ -377,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   },
   {
    "ticker": "BAND",
@@ -396,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1514416/0001405026-26-000051.txt",
    "price_at_trade": 40.88,
-   "price_now": 38.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -5.9
+   "price_now": 41.44,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 1.4
   }
  ],
  "trump_trades": [],

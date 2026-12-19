@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "REPL",
  "company": {
   "name": "Replimune Group, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 22.94,
- "price_date": "2026-12-16",
+ "price_now": 23.61,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "REPL",
+   "company_name": "Replimune Group, Inc.",
+   "owner_name": "Astley-Sparke Philip",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 130872.0,
+   "price": 23.28,
+   "value": 3046700.16,
+   "shares_after": 1074295.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1376491/0001104659-26-138601.txt",
+   "price_at_trade": 22.94,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.9
+  },
+  {
+   "ticker": "REPL",
+   "company_name": "Replimune Group, Inc.",
+   "owner_name": "Astley-Sparke Philip",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 130872.0,
+   "price": 23.28,
+   "value": 3046700.16,
+   "shares_after": 1074295.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1737953/0001104659-26-138601.txt",
+   "price_at_trade": 22.94,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 2.9
+  },
+  {
+   "ticker": "REPL",
+   "company_name": "Replimune Group, Inc.",
+   "owner_name": "Astley-Sparke Philip",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 157247.0,
+   "price": 23.83,
+   "value": 3747196.01,
+   "shares_after": 1205167.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1376491/0001104659-26-138601.txt",
+   "price_at_trade": 23.85,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.0
+  },
+  {
+   "ticker": "REPL",
+   "company_name": "Replimune Group, Inc.",
+   "owner_name": "Astley-Sparke Philip",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 157247.0,
+   "price": 23.83,
+   "value": 3747196.01,
+   "shares_after": 1205167.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1737953/0001104659-26-138601.txt",
+   "price_at_trade": 23.85,
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.0
+  },
   {
    "ticker": "REPL",
    "company_name": "Replimune Group, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1737953/0001104659-26-131276.txt",
    "price_at_trade": 19.07,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 23.8
   },
   {
    "ticker": "REPL",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1737953/0001104659-26-131277.txt",
    "price_at_trade": 19.07,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 23.8
   },
   {
    "ticker": "REPL",
@@ -73,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1860609/0001104659-26-131277.txt",
    "price_at_trade": 19.07,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 23.8
   },
   {
    "ticker": "REPL",
@@ -92,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956241/0001104659-26-131276.txt",
    "price_at_trade": 19.07,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 20.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 23.8
   },
   {
    "ticker": "REPL",
@@ -111,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1737953/0001104659-26-131276.txt",
    "price_at_trade": 19.23,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 19.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 22.8
   },
   {
    "ticker": "REPL",
@@ -130,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1956241/0001104659-26-131276.txt",
    "price_at_trade": 19.23,
-   "price_now": 22.94,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 19.3
+   "price_now": 23.61,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 22.8
   }
  ],
  "trump_trades": [],

@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-19T01:37+00:00",
+ "ticker": "MHD",
+ "company": {
+  "name": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+  "cik": 1034665,
+  "sic": null,
+  "industry": "",
+  "sector": null
+ },
+ "price_now": 10.05,
+ "price_date": "2026-12-18",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "MHD",
+   "company_name": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+   "owner_name": "KESTER W CARL",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 255.0,
+   "price": 10.16,
+   "value": 2590.8,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1034665/0001193125-26-500586.txt",
+   "price_at_trade": 10.16,
+   "price_now": 10.05,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -1.1
+  },
+  {
+   "ticker": "MHD",
+   "company_name": "BLACKROCK MUNIHOLDINGS FUND, INC.",
+   "owner_name": "KESTER W CARL",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 255.0,
+   "price": 10.16,
+   "value": 2590.8,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1141904/0001193125-26-500586.txt",
+   "price_at_trade": 10.16,
+   "price_now": 10.05,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -1.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

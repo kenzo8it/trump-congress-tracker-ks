@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "FRSH",
  "company": {
   "name": "Freshworks Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 10.73,
- "price_date": "2026-12-16",
+ "price_now": 10.89,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FRSH",
+   "company_name": "Freshworks Inc.",
+   "owner_name": "Manning Ryan",
+   "owner_title": "Chief Product & Tech Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 32834.0,
+   "price": 11.11,
+   "value": 364785.74,
+   "shares_after": 1090116.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1544522/0001544522-26-000194.txt",
+   "price_at_trade": 11.02,
+   "price_now": 10.89,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "FRSH",
+   "company_name": "Freshworks Inc.",
+   "owner_name": "Manning Ryan",
+   "owner_title": "Chief Product & Tech Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-15",
+   "reported_date": "2026-12-17",
+   "shares": 32834.0,
+   "price": 11.11,
+   "value": 364785.74,
+   "shares_after": 1090116.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2147227/0001544522-26-000194.txt",
+   "price_at_trade": 11.02,
+   "price_now": 10.89,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -1.2
+  },
   {
    "ticker": "FRSH",
    "company_name": "Freshworks Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1544522/0001544522-26-000186.txt",
    "price_at_trade": 12.66,
-   "price_now": 10.73,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.2
+   "price_now": 10.89,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -14.0
   },
   {
    "ticker": "FRSH",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2033454/0001544522-26-000186.txt",
    "price_at_trade": 12.66,
-   "price_now": 10.73,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -15.2
+   "price_now": 10.89,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -14.0
   }
  ],
  "trump_trades": [],

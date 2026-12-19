@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "USAR",
  "company": {
   "name": "USA Rare Earth, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Metal Mining",
   "sector": "Materials & Mining"
  },
- "price_now": 4.46,
- "price_date": "2026-12-16",
+ "price_now": 4.95,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "USAR",
+   "company_name": "USA Rare Earth, Inc.",
+   "owner_name": "BLITZER MICHAEL",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 600000.0,
+   "price": 4.66,
+   "value": 2796000.0,
+   "shares_after": 2455537.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1458423/0001458423-26-000014.txt",
+   "price_at_trade": 4.46,
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
+  {
+   "ticker": "USAR",
+   "company_name": "USA Rare Earth, Inc.",
+   "owner_name": "BLITZER MICHAEL",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 600000.0,
+   "price": 4.66,
+   "value": 2796000.0,
+   "shares_after": 2455537.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1970622/0001458423-26-000014.txt",
+   "price_at_trade": 4.46,
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
+  {
+   "ticker": "USAR",
+   "company_name": "USA Rare Earth, Inc.",
+   "owner_name": "Steele William Robert Jr",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 5000.0,
+   "price": 4.4,
+   "value": 22000.0,
+   "shares_after": 62392.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1970622/0002060188-26-000011.txt",
+   "price_at_trade": 4.46,
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
+  {
+   "ticker": "USAR",
+   "company_name": "USA Rare Earth, Inc.",
+   "owner_name": "Steele William Robert Jr",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-17",
+   "shares": 5000.0,
+   "price": 4.4,
+   "value": 22000.0,
+   "shares_after": 62392.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2060188/0002060188-26-000011.txt",
+   "price_at_trade": 4.46,
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 11.0
+  },
   {
    "ticker": "USAR",
    "company_name": "USA Rare Earth, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1970622/0002163509-26-000005.txt",
    "price_at_trade": 8.14,
-   "price_now": 4.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -45.2
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -39.2
   },
   {
    "ticker": "USAR",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2163509/0002163509-26-000005.txt",
    "price_at_trade": 8.14,
-   "price_now": 4.46,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": -45.2
+   "price_now": 4.95,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": -39.2
   }
  ],
  "trump_trades": [],

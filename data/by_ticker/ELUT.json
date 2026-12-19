@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50+00:00",
+ "updated": "2026-12-19T01:37+00:00",
  "ticker": "ELUT",
  "company": {
   "name": "ELUTIA INC.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 1.0,
- "price_date": "2026-12-16",
+ "price_now": 1.02,
+ "price_date": "2026-12-17",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -25,6 +25,44 @@
    "company_name": "ELUTIA INC.",
    "owner_name": "Colpman David",
    "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 17000.0,
+   "price": 1.03,
+   "value": 17510.0,
+   "shares_after": 45000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1708527/0001818776-26-000007.txt",
+   "price_at_trade": 1.02,
+   "price_now": 1.02,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "ELUT",
+   "company_name": "ELUTIA INC.",
+   "owner_name": "Colpman David",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-17",
+   "shares": 17000.0,
+   "price": 1.03,
+   "value": 17510.0,
+   "shares_after": 45000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1818776/0001818776-26-000007.txt",
+   "price_at_trade": 1.02,
+   "price_now": 1.02,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "ELUT",
+   "company_name": "ELUTIA INC.",
+   "owner_name": "Colpman David",
+   "owner_title": "Director",
    "trade_type": "SELL",
    "traded_date": "2026-11-27",
    "reported_date": "2026-12-01",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1708527/0001104659-26-133496.txt",
    "price_at_trade": 0.88,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 13.8
+   "price_now": 1.02,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 16.0
   },
   {
    "ticker": "ELUT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1818776/0001104659-26-133496.txt",
    "price_at_trade": 0.88,
-   "price_now": 1.0,
-   "price_now_date": "2026-12-16",
-   "total_return_pct": 13.8
+   "price_now": 1.02,
+   "price_now_date": "2026-12-17",
+   "total_return_pct": 16.0
   }
  ],
  "trump_trades": [],
