@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "SYY",
  "company": {
   "name": "Sysco Holdings Corp",
@@ -8,8 +8,8 @@
   "industry": "Wholesale-Groceries & Related Products",
   "sector": "Other"
  },
- "price_now": 75.84,
- "price_date": "2026-12-17",
+ "price_now": 78.66,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.19,
-   "price_now": 75.84,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 5.1,
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 9.0,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.6,
-   "price_now": 75.84,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 4.5,
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 8.4,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,15 +102,53 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 72.6,
-   "price_now": 75.84,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 4.5,
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 8.4,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "SYY",
+   "company_name": "Sysco Holdings Corp",
+   "owner_name": "Ki Atlantic Holdings Limited",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 66725133.0,
+   "price": 75.67,
+   "value": 5049090814.11,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2134688/0001140361-26-048884.txt",
+   "price_at_trade": 75.67,
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 4.0
+  },
+  {
+   "ticker": "SYY",
+   "company_name": "Sysco Holdings Corp",
+   "owner_name": "Ki Atlantic Holdings Limited",
+   "owner_title": "10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 66725133.0,
+   "price": 75.67,
+   "value": 5049090814.11,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2168014/0001140361-26-048884.txt",
+   "price_at_trade": 75.67,
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 4.0
+  },
   {
    "ticker": "SYY",
    "company_name": "SYSCO CORP",
@@ -126,9 +164,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1490478/0001490478-26-000008.txt",
    "price_at_trade": 83.38,
-   "price_now": 75.84,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -9.0
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -5.7
   },
   {
    "ticker": "SYY",
@@ -145,9 +183,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/96021/0001490478-26-000008.txt",
    "price_at_trade": 83.38,
-   "price_now": 75.84,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -9.0
+   "price_now": 78.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -5.7
   }
  ],
  "trump_trades": [],

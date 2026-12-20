@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "LARK",
  "company": {
   "name": "LANDMARK BANCORP INC",
@@ -8,8 +8,8 @@
   "industry": "National Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 28.52,
- "price_date": "2026-12-17",
+ "price_now": 28.12,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "LARK",
+   "company_name": "LANDMARK BANCORP INC",
+   "owner_name": "LEWIS JIM",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 523.0,
+   "price": 28.58,
+   "value": 14947.34,
+   "shares_after": 152209.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1141688/0001493152-26-057281.txt",
+   "price_at_trade": 28.28,
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.6
+  },
+  {
+   "ticker": "LARK",
+   "company_name": "LANDMARK BANCORP INC",
+   "owner_name": "LEWIS JIM",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 523.0,
+   "price": 28.58,
+   "value": 14947.34,
+   "shares_after": 152209.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1260150/0001493152-26-057281.txt",
+   "price_at_trade": 28.28,
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.6
+  },
   {
    "ticker": "LARK",
    "company_name": "LANDMARK BANCORP INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1141688/0001493152-26-056515.txt",
    "price_at_trade": 28.14,
-   "price_now": 28.52,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.4
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "LARK",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010289/0001493152-26-056515.txt",
    "price_at_trade": 28.14,
-   "price_now": 28.52,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.4
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "LARK",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1141688/0001493152-26-055105.txt",
    "price_at_trade": 31.92,
-   "price_now": 28.52,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -10.7
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -11.9
   },
   {
    "ticker": "LARK",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/942698/0001493152-26-055105.txt",
    "price_at_trade": 31.92,
-   "price_now": 28.52,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -10.7
+   "price_now": 28.12,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -11.9
   }
  ],
  "trump_trades": [],

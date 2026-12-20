@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "SANM",
  "company": {
   "name": "SANMINA CORP",
@@ -8,8 +8,8 @@
   "industry": "Printed Circuit Boards",
   "sector": "Technology"
  },
- "price_now": 184.76,
- "price_date": "2026-12-17",
+ "price_now": 183.92,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "SANM",
+   "company_name": "SANMINA CORP",
+   "owner_name": "Johnson Susan A",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 120.0,
+   "price": 178.46,
+   "value": 21415.2,
+   "shares_after": 10003.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1899654/0001104659-26-139105.txt",
+   "price_at_trade": 184.76,
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.5
+  },
+  {
+   "ticker": "SANM",
+   "company_name": "SANMINA CORP",
+   "owner_name": "Venkatesh Vishnu",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 1150.0,
+   "price": 178.46,
+   "value": 205229.0,
+   "shares_after": 21000.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2047673/0001104659-26-139109.txt",
+   "price_at_trade": 184.76,
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.5
+  },
+  {
+   "ticker": "SANM",
+   "company_name": "SANMINA CORP",
+   "owner_name": "Johnson Susan A",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 120.0,
+   "price": 178.46,
+   "value": 21415.2,
+   "shares_after": 10003.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/897723/0001104659-26-139105.txt",
+   "price_at_trade": 184.76,
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.5
+  },
+  {
+   "ticker": "SANM",
+   "company_name": "SANMINA CORP",
+   "owner_name": "Venkatesh Vishnu",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 1150.0,
+   "price": 178.46,
+   "value": 205229.0,
+   "shares_after": 21000.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/897723/0001104659-26-139109.txt",
+   "price_at_trade": 184.76,
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.5
+  },
   {
    "ticker": "SANM",
    "company_name": "SANMINA CORP",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1621146/0001104659-26-132051.txt",
    "price_at_trade": 138.28,
-   "price_now": 184.76,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 33.6
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 33.0
   },
   {
    "ticker": "SANM",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/897723/0001104659-26-132051.txt",
    "price_at_trade": 138.28,
-   "price_now": 184.76,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 33.6
+   "price_now": 183.92,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 33.0
   }
  ],
  "trump_trades": [],

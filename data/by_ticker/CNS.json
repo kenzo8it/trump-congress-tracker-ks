@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "CNS",
  "company": {
   "name": "COHEN & STEERS, INC.",
@@ -8,8 +8,8 @@
   "industry": "Investment Advice",
   "sector": "Financials"
  },
- "price_now": 62.71,
- "price_date": "2026-12-17",
+ "price_now": 62.18,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 66.41,
-   "price_now": 62.71,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -5.6,
+   "price_now": 62.18,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -6.4,
    "days_to_disclose": 19,
    "late_filing": false
   }
@@ -59,15 +59,53 @@
    "ticker": "CNS",
    "est_shares": 120.5,
    "avg_price": 66.41,
-   "price_now": 62.71,
-   "est_position_value": 7555,
-   "total_return_pct": -5.6,
-   "total_return_usd": -446,
+   "price_now": 62.18,
+   "est_position_value": 7491,
+   "total_return_pct": -6.4,
+   "total_return_usd": -510,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-30"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "CNS",
+   "company_name": "COHEN & STEERS, INC.",
+   "owner_name": "POLI FRANCIS C",
+   "owner_title": "GC, Secretary, EVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 3000.0,
+   "price": 62.86,
+   "value": 188580.0,
+   "shares_after": 51595.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1201881/0001628280-26-080396.txt",
+   "price_at_trade": 62.71,
+   "price_now": 62.18,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "CNS",
+   "company_name": "COHEN & STEERS, INC.",
+   "owner_name": "POLI FRANCIS C",
+   "owner_title": "GC, Secretary, EVP",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 3000.0,
+   "price": 62.86,
+   "value": 188580.0,
+   "shares_after": 51595.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1284812/0001628280-26-080396.txt",
+   "price_at_trade": 62.71,
+   "price_now": 62.18,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -0.8
+  },
   {
    "ticker": "CNS",
    "company_name": "COHEN & STEERS, INC.",
@@ -83,9 +121,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201881/0001628280-26-075481.txt",
    "price_at_trade": 64.82,
-   "price_now": 62.71,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.3
+   "price_now": 62.18,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "CNS",
@@ -102,9 +140,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1284812/0001628280-26-075481.txt",
    "price_at_trade": 64.82,
-   "price_now": 62.71,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.3
+   "price_now": 62.18,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -4.1
   }
  ],
  "trump_trades": [],

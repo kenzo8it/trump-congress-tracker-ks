@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "ZUMZ",
  "company": {
   "name": "Zumiez Inc",
@@ -8,8 +8,8 @@
   "industry": "Retail-Apparel & Accessory Stores",
   "sector": "Retail & Consumer"
  },
- "price_now": 11.28,
- "price_date": "2026-12-17",
+ "price_now": 11.06,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ZUMZ",
+   "company_name": "Zumiez Inc",
+   "owner_name": "Harkless Guy Matthew",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 6675.0,
+   "price": 11.2838,
+   "value": 75319.36,
+   "shares_after": 11820.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318008/0001983991-26-000003.txt",
+   "price_at_trade": 11.06,
+   "price_now": 11.06,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "ZUMZ",
+   "company_name": "Zumiez Inc",
+   "owner_name": "Harkless Guy Matthew",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 6675.0,
+   "price": 11.2838,
+   "value": 75319.36,
+   "shares_after": 11820.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1983991/0001983991-26-000003.txt",
+   "price_at_trade": 11.06,
+   "price_now": 11.06,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "ZUMZ",
    "company_name": "Zumiez Inc",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1318008/0001556913-26-000005.txt",
    "price_at_trade": 10.74,
-   "price_now": 11.28,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 5.0
+   "price_now": 11.06,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "ZUMZ",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1556913/0001556913-26-000005.txt",
    "price_at_trade": 10.74,
-   "price_now": 11.28,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 5.0
+   "price_now": 11.06,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.0
   }
  ],
  "trump_trades": [],

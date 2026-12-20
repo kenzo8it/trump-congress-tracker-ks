@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "FSLY",
  "company": {
   "name": "Fastly, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 19.86,
- "price_date": "2026-12-17",
+ "price_now": 21.17,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,158 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Lovett Scott R.",
+   "owner_title": "President, Go to Market",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 42378.0,
+   "price": 19.82,
+   "value": 839931.96,
+   "shares_after": 1170540.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000406.txt",
+   "price_at_trade": 19.86,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 6.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Ford Jeffrey",
+   "owner_title": "Principal Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 8104.0,
+   "price": 19.82,
+   "value": 160621.28,
+   "shares_after": 231771.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001993556-26-000015.txt",
+   "price_at_trade": 19.86,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 6.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Ford Jeffrey",
+   "owner_title": "Principal Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 8104.0,
+   "price": 19.82,
+   "value": 160621.28,
+   "shares_after": 231771.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1993556/0001993556-26-000015.txt",
+   "price_at_trade": 19.86,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 6.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Lovett Scott R.",
+   "owner_title": "President, Go to Market",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 42378.0,
+   "price": 19.82,
+   "value": 839931.96,
+   "shares_after": 1170540.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2024441/0001517413-26-000406.txt",
+   "price_at_trade": 19.86,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 6.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Lovett Scott R.",
+   "owner_title": "President, Go to Market",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 34257.0,
+   "price": 19.26,
+   "value": 659789.82,
+   "shares_after": 1212918.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000406.txt",
+   "price_at_trade": 19.68,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Ford Jeffrey",
+   "owner_title": "Principal Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 10601.0,
+   "price": 19.26,
+   "value": 204175.26,
+   "shares_after": 239875.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001993556-26-000015.txt",
+   "price_at_trade": 19.68,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Ford Jeffrey",
+   "owner_title": "Principal Accounting Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 10601.0,
+   "price": 19.26,
+   "value": 204175.26,
+   "shares_after": 239875.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1993556/0001993556-26-000015.txt",
+   "price_at_trade": 19.68,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
+  },
+  {
+   "ticker": "FSLY",
+   "company_name": "Fastly, Inc.",
+   "owner_name": "Lovett Scott R.",
+   "owner_title": "President, Go to Market",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 34257.0,
+   "price": 19.26,
+   "value": 659789.82,
+   "shares_after": 1212918.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2024441/0001517413-26-000406.txt",
+   "price_at_trade": 19.68,
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
+  },
   {
    "ticker": "FSLY",
    "company_name": "Fastly, Inc.",
@@ -35,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000401.txt",
    "price_at_trade": 20.67,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.9
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "FSLY",
@@ -54,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000402.txt",
    "price_at_trade": 20.67,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.9
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "FSLY",
@@ -73,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769490/0001517413-26-000401.txt",
    "price_at_trade": 20.67,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.9
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "FSLY",
@@ -92,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082904/0001517413-26-000402.txt",
    "price_at_trade": 20.67,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -3.9
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "FSLY",
@@ -111,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000398.txt",
    "price_at_trade": 18.91,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 5.0
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 12.0
   },
   {
    "ticker": "FSLY",
@@ -130,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830164/0001517413-26-000398.txt",
    "price_at_trade": 18.91,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 5.0
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 12.0
   },
   {
    "ticker": "FSLY",
@@ -149,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000396.txt",
    "price_at_trade": 17.68,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.7
   },
   {
    "ticker": "FSLY",
@@ -168,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769490/0001517413-26-000396.txt",
    "price_at_trade": 17.68,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.7
   },
   {
    "ticker": "FSLY",
@@ -187,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000393.txt",
    "price_at_trade": 17.68,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.7
   },
   {
    "ticker": "FSLY",
@@ -206,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2074428/0001517413-26-000393.txt",
    "price_at_trade": 17.68,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.7
   },
   {
    "ticker": "FSLY",
@@ -225,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000393.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -244,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000394.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -263,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2024441/0001517413-26-000394.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -282,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2074428/0001517413-26-000393.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -301,9 +453,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000388.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -320,9 +472,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000388.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -339,9 +491,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769490/0001517413-26-000388.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -358,9 +510,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769490/0001517413-26-000388.txt",
    "price_at_trade": 17.84,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 11.3
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 18.7
   },
   {
    "ticker": "FSLY",
@@ -377,9 +529,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1189229/0001517413-26-000390.txt",
    "price_at_trade": 17.72,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.1
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.5
   },
   {
    "ticker": "FSLY",
@@ -396,9 +548,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000388.txt",
    "price_at_trade": 17.72,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.1
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.5
   },
   {
    "ticker": "FSLY",
@@ -415,9 +567,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000390.txt",
    "price_at_trade": 17.72,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.1
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.5
   },
   {
    "ticker": "FSLY",
@@ -434,9 +586,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1769490/0001517413-26-000388.txt",
    "price_at_trade": 17.72,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 12.1
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 19.5
   },
   {
    "ticker": "FSLY",
@@ -453,9 +605,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1517413/0001517413-26-000386.txt",
    "price_at_trade": 16.28,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 22.0
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 30.0
   },
   {
    "ticker": "FSLY",
@@ -472,9 +624,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082904/0001517413-26-000386.txt",
    "price_at_trade": 16.28,
-   "price_now": 19.86,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 22.0
+   "price_now": 21.17,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 30.0
   }
  ],
  "trump_trades": [],

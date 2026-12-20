@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -8,14 +8,14 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "counts": {
-  "congress_trades": 5360,
-  "recent_congress_trades": 669,
+  "congress_trades": 5340,
+  "recent_congress_trades": 667,
   "members_with_positions": 48,
-  "insider_trades": 21246,
+  "insider_trades": 21337,
   "trump_trades": 20,
   "sponsor_involvements": 44,
   "contracts": 138,
-  "tickers": 2367
+  "tickers": 2357
  },
  "unparsed_filings": [
   {
@@ -786,26 +786,6 @@
    "filed": "2025-12-08",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221264.pdf",
-   "reason": "scanned paper filing"
-  },
-  {
-   "doc_id": "8221237",
-   "first": "Charles J. \"Chuck\"",
-   "last": "Fleischmann",
-   "state_district": "TN03",
-   "filed": "2025-11-14",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221237.pdf",
-   "reason": "scanned paper filing"
-  },
-  {
-   "doc_id": "8221238",
-   "first": "Adrian",
-   "last": "Smith",
-   "state_district": "NE03",
-   "filed": "2025-11-14",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221238.pdf",
    "reason": "scanned paper filing"
   }
  ],

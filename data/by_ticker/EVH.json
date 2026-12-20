@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-20T01:15+00:00",
+ "ticker": "EVH",
+ "company": {
+  "name": "Evolent Health, Inc.",
+  "cik": 1628908,
+  "sic": 8741,
+  "industry": "Services-Management Services",
+  "sector": "Other"
+ },
+ "price_now": 4.08,
+ "price_date": "2026-12-18",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "EVH",
+   "company_name": "Evolent Health, Inc.",
+   "owner_name": "Blackley Seth",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 17107.0,
+   "price": 4.0,
+   "value": 68428.0,
+   "shares_after": 1255660.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1628908/0001643346-26-000003.txt",
+   "price_at_trade": 4.04,
+   "price_now": 4.08,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 1.0
+  },
+  {
+   "ticker": "EVH",
+   "company_name": "Evolent Health, Inc.",
+   "owner_name": "Blackley Seth",
+   "owner_title": "Director, Chief Executive Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 17107.0,
+   "price": 4.0,
+   "value": 68428.0,
+   "shares_after": 1255660.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1643346/0001643346-26-000003.txt",
+   "price_at_trade": 4.04,
+   "price_now": 4.08,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 1.0
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

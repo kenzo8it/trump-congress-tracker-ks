@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "FRAF",
  "company": {
   "name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 63.53,
- "price_date": "2026-12-17",
+ "price_now": 63.87,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FRAF",
+   "company_name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
+   "owner_name": "Kerlin Stanley J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 200.0,
+   "price": 64.08,
+   "value": 12816.0,
+   "shares_after": 27833.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1370014/0001370014-26-000006.txt",
+   "price_at_trade": 63.87,
+   "price_now": 63.87,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "FRAF",
+   "company_name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
+   "owner_name": "Kerlin Stanley J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 200.0,
+   "price": 64.08,
+   "value": 12816.0,
+   "shares_after": 27833.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723646/0001370014-26-000006.txt",
+   "price_at_trade": 63.87,
+   "price_now": 63.87,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "FRAF",
    "company_name": "FRANKLIN FINANCIAL SERVICES CORP /PA/",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1638509/0001638509-26-000010.txt",
    "price_at_trade": 67.29,
-   "price_now": 63.53,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -5.6
+   "price_now": 63.87,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -5.1
   },
   {
    "ticker": "FRAF",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/723646/0001638509-26-000010.txt",
    "price_at_trade": 67.29,
-   "price_now": 63.53,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -5.6
+   "price_now": 63.87,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -5.1
   }
  ],
  "trump_trades": [],

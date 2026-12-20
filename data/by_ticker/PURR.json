@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-20T01:15+00:00",
+ "ticker": "PURR",
+ "company": {
+  "name": "Hyperliquid Strategies Inc",
+  "cik": 2078856,
+  "sic": 6199,
+  "industry": "Finance Services",
+  "sector": "Financials"
+ },
+ "price_now": 8.16,
+ "price_date": "2026-12-18",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "PURR",
+   "company_name": "Hyperliquid Strategies Inc",
+   "owner_name": "Diamond Robert E. Jr.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 200000.0,
+   "price": 7.6131,
+   "value": 1522620.0,
+   "shares_after": 1327462.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477048/0001193125-26-503531.txt",
+   "price_at_trade": 7.61,
+   "price_now": 8.16,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.2
+  },
+  {
+   "ticker": "PURR",
+   "company_name": "Hyperliquid Strategies Inc",
+   "owner_name": "Diamond Robert E. Jr.",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 200000.0,
+   "price": 7.6131,
+   "value": 1522620.0,
+   "shares_after": 1327462.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2078856/0001193125-26-503531.txt",
+   "price_at_trade": 7.61,
+   "price_now": 8.16,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.2
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "IMXI",
  "company": {
   "name": "International Money Express, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 4.89,
- "price_date": "2026-12-17",
+ "price_now": 4.85,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "IMXI",
+   "company_name": "International Money Express, Inc.",
+   "owner_name": "Bende Andras Quinn",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 40000.0,
+   "price": 4.8,
+   "value": 192000.0,
+   "shares_after": 133916.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1683695/0001628280-26-080462.txt",
+   "price_at_trade": 4.85,
+   "price_now": 4.85,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "IMXI",
+   "company_name": "International Money Express, Inc.",
+   "owner_name": "Bende Andras Quinn",
+   "owner_title": "Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 40000.0,
+   "price": 4.8,
+   "value": 192000.0,
+   "shares_after": 133916.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1834834/0001628280-26-080462.txt",
+   "price_at_trade": 4.85,
+   "price_now": 4.85,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "IMXI",
    "company_name": "International Money Express, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1683695/0001628280-26-080170.txt",
    "price_at_trade": 4.81,
-   "price_now": 4.89,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.7
+   "price_now": 4.85,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.8
   },
   {
    "ticker": "IMXI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1743400/0001628280-26-080170.txt",
    "price_at_trade": 4.81,
-   "price_now": 4.89,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.7
+   "price_now": 4.85,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.8
   }
  ],
  "trump_trades": [],

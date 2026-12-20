@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "GRND",
  "company": {
   "name": "Grindr Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming, Data Processing, Etc.",
   "sector": "Technology"
  },
- "price_now": 17.22,
- "price_date": "2026-12-17",
+ "price_now": 18.46,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "GRND",
+   "company_name": "Grindr Inc.",
+   "owner_name": "Zage George Raymond III",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 150000.0,
+   "price": 17.43,
+   "value": 2614500.0,
+   "shares_after": 83937805.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0001833678-26-000015.txt",
+   "price_at_trade": 17.22,
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.2
+  },
+  {
+   "ticker": "GRND",
+   "company_name": "Grindr Inc.",
+   "owner_name": "Zage George Raymond III",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 150000.0,
+   "price": 17.43,
+   "value": 2614500.0,
+   "shares_after": 83937805.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1833678/0001833678-26-000015.txt",
+   "price_at_trade": 17.22,
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.2
+  },
+  {
+   "ticker": "GRND",
+   "company_name": "Grindr Inc.",
+   "owner_name": "Zage George Raymond III",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 350000.0,
+   "price": 17.46,
+   "value": 6111000.0,
+   "shares_after": 84087805.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0001833678-26-000015.txt",
+   "price_at_trade": 17.58,
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 5.0
+  },
+  {
+   "ticker": "GRND",
+   "company_name": "Grindr Inc.",
+   "owner_name": "Zage George Raymond III",
+   "owner_title": "Director, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 350000.0,
+   "price": 17.46,
+   "value": 6111000.0,
+   "shares_after": 84087805.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1833678/0001833678-26-000015.txt",
+   "price_at_trade": 17.58,
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 5.0
+  },
   {
    "ticker": "GRND",
    "company_name": "Grindr Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0002034458-26-000015.txt",
    "price_at_trade": 17.15,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 0.4
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
   },
   {
    "ticker": "GRND",
@@ -54,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2034458/0002034458-26-000015.txt",
    "price_at_trade": 17.15,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 0.4
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 7.6
   },
   {
    "ticker": "GRND",
@@ -73,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0001833678-26-000013.txt",
    "price_at_trade": 14.75,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 16.7
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 25.2
   },
   {
    "ticker": "GRND",
@@ -92,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1833678/0001833678-26-000013.txt",
    "price_at_trade": 14.75,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 16.7
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 25.2
   },
   {
    "ticker": "GRND",
@@ -111,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0001833678-26-000013.txt",
    "price_at_trade": 14.94,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 15.3
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 23.6
   },
   {
    "ticker": "GRND",
@@ -130,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820144/0001833678-26-000013.txt",
    "price_at_trade": 14.94,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 15.3
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 23.6
   },
   {
    "ticker": "GRND",
@@ -149,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1833678/0001833678-26-000013.txt",
    "price_at_trade": 14.94,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 15.3
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 23.6
   },
   {
    "ticker": "GRND",
@@ -168,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1833678/0001833678-26-000013.txt",
    "price_at_trade": 14.94,
-   "price_now": 17.22,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 15.3
+   "price_now": 18.46,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 23.6
   }
  ],
  "trump_trades": [],

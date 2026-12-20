@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "ENVA",
  "company": {
   "name": "Enova International, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Personal Credit Institutions",
   "sector": "Financials"
  },
- "price_now": 168.11,
- "price_date": "2026-12-17",
+ "price_now": 168.96,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ENVA",
+   "company_name": "Enova International, Inc.",
+   "owner_name": "Fisher David",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 36506.0,
+   "price": 168.0066,
+   "value": 6133248.94,
+   "shares_after": 306444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1315224/0001193125-26-503312.txt",
+   "price_at_trade": 168.11,
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.5
+  },
+  {
+   "ticker": "ENVA",
+   "company_name": "Enova International, Inc.",
+   "owner_name": "Fisher David",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-18",
+   "shares": 36506.0,
+   "price": 168.0066,
+   "value": 6133248.94,
+   "shares_after": 306444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1529864/0001193125-26-503312.txt",
+   "price_at_trade": 168.11,
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.5
+  },
+  {
+   "ticker": "ENVA",
+   "company_name": "Enova International, Inc.",
+   "owner_name": "Fisher David",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 23200.0,
+   "price": 161.6006,
+   "value": 3749133.92,
+   "shares_after": 306444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1315224/0001193125-26-503312.txt",
+   "price_at_trade": 162.86,
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.7
+  },
+  {
+   "ticker": "ENVA",
+   "company_name": "Enova International, Inc.",
+   "owner_name": "Fisher David",
+   "owner_title": "Director, Executive Chairman",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-16",
+   "reported_date": "2026-12-18",
+   "shares": 23200.0,
+   "price": 161.6006,
+   "value": 3749133.92,
+   "shares_after": 306444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1529864/0001193125-26-503312.txt",
+   "price_at_trade": 162.86,
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 3.7
+  },
   {
    "ticker": "ENVA",
    "company_name": "Enova International, Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1483333/0001193125-26-485291.txt",
    "price_at_trade": 167.73,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 0.2
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "ENVA",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1529864/0001193125-26-485291.txt",
    "price_at_trade": 167.73,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 0.2
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "ENVA",
@@ -73,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1315224/0001193125-26-478529.txt",
    "price_at_trade": 164.14,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 2.4
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.9
   },
   {
    "ticker": "ENVA",
@@ -92,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1529864/0001193125-26-478529.txt",
    "price_at_trade": 164.14,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 2.4
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.9
   },
   {
    "ticker": "ENVA",
@@ -111,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1315224/0001193125-26-478529.txt",
    "price_at_trade": 165.65,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.5
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "ENVA",
@@ -130,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1529864/0001193125-26-478529.txt",
    "price_at_trade": 165.65,
-   "price_now": 168.11,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 1.5
+   "price_now": 168.96,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 2.0
   }
  ],
  "trump_trades": [],

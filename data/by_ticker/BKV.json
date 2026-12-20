@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "BKV",
  "company": {
   "name": "BKV Corp",
@@ -8,8 +8,8 @@
   "industry": "Crude Petroleum & Natural Gas",
   "sector": "Energy & Utilities"
  },
- "price_now": 10.59,
- "price_date": "2026-12-17",
+ "price_now": 10.66,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "Hinojosa Javier",
+   "owner_title": "Senior Vice President of Power",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 4952.0,
+   "price": 10.6895,
+   "value": 52934.4,
+   "shares_after": 61992.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-080456.txt",
+   "price_at_trade": 10.66,
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "BKV",
+   "company_name": "BKV Corp",
+   "owner_name": "Hinojosa Javier",
+   "owner_title": "Senior Vice President of Power",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-18",
+   "shares": 4952.0,
+   "price": 10.6895,
+   "value": 52934.4,
+   "shares_after": 61992.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1953908/0001628280-26-080456.txt",
+   "price_at_trade": 10.66,
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "BKV",
    "company_name": "BKV Corp",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1026948/0001628280-26-078489.txt",
    "price_at_trade": 11.51,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -8.0
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -7.4
   },
   {
    "ticker": "BKV",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-078489.txt",
    "price_at_trade": 11.51,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -8.0
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -7.4
   },
   {
    "ticker": "BKV",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-078491.txt",
    "price_at_trade": 11.51,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -8.0
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -7.4
   },
   {
    "ticker": "BKV",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1953932/0001628280-26-078491.txt",
    "price_at_trade": 11.51,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -8.0
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -7.4
   },
   {
    "ticker": "BKV",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838406/0001628280-26-075648.txt",
    "price_at_trade": 17.4,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -39.1
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -38.7
   },
   {
    "ticker": "BKV",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1953908/0001628280-26-075648.txt",
    "price_at_trade": 17.4,
-   "price_now": 10.59,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": -39.1
+   "price_now": 10.66,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": -38.7
   }
  ],
  "trump_trades": [],

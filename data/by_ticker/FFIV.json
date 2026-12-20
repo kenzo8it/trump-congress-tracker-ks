@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:37+00:00",
+ "updated": "2026-12-20T01:15+00:00",
  "ticker": "FFIV",
  "company": {
   "name": "F5, INC.",
@@ -8,8 +8,8 @@
   "industry": "Computer Communications Equipment",
   "sector": "Technology"
  },
- "price_now": 441.85,
- "price_date": "2026-12-17",
+ "price_now": 453.9,
+ "price_date": "2026-12-18",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,38 +18,6 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
-  {
-   "chamber": "House",
-   "politician_name": "Julie Johnson",
-   "state_district": "TX32",
-   "reported_date": "2025-11-14",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033420.pdf",
-   "owner": "joint",
-   "asset": "F5, Inc. - Common Stock",
-   "asset_type": "ST",
-   "ticker": "FFIV",
-   "trade_type": "SELL",
-   "partial": false,
-   "traded_date": "2025-10-22",
-   "notified_date": "2025-11-06",
-   "size_lower": 1001,
-   "size_upper": 15000,
-   "size_mid": 8000.5,
-   "bioguide": "J000310",
-   "party": "Democrat",
-   "state": "TX",
-   "company_name": "F5, INC.",
-   "sector": "Technology",
-   "committee_overlap": [
-    "House Committee on Homeland Security"
-   ],
-   "price_at_trade": 297.84,
-   "price_now": 441.85,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 48.4,
-   "days_to_disclose": 23,
-   "late_filing": false
-  },
   {
    "chamber": "House",
    "politician_name": "Julie Johnson",
@@ -76,9 +44,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 299.21,
-   "price_now": 441.85,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 47.7,
+   "price_now": 453.9,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 51.7,
    "days_to_disclose": 288,
    "late_filing": true
   },
@@ -108,9 +76,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 299.21,
-   "price_now": 441.85,
-   "price_now_date": "2026-12-17",
-   "total_return_pct": 47.7,
+   "price_now": 453.9,
+   "price_now_date": "2026-12-18",
+   "total_return_pct": 51.7,
    "days_to_disclose": 288,
    "late_filing": true
   }
