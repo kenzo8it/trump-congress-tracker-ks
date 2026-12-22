@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "EXTR",
  "company": {
   "name": "EXTREME NETWORKS INC",
@@ -8,8 +8,8 @@
   "industry": "Computer Communications Equipment",
   "sector": "Technology"
  },
- "price_now": 33.48,
- "price_date": "2026-12-18",
+ "price_now": 33.15,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "EXTR",
+   "company_name": "EXTREME NETWORKS INC",
+   "owner_name": "MEYERCORD EDWARD",
+   "owner_title": "Director, PRESIDENT AND CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 100000.0,
+   "price": 33.355,
+   "value": 3335500.0,
+   "shares_after": 1572493.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1078271/0001437749-26-040489.txt",
+   "price_at_trade": 33.48,
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.0
+  },
+  {
+   "ticker": "EXTR",
+   "company_name": "EXTREME NETWORKS INC",
+   "owner_name": "MEYERCORD EDWARD",
+   "owner_title": "Director, PRESIDENT AND CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 100000.0,
+   "price": 33.355,
+   "value": 3335500.0,
+   "shares_after": 1572493.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1179945/0001437749-26-040489.txt",
+   "price_at_trade": 33.48,
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.0
+  },
   {
    "ticker": "EXTR",
    "company_name": "EXTREME NETWORKS INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1078271/0001437749-26-039700.txt",
    "price_at_trade": 28.56,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 17.2
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 16.1
   },
   {
    "ticker": "EXTR",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1195839/0001437749-26-039700.txt",
    "price_at_trade": 28.56,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 17.2
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 16.1
   },
   {
    "ticker": "EXTR",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1078271/0001437749-26-039517.txt",
    "price_at_trade": 29.08,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 15.1
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 14.0
   },
   {
    "ticker": "EXTR",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1195839/0001437749-26-039517.txt",
    "price_at_trade": 29.08,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 15.1
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 14.0
   },
   {
    "ticker": "EXTR",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1078271/0001437749-26-038670.txt",
    "price_at_trade": 27.6,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.3
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.1
   },
   {
    "ticker": "EXTR",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1078271/0001437749-26-038670.txt",
    "price_at_trade": 27.6,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.3
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.1
   },
   {
    "ticker": "EXTR",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179945/0001437749-26-038670.txt",
    "price_at_trade": 27.6,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.3
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.1
   },
   {
    "ticker": "EXTR",
@@ -168,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1179945/0001437749-26-038670.txt",
    "price_at_trade": 27.6,
-   "price_now": 33.48,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.3
+   "price_now": 33.15,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.1
   }
  ],
  "trump_trades": [],

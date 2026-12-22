@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "RDW",
  "company": {
   "name": "Redwire Corp",
@@ -8,8 +8,8 @@
   "industry": "Guided Missiles & Space Vehicles & Parts",
   "sector": "Defense & Aerospace"
  },
- "price_now": 6.66,
- "price_date": "2026-12-18",
+ "price_now": 6.82,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RDW",
+   "company_name": "Redwire Corp",
+   "owner_name": "Heston Gregory L",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-21",
+   "shares": 4000.0,
+   "price": 5.965,
+   "value": 23860.0,
+   "shares_after": 18935.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819810/0001819810-26-000149.txt",
+   "price_at_trade": 6.11,
+   "price_now": 6.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 11.6
+  },
+  {
+   "ticker": "RDW",
+   "company_name": "Redwire Corp",
+   "owner_name": "Heston Gregory L",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-21",
+   "shares": 4000.0,
+   "price": 5.965,
+   "value": 23860.0,
+   "shares_after": 18935.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2144356/0001819810-26-000149.txt",
+   "price_at_trade": 6.11,
+   "price_now": 6.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 11.6
+  },
   {
    "ticker": "RDW",
    "company_name": "Redwire Corp",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1819810/0001819810-26-000146.txt",
    "price_at_trade": 5.65,
-   "price_now": 6.66,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 17.9
+   "price_now": 6.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.7
   },
   {
    "ticker": "RDW",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1877807/0001819810-26-000146.txt",
    "price_at_trade": 5.65,
-   "price_now": 6.66,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 17.9
+   "price_now": 6.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 20.7
   }
  ],
  "trump_trades": [],

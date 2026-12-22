@@ -1,0 +1,59 @@
+{
+ "updated": "2026-12-22T03:40+00:00",
+ "ticker": "PCSZX",
+ "company": {},
+ "price_now": 10.47,
+ "price_date": "2026-12-21",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "PCSZX",
+   "company_name": "AMG Pantheon Credit Solutions Fund",
+   "owner_name": "Jain Rakesh",
+   "owner_title": null,
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-21",
+   "shares": 9551.098,
+   "price": 10.47,
+   "value": 100000.0,
+   "shares_after": 81315.166,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1978503/0001193125-26-504698.txt",
+   "price_at_trade": 10.47,
+   "price_now": 10.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "PCSZX",
+   "company_name": "AMG Pantheon Credit Solutions Fund",
+   "owner_name": "Jain Rakesh",
+   "owner_title": null,
+   "trade_type": "BUY",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-21",
+   "shares": 9551.098,
+   "price": 10.47,
+   "value": 100000.0,
+   "shares_after": 81315.166,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1995940/0001193125-26-504698.txt",
+   "price_at_trade": 10.47,
+   "price_now": 10.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.0
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

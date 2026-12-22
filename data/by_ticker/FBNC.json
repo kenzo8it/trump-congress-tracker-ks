@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "FBNC",
  "company": {
   "name": "FIRST BANCORP /NC/",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 54.39,
- "price_date": "2026-12-18",
+ "price_now": 53.47,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "FBNC",
+   "company_name": "FIRST BANCORP /NC/",
+   "owner_name": "Nevin Katharine Caldwell",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 281.0,
+   "price": 55.2328,
+   "value": 15520.42,
+   "shares_after": 1375.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2138842/0000811589-26-000171.txt",
+   "price_at_trade": 54.39,
+   "price_now": 53.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.7
+  },
+  {
+   "ticker": "FBNC",
+   "company_name": "FIRST BANCORP /NC/",
+   "owner_name": "Nevin Katharine Caldwell",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 281.0,
+   "price": 55.2328,
+   "value": 15520.42,
+   "shares_after": 1375.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/811589/0000811589-26-000171.txt",
+   "price_at_trade": 54.39,
+   "price_now": 53.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.7
+  },
   {
    "ticker": "FBNC",
    "company_name": "FIRST BANCORP /NC/",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2139961/0000811589-26-000169.txt",
    "price_at_trade": 53.56,
-   "price_now": 54.39,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 1.5
+   "price_now": 53.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "FBNC",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/811589/0000811589-26-000169.txt",
    "price_at_trade": 53.56,
-   "price_now": 54.39,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 1.5
+   "price_now": 53.47,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -0.2
   }
  ],
  "trump_trades": [],

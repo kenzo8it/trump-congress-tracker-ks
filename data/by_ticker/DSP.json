@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "DSP",
  "company": {
   "name": "Viant Technology Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming, Data Processing, Etc.",
   "sector": "Technology"
  },
- "price_now": 10.29,
- "price_date": "2026-12-18",
+ "price_now": 10.35,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "DSP",
+   "company_name": "Viant Technology Inc.",
+   "owner_name": "Vanderhook Timothy",
+   "owner_title": "Director, CEO and Chairman, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 30000.0,
+   "price": 10.13,
+   "value": 303900.0,
+   "shares_after": 161126.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001843103-26-000022.txt",
+   "price_at_trade": 10.29,
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.6
+  },
+  {
+   "ticker": "DSP",
+   "company_name": "Viant Technology Inc.",
+   "owner_name": "Vanderhook Timothy",
+   "owner_title": "Director, CEO and Chairman, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-21",
+   "shares": 30000.0,
+   "price": 10.13,
+   "value": 303900.0,
+   "shares_after": 161126.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1843103/0001843103-26-000022.txt",
+   "price_at_trade": 10.29,
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.6
+  },
   {
    "ticker": "DSP",
    "company_name": "Viant Technology Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1284309/0001284309-26-000033.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001284309-26-000033.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001843103-26-000020.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001843104-26-000019.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1843103/0001843103-26-000020.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1843104/0001843104-26-000019.txt",
    "price_at_trade": 10.93,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -5.3
   },
   {
    "ticker": "DSP",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1284309/0001284309-26-000032.txt",
    "price_at_trade": 11.99,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -14.2
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -13.7
   },
   {
    "ticker": "DSP",
@@ -168,9 +206,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001284309-26-000032.txt",
    "price_at_trade": 11.99,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -14.2
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -13.7
   },
   {
    "ticker": "DSP",
@@ -187,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1284309/0001284309-26-000032.txt",
    "price_at_trade": 11.58,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -11.1
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -10.6
   },
   {
    "ticker": "DSP",
@@ -206,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001284309-26-000032.txt",
    "price_at_trade": 11.58,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -11.1
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -10.6
   },
   {
    "ticker": "DSP",
@@ -225,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1284309/0001284309-26-000032.txt",
    "price_at_trade": 11.55,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -10.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -10.4
   },
   {
    "ticker": "DSP",
@@ -244,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1828791/0001284309-26-000032.txt",
    "price_at_trade": 11.55,
-   "price_now": 10.29,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -10.9
+   "price_now": 10.35,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -10.4
   }
  ],
  "trump_trades": [],

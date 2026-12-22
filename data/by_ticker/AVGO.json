@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "AVGO",
  "company": {
   "name": "Broadcom Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 391.05,
- "price_date": "2026-12-18",
+ "price_now": 399.79,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Dan Newhouse",
+   "state_district": "WA04",
+   "reported_date": "2026-12-18",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-12-11",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "N000189",
+   "party": "Republican",
+   "state": "WA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 350.15,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 14.2,
+   "days_to_disclose": 7,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "John J. McGuire III",
@@ -41,10 +71,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 364.36,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 7.3,
+   "price_at_trade": 363.69,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 9.9,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -71,10 +101,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 291.53,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 34.1,
+   "price_at_trade": 290.99,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 37.4,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -101,10 +131,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 350.36,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 11.6,
+   "price_at_trade": 349.71,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 14.3,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -133,10 +163,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 338.89,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 15.4,
+   "price_at_trade": 338.27,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 18.2,
    "days_to_disclose": 68,
    "late_filing": true
   },
@@ -163,10 +193,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 338.89,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 15.4,
+   "price_at_trade": 338.27,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 18.2,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -193,10 +223,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 354.94,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 10.2,
+   "price_at_trade": 354.29,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 12.8,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -223,10 +253,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 354.94,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 10.2,
+   "price_at_trade": 354.29,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 12.8,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -255,10 +285,10 @@
    "committee_overlap": [
     "House Committee on Energy and Commerce"
    ],
-   "price_at_trade": 415.29,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -5.8,
+   "price_at_trade": 414.53,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -3.6,
    "days_to_disclose": 41,
    "late_filing": false
   },
@@ -285,10 +315,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 381.23,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 2.6,
+   "price_at_trade": 380.52,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 5.1,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -317,10 +347,10 @@
    "committee_overlap": [
     "House Committee on Energy and Commerce"
    ],
-   "price_at_trade": 388.4,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 0.7,
+   "price_at_trade": 387.69,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 3.1,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -349,10 +379,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 359.79,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 8.7,
+   "price_at_trade": 359.13,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 11.3,
    "days_to_disclose": 144,
    "late_filing": true
   },
@@ -381,10 +411,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 404.07,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -3.2,
+   "price_at_trade": 403.33,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -0.9,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -411,10 +441,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 416.78,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -6.2,
+   "price_at_trade": 416.01,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -3.9,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -441,10 +471,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 416.78,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -6.2,
+   "price_at_trade": 416.01,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -3.9,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -473,10 +503,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 308.46,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 26.8,
+   "price_at_trade": 307.89,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 29.8,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -503,10 +533,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 317.73,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 23.1,
+   "price_at_trade": 317.14,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 26.1,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -533,10 +563,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 319.94,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 22.2,
+   "price_at_trade": 319.35,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 25.2,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -563,10 +593,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 329.35,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 18.7,
+   "price_at_trade": 328.75,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 21.6,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -593,10 +623,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 328.92,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 18.9,
+   "price_at_trade": 328.31,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 21.8,
    "days_to_disclose": 4,
    "late_filing": false
   },
@@ -623,10 +653,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 349.78,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 11.8,
+   "price_at_trade": 349.14,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 14.5,
    "days_to_disclose": 17,
    "late_filing": false
   },
@@ -653,10 +683,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 330.66,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 18.3,
+   "price_at_trade": 330.05,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 21.1,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -683,10 +713,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 330.66,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 18.3,
+   "price_at_trade": 330.05,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 21.1,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -713,10 +743,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 323.61,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 20.8,
+   "price_at_trade": 323.02,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 23.8,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -743,10 +773,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 403.37,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -3.1,
+   "price_at_trade": 402.63,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -0.7,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -773,10 +803,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 337.99,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 15.7,
+   "price_at_trade": 337.36,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 18.5,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -803,10 +833,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 366.9,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 6.6,
+   "price_at_trade": 366.23,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 9.2,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -833,10 +863,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 373.69,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 4.6,
+   "price_at_trade": 373.0,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 7.2,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -863,10 +893,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 373.69,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 4.6,
+   "price_at_trade": 373.0,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 7.2,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -893,10 +923,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 346.75,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.8,
+   "price_at_trade": 346.11,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.5,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -923,10 +953,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 351.54,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 11.2,
+   "price_at_trade": 350.89,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 13.9,
    "days_to_disclose": 89,
    "late_filing": true
   },
@@ -955,10 +985,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 322.23,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.4,
+   "price_at_trade": 321.64,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -987,10 +1017,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 322.23,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.4,
+   "price_at_trade": 321.64,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -1019,10 +1049,10 @@
    "committee_overlap": [
     "House Committee on the Judiciary"
    ],
-   "price_at_trade": 322.23,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 21.4,
+   "price_at_trade": 321.64,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
   },
@@ -1049,10 +1079,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 219.81,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 77.9,
+   "price_at_trade": 219.41,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 82.2,
    "days_to_disclose": 391,
    "late_filing": true
   },
@@ -1079,10 +1109,10 @@
    "company_name": "Broadcom Inc.",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 170.56,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 129.3,
+   "price_at_trade": 170.24,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 134.8,
    "days_to_disclose": 447,
    "late_filing": true
   }
@@ -1096,11 +1126,11 @@
    "committee_overlap": [],
    "ticker": "AVGO",
    "est_shares": 22.7,
-   "avg_price": 335.84,
-   "price_now": 391.05,
-   "est_position_value": 8868,
-   "total_return_pct": 16.4,
-   "total_return_usd": 1252,
+   "avg_price": 335.22,
+   "price_now": 399.79,
+   "est_position_value": 9083,
+   "total_return_pct": 19.3,
+   "total_return_usd": 1467,
    "first_buy": "2025-10-17",
    "last_trade": "2026-09-16"
   },
@@ -1113,12 +1143,12 @@
     "House Committee on the Judiciary"
    ],
    "ticker": "AVGO",
-   "est_shares": 176.5,
-   "avg_price": 320.21,
-   "price_now": 391.05,
-   "est_position_value": 69003,
-   "total_return_pct": 22.1,
-   "total_return_usd": 12501,
+   "est_shares": 176.8,
+   "avg_price": 319.62,
+   "price_now": 399.79,
+   "est_position_value": 70675,
+   "total_return_pct": 25.1,
+   "total_return_usd": 14173,
    "first_buy": "2025-10-10",
    "last_trade": "2026-03-31"
   },
@@ -1129,14 +1159,30 @@
    "state": "OH",
    "committee_overlap": [],
    "ticker": "AVGO",
-   "est_shares": 104.4,
-   "avg_price": 340.36,
-   "price_now": 391.05,
-   "est_position_value": 40844,
-   "total_return_pct": 14.9,
-   "total_return_usd": 5294,
+   "est_shares": 104.6,
+   "avg_price": 339.73,
+   "price_now": 399.79,
+   "est_position_value": 41834,
+   "total_return_pct": 17.7,
+   "total_return_usd": 6285,
    "first_buy": "2026-01-29",
    "last_trade": "2026-11-05"
+  },
+  {
+   "name": "Dan Newhouse",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "WA",
+   "committee_overlap": [],
+   "ticker": "AVGO",
+   "est_shares": 22.8,
+   "avg_price": 350.15,
+   "price_now": 399.79,
+   "est_position_value": 9135,
+   "total_return_pct": 14.2,
+   "total_return_usd": 1134,
+   "first_buy": "2026-12-11",
+   "last_trade": "2026-12-11"
   },
   {
    "name": "Rick W. Allen",
@@ -1148,11 +1194,11 @@
    ],
    "ticker": "AVGO",
    "est_shares": 39.9,
-   "avg_price": 401.4,
-   "price_now": 391.05,
-   "est_position_value": 15589,
-   "total_return_pct": -2.6,
-   "total_return_usd": -412,
+   "avg_price": 400.66,
+   "price_now": 399.79,
+   "est_position_value": 15966,
+   "total_return_pct": -0.2,
+   "total_return_usd": -35,
    "first_buy": "2026-07-14",
    "last_trade": "2026-08-12"
   },
@@ -1164,11 +1210,11 @@
    "committee_overlap": [],
    "ticker": "AVGO",
    "est_shares": 22.0,
-   "avg_price": 364.36,
-   "price_now": 391.05,
-   "est_position_value": 8587,
-   "total_return_pct": 7.3,
-   "total_return_usd": 586,
+   "avg_price": 363.69,
+   "price_now": 399.79,
+   "est_position_value": 8795,
+   "total_return_pct": 9.9,
+   "total_return_usd": 794,
    "first_buy": "2026-11-12",
    "last_trade": "2026-11-12"
   }
@@ -1188,10 +1234,10 @@
    "shares_after": 29911391.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1207,10 +1253,10 @@
    "shares_after": 29904618.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1226,10 +1272,10 @@
    "shares_after": 29898761.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1245,10 +1291,10 @@
    "shares_after": 29890414.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1264,10 +1310,10 @@
    "shares_after": 29878246.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1283,10 +1329,10 @@
    "shares_after": 29873637.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1302,10 +1348,10 @@
    "shares_after": 29871925.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1321,10 +1367,10 @@
    "shares_after": 29870940.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1340,10 +1386,10 @@
    "shares_after": 29869980.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1359,10 +1405,10 @@
    "shares_after": 29869417.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1378,10 +1424,10 @@
    "shares_after": 29866636.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1397,10 +1443,10 @@
    "shares_after": 29857975.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1416,10 +1462,10 @@
    "shares_after": 29848657.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1435,10 +1481,10 @@
    "shares_after": 29845995.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1454,10 +1500,10 @@
    "shares_after": 29845554.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1473,10 +1519,10 @@
    "shares_after": 29843640.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1492,10 +1538,10 @@
    "shares_after": 35784953.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1511,10 +1557,10 @@
    "shares_after": 35734771.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1530,10 +1576,10 @@
    "shares_after": 35679788.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1549,10 +1595,10 @@
    "shares_after": 35614631.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1568,10 +1614,10 @@
    "shares_after": 35502638.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1587,10 +1633,10 @@
    "shares_after": 35453598.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1606,10 +1652,10 @@
    "shares_after": 35435300.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1625,10 +1671,10 @@
    "shares_after": 35429330.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1644,10 +1690,10 @@
    "shares_after": 35417078.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1663,10 +1709,10 @@
    "shares_after": 35411981.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1682,10 +1728,10 @@
    "shares_after": 35389731.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1701,10 +1747,10 @@
    "shares_after": 35321711.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1720,10 +1766,10 @@
    "shares_after": 35231018.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1739,10 +1785,10 @@
    "shares_after": 35199251.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1758,10 +1804,10 @@
    "shares_after": 35194325.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1777,10 +1823,10 @@
    "shares_after": 35179040.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1796,10 +1842,10 @@
    "shares_after": 35178600.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1815,10 +1861,10 @@
    "shares_after": 29911391.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1834,10 +1880,10 @@
    "shares_after": 29904618.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1853,10 +1899,10 @@
    "shares_after": 29898761.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1872,10 +1918,10 @@
    "shares_after": 29890414.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1891,10 +1937,10 @@
    "shares_after": 29878246.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1910,10 +1956,10 @@
    "shares_after": 29873637.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1929,10 +1975,10 @@
    "shares_after": 29871925.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1948,10 +1994,10 @@
    "shares_after": 29870940.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1967,10 +2013,10 @@
    "shares_after": 29869980.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -1986,10 +2032,10 @@
    "shares_after": 29869417.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2005,10 +2051,10 @@
    "shares_after": 29866636.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2024,10 +2070,10 @@
    "shares_after": 29857975.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2043,10 +2089,10 @@
    "shares_after": 29848657.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2062,10 +2108,10 @@
    "shares_after": 29845995.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2081,10 +2127,10 @@
    "shares_after": 29845554.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2100,10 +2146,10 @@
    "shares_after": 29843640.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2119,10 +2165,10 @@
    "shares_after": 35784953.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2138,10 +2184,10 @@
    "shares_after": 35734771.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2157,10 +2203,10 @@
    "shares_after": 35679788.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2176,10 +2222,10 @@
    "shares_after": 35614631.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2195,10 +2241,10 @@
    "shares_after": 35502638.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2214,10 +2260,10 @@
    "shares_after": 35453598.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2233,10 +2279,10 @@
    "shares_after": 35435300.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2252,10 +2298,10 @@
    "shares_after": 35429330.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2271,10 +2317,10 @@
    "shares_after": 35417078.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2290,10 +2336,10 @@
    "shares_after": 35411981.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2309,10 +2355,10 @@
    "shares_after": 35389731.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2328,10 +2374,10 @@
    "shares_after": 35321711.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2347,10 +2393,10 @@
    "shares_after": 35231018.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2366,10 +2412,10 @@
    "shares_after": 35199251.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2385,10 +2431,10 @@
    "shares_after": 35194325.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2404,10 +2450,10 @@
    "shares_after": 35179040.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "AVGO",
@@ -2423,10 +2469,10 @@
    "shares_after": 35178600.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
-   "price_at_trade": 348.12,
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 12.3
+   "price_at_trade": 347.48,
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 15.1
   }
  ],
  "trump_trades": [],
@@ -2438,10 +2484,10 @@
    "involvement": "Corporate commitment",
    "involvement_date": "2026-01-29",
    "source_url": "https://home.treasury.gov/news/press-releases/sb0374",
-   "price_now": 391.05,
-   "price_now_date": "2026-12-18",
-   "return_since_involvement_pct": 18.9,
-   "price_at_involvement": 328.92
+   "price_now": 399.79,
+   "price_now_date": "2026-12-21",
+   "return_since_involvement_pct": 21.8,
+   "price_at_involvement": 328.31
   }
  ],
  "contracts": []

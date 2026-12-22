@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "BJRI",
  "company": {
   "name": "BJs RESTAURANTS INC",
@@ -8,8 +8,8 @@
   "industry": "Retail-Eating  Places",
   "sector": "Retail & Consumer"
  },
- "price_now": 65.08,
- "price_date": "2026-12-18",
+ "price_now": 65.82,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "BJRI",
+   "company_name": "BJs RESTAURANTS INC",
+   "owner_name": "Ottinger Lea Anne",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-21",
+   "shares": 2707.0,
+   "price": 65.59,
+   "value": 177552.13,
+   "shares_after": 46079.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-505612.txt",
+   "price_at_trade": 65.82,
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "BJRI",
+   "company_name": "BJs RESTAURANTS INC",
+   "owner_name": "Ottinger Lea Anne",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-21",
+   "shares": 2707.0,
+   "price": 65.59,
+   "value": 177552.13,
+   "shares_after": 46079.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1376602/0001193125-26-505612.txt",
+   "price_at_trade": 65.82,
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 0.0
+  },
   {
    "ticker": "BJRI",
    "company_name": "BJs RESTAURANTS INC",
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-503603.txt",
    "price_at_trade": 65.08,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 0.0
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "BJRI",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1512516/0001193125-26-503603.txt",
    "price_at_trade": 65.08,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 0.0
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "BJRI",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-499436.txt",
    "price_at_trade": 62.18,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 4.7
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "BJRI",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1512516/0001193125-26-499436.txt",
    "price_at_trade": 62.18,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 4.7
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 5.9
   },
   {
    "ticker": "BJRI",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-488720.txt",
    "price_at_trade": 66.7,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -2.4
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "BJRI",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1512516/0001193125-26-488720.txt",
    "price_at_trade": 66.7,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -2.4
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "BJRI",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1013488/0001193125-26-480493.txt",
    "price_at_trade": 63.25,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 2.9
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "BJRI",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1238875/0001193125-26-480493.txt",
    "price_at_trade": 63.25,
-   "price_now": 65.08,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 2.9
+   "price_now": 65.82,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 4.1
   }
  ],
  "trump_trades": [],

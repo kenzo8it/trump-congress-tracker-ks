@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "ALB",
  "company": {
   "name": "ALBEMARLE CORP",
@@ -8,8 +8,8 @@
   "industry": "Plastic Materials, Synth Resins & Nonvulcan Elastomers",
   "sector": "Materials & Mining"
  },
- "price_now": 81.28,
- "price_date": "2026-12-18",
+ "price_now": 84.24,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,56 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Dan Newhouse",
+   "state_district": "WA04",
+   "reported_date": "2026-12-18",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "owner": "spouse",
+   "asset": "Albemarle Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "ALB",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-12-11",
+   "notified_date": "2026-12-11",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "N000189",
+   "party": "Republican",
+   "state": "WA",
+   "company_name": "ALBEMARLE CORP",
+   "sector": "Materials & Mining",
+   "committee_overlap": [],
+   "price_at_trade": 78.22,
+   "price_now": 84.24,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 7.7,
+   "days_to_disclose": 7,
+   "late_filing": false
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Dan Newhouse",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "WA",
+   "committee_overlap": [],
+   "ticker": "ALB",
+   "est_shares": 102.3,
+   "avg_price": 78.22,
+   "price_now": 84.24,
+   "est_position_value": 8616,
+   "total_return_pct": 7.7,
+   "total_return_usd": 616,
+   "first_buy": "2026-12-11",
+   "last_trade": "2026-12-11"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "ALB",
@@ -35,9 +83,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2001108/0000915913-26-000139.txt",
    "price_at_trade": 78.22,
-   "price_now": 81.28,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 3.9
+   "price_now": 84.24,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 7.7
   },
   {
    "ticker": "ALB",
@@ -54,9 +102,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/915913/0000915913-26-000139.txt",
    "price_at_trade": 78.22,
-   "price_now": 81.28,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": 3.9
+   "price_now": 84.24,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 7.7
   }
  ],
  "trump_trades": [],

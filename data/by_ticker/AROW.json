@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:32+00:00",
+ "updated": "2026-12-22T03:40+00:00",
  "ticker": "AROW",
  "company": {
   "name": "ARROW FINANCIAL CORP",
@@ -8,8 +8,8 @@
   "industry": "National Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 33.58,
- "price_date": "2026-12-18",
+ "price_now": 33.45,
+ "price_date": "2026-12-21",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -35,9 +35,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1729837/0001729837-26-000004.txt",
    "price_at_trade": 35.74,
-   "price_now": 33.58,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -6.0
+   "price_now": 33.45,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "AROW",
@@ -54,9 +54,47 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/717538/0001729837-26-000004.txt",
    "price_at_trade": 35.74,
-   "price_now": 33.58,
-   "price_now_date": "2026-12-18",
-   "total_return_pct": -6.0
+   "price_now": 33.45,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -6.4
+  },
+  {
+   "ticker": "AROW",
+   "company_name": "ARROW FINANCIAL CORP",
+   "owner_name": "Duffy Kristine D",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-21",
+   "shares": 200.0,
+   "price": 35.57,
+   "value": 7114.0,
+   "shares_after": 1255.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2043837/0002043837-26-000010.txt",
+   "price_at_trade": 35.91,
+   "price_now": 33.45,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -6.9
+  },
+  {
+   "ticker": "AROW",
+   "company_name": "ARROW FINANCIAL CORP",
+   "owner_name": "Duffy Kristine D",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-03",
+   "reported_date": "2026-12-21",
+   "shares": 200.0,
+   "price": 35.57,
+   "value": 7114.0,
+   "shares_after": 1255.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/717538/0002043837-26-000010.txt",
+   "price_at_trade": 35.91,
+   "price_now": 33.45,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -6.9
   }
  ],
  "trump_trades": [],
