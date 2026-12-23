@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:40+00:00",
+ "updated": "2026-12-23T02:34+00:00",
  "ticker": "LUMN",
  "company": {
   "name": "Lumen Technologies, Inc.",
@@ -17,7 +17,38 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Jared Moskowitz",
+   "state_district": "FL23",
+   "reported_date": "2026-12-21",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "owner": "self",
+   "asset": "Lumen Technologies, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "LUMN",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001217",
+   "party": "Democrat",
+   "state": "FL",
+   "company_name": "Lumen Technologies, Inc.",
+   "sector": "Telecom",
+   "committee_overlap": [],
+   "price_at_trade": 3.99,
+   "price_now": 5.28,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 32.3,
+   "days_to_disclose": 45,
+   "late_filing": false
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {

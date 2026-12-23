@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:40+00:00",
+ "updated": "2026-12-23T02:34+00:00",
  "ticker": "ICE",
  "company": {
   "name": "Intercontinental Exchange, Inc.",
@@ -172,38 +172,6 @@
   },
   {
    "chamber": "House",
-   "politician_name": "Josh Gottheimer",
-   "state_district": "NJ05",
-   "reported_date": "2025-11-17",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033398.pdf",
-   "owner": "joint",
-   "asset": "Intercontinental Exchange Inc. Common Stock",
-   "asset_type": "ST",
-   "ticker": "ICE",
-   "trade_type": "SELL",
-   "partial": false,
-   "traded_date": "2025-10-16",
-   "notified_date": "2025-11-03",
-   "size_lower": 1001,
-   "size_upper": 15000,
-   "size_mid": 8000.5,
-   "bioguide": "G000583",
-   "party": "Democrat",
-   "state": "NJ",
-   "company_name": "Intercontinental Exchange, Inc.",
-   "sector": "Financials",
-   "committee_overlap": [
-    "House Committee on Financial Services"
-   ],
-   "price_at_trade": 150.9,
-   "price_now": 177.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6,
-   "days_to_disclose": 32,
-   "late_filing": false
-  },
-  {
-   "chamber": "House",
    "politician_name": "Julia Letlow",
    "state_district": "LA05",
    "reported_date": "2026-01-13",
@@ -251,6 +219,22 @@
    "last_trade": "2024-10-23"
   },
   {
+   "name": "Lucy McBath",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "ICE",
+   "est_shares": 61.6,
+   "avg_price": 141.46,
+   "price_now": 177.5,
+   "est_position_value": 10933,
+   "total_return_pct": 25.5,
+   "total_return_usd": 2220,
+   "first_buy": "2025-11-05",
+   "last_trade": "2026-07-30"
+  },
+  {
    "name": "Josh Gottheimer",
    "party": "Democrat",
    "chamber": "House",
@@ -267,22 +251,6 @@
    "total_return_usd": 218,
    "first_buy": "2026-01-26",
    "last_trade": "2026-01-26"
-  },
-  {
-   "name": "Lucy McBath",
-   "party": "Democrat",
-   "chamber": "House",
-   "state": "GA",
-   "committee_overlap": [],
-   "ticker": "ICE",
-   "est_shares": 61.6,
-   "avg_price": 141.46,
-   "price_now": 177.5,
-   "est_position_value": 10933,
-   "total_return_pct": 25.5,
-   "total_return_usd": 2220,
-   "first_buy": "2025-11-05",
-   "last_trade": "2026-07-30"
   }
  ],
  "insider_trades": [
@@ -361,44 +329,6 @@
    "price_now": 177.5,
    "price_now_date": "2026-12-21",
    "total_return_pct": -1.7
-  },
-  {
-   "ticker": "ICE",
-   "company_name": "Intercontinental Exchange, Inc.",
-   "owner_name": "Gardiner Warren",
-   "owner_title": "Chief Financial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-19",
-   "reported_date": "2026-11-23",
-   "shares": 2493.0,
-   "price": 171.92,
-   "value": 428596.56,
-   "shares_after": 20205.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/0001193125-26-472424.txt",
-   "price_at_trade": 170.37,
-   "price_now": 177.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.2
-  },
-  {
-   "ticker": "ICE",
-   "company_name": "Intercontinental Exchange, Inc.",
-   "owner_name": "Gardiner Warren",
-   "owner_title": "Chief Financial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-19",
-   "reported_date": "2026-11-23",
-   "shares": 2493.0,
-   "price": 171.92,
-   "value": 428596.56,
-   "shares_after": 20205.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1855007/0001193125-26-472424.txt",
-   "price_at_trade": 170.37,
-   "price_now": 177.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.2
   }
  ],
  "trump_trades": [],

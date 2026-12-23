@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:40+00:00",
+ "updated": "2026-12-23T02:34+00:00",
  "ticker": "AMAT",
  "company": {
   "name": "APPLIED MATERIALS INC /DE",
@@ -46,6 +46,70 @@
    "price_now_date": "2026-12-21",
    "total_return_pct": 2.5,
    "days_to_disclose": 7,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Jared Moskowitz",
+   "state_district": "FL23",
+   "reported_date": "2026-12-21",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "owner": "child",
+   "asset": "Applied Materials, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AMAT",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-20",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001217",
+   "party": "Democrat",
+   "state": "FL",
+   "company_name": "APPLIED MATERIALS INC /DE",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on the Judiciary"
+   ],
+   "price_at_trade": 302.63,
+   "price_now": 317.75,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": 5.0,
+   "days_to_disclose": 31,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Jared Moskowitz",
+   "state_district": "FL23",
+   "reported_date": "2026-12-21",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "owner": "self",
+   "asset": "Applied Materials, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AMAT",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-06",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001217",
+   "party": "Democrat",
+   "state": "FL",
+   "company_name": "APPLIED MATERIALS INC /DE",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on the Judiciary"
+   ],
+   "price_at_trade": 332.22,
+   "price_now": 317.75,
+   "price_now_date": "2026-12-21",
+   "total_return_pct": -4.4,
+   "days_to_disclose": 45,
    "late_filing": false
   },
   {
@@ -343,14 +407,14 @@
     "House Committee on the Judiciary"
    ],
    "ticker": "AMAT",
-   "est_shares": 52.9,
+   "est_shares": 2.4,
    "avg_price": 604.56,
    "price_now": 317.75,
-   "est_position_value": 16820,
+   "est_position_value": 768,
    "total_return_pct": -47.4,
-   "total_return_usd": -15182,
+   "total_return_usd": -693,
    "first_buy": "2026-06-18",
-   "last_trade": "2026-07-13"
+   "last_trade": "2026-11-20"
   },
   {
    "name": "Josh Gottheimer",
