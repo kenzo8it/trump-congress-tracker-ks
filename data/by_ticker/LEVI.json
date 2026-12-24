@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "LEVI",
  "company": {
   "name": "LEVI STRAUSS & CO",
@@ -8,8 +8,8 @@
   "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
   "sector": "Retail & Consumer"
  },
- "price_now": 21.51,
- "price_date": "2026-12-21",
+ "price_now": 21.35,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,86 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Levi Strauss & Co Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "LEVI",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-06-30",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "LEVI STRAUSS & CO",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 24.48,
+   "price_now": 21.35,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -12.8,
+   "days_to_disclose": 175,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Levi Strauss & Co Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "LEVI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "LEVI STRAUSS & CO",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 21.11,
+   "price_now": 21.35,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1,
+   "days_to_disclose": 222,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "LEVI",
+   "est_shares": 52.2,
+   "avg_price": 21.11,
+   "price_now": 21.35,
+   "est_position_value": 1114,
+   "total_return_pct": 1.1,
+   "total_return_usd": 13,
+   "first_buy": "2026-05-14",
+   "last_trade": "2026-06-30"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "LEVI",
@@ -35,9 +113,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1770963/0001493152-26-054829.txt",
    "price_at_trade": 24.69,
-   "price_now": 21.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.9
+   "price_now": 21.35,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.5
   },
   {
    "ticker": "LEVI",
@@ -54,9 +132,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/94845/0001493152-26-054829.txt",
    "price_at_trade": 24.69,
-   "price_now": 21.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.9
+   "price_now": 21.35,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.5
   }
  ],
  "trump_trades": [],

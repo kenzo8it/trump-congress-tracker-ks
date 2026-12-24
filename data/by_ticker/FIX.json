@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "FIX",
  "company": {
   "name": "COMFORT SYSTEMS USA INC",
@@ -8,8 +8,8 @@
   "industry": "Electrical Work",
   "sector": "Construction & Industrials"
  },
- "price_now": 1217.41,
- "price_date": "2026-12-21",
+ "price_now": 1207.88,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Comfort Systems USA, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "FIX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "COMFORT SYSTEMS USA INC",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 2038.75,
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -40.8,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Byron Donalds",
@@ -42,9 +72,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 1002.35,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.5,
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.5,
    "days_to_disclose": 34,
    "late_filing": false
   },
@@ -72,14 +102,30 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 1002.35,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.5,
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.5,
    "days_to_disclose": 34,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "FIX",
+   "est_shares": 3.9,
+   "avg_price": 2038.75,
+   "price_now": 1207.88,
+   "est_position_value": 4740,
+   "total_return_pct": -40.8,
+   "total_return_usd": -3261,
+   "first_buy": "2026-05-14",
+   "last_trade": "2026-05-14"
+  },
   {
    "name": "Byron Donalds",
    "party": "Republican",
@@ -89,10 +135,10 @@
    "ticker": "FIX",
    "est_shares": 16.0,
    "avg_price": 1002.35,
-   "price_now": 1217.41,
-   "est_position_value": 19434,
-   "total_return_pct": 21.5,
-   "total_return_usd": 3433,
+   "price_now": 1207.88,
+   "est_position_value": 19282,
+   "total_return_pct": 20.5,
+   "total_return_usd": 3281,
    "first_buy": "2025-12-04",
    "last_trade": "2025-12-04"
   }
@@ -113,9 +159,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/0001527678-26-000010.txt",
    "price_at_trade": 1159.88,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.0
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "FIX",
@@ -132,9 +178,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1527678/0001527678-26-000010.txt",
    "price_at_trade": 1159.88,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.0
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1
   },
   {
    "ticker": "FIX",
@@ -151,9 +197,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/0001448240-26-000025.txt",
    "price_at_trade": 1138.7,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.9
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.1
   },
   {
    "ticker": "FIX",
@@ -170,9 +216,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1448240/0001448240-26-000025.txt",
    "price_at_trade": 1138.7,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.9
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.1
   },
   {
    "ticker": "FIX",
@@ -189,9 +235,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/0001527678-26-000008.txt",
    "price_at_trade": 1183.17,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.9
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.1
   },
   {
    "ticker": "FIX",
@@ -208,9 +254,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1527678/0001527678-26-000008.txt",
    "price_at_trade": 1183.17,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.9
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.1
   },
   {
    "ticker": "FIX",
@@ -227,9 +273,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/0002141345-26-000006.txt",
    "price_at_trade": 1222.06,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "FIX",
@@ -246,9 +292,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2141345/0002141345-26-000006.txt",
    "price_at_trade": 1222.06,
-   "price_now": 1217.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 1207.88,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   }
  ],
  "trump_trades": [],

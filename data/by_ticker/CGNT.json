@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-24T02:57+00:00",
+ "ticker": "CGNT",
+ "company": {
+  "name": "Cognyte Software Ltd.",
+  "cik": 1824814,
+  "sic": 7372,
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology"
+ },
+ "price_now": 8.33,
+ "price_date": "2026-12-22",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "CGNT",
+   "company_name": "Cognyte Software Ltd.",
+   "owner_name": "Cohen Gil",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 14997.0,
+   "price": 8.35,
+   "value": 125224.95,
+   "shares_after": 597448.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1824814/0001972766-26-000004.txt",
+   "price_at_trade": 8.42,
+   "price_now": 8.33,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.1
+  },
+  {
+   "ticker": "CGNT",
+   "company_name": "Cognyte Software Ltd.",
+   "owner_name": "Cohen Gil",
+   "owner_title": "Chief Product Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 14997.0,
+   "price": 8.35,
+   "value": 125224.95,
+   "shares_after": 597448.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1972766/0001972766-26-000004.txt",
+   "price_at_trade": 8.42,
+   "price_now": 8.33,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

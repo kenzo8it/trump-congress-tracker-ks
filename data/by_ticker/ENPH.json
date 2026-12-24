@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ENPH",
  "company": {
   "name": "Enphase Energy, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 21.87,
- "price_date": "2026-12-21",
+ "price_now": 21.49,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,75 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 26.78,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -18.3,
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -19.8,
    "days_to_disclose": 33,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Enphase Energy, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ENPH",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2023-03-27",
+   "notified_date": "2023-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Enphase Energy, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 195.83,
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -89.0,
+   "days_to_disclose": 1366,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Enphase Energy, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ENPH",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-23",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Enphase Energy, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 204.71,
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -89.5,
+   "days_to_disclose": 1398,
+   "late_filing": true
   }
  ],
  "congress_holders": [],
@@ -66,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1463101/0001645551-26-000005.txt",
    "price_at_trade": 20.28,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.8
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.0
   },
   {
    "ticker": "ENPH",
@@ -85,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1645551/0001645551-26-000005.txt",
    "price_at_trade": 20.28,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.8
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.0
   },
   {
    "ticker": "ENPH",
@@ -104,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1463101/0001645551-26-000005.txt",
    "price_at_trade": 19.7,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.0
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.1
   },
   {
    "ticker": "ENPH",
@@ -123,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1645551/0001645551-26-000005.txt",
    "price_at_trade": 19.7,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.0
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.1
   },
   {
    "ticker": "ENPH",
@@ -142,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1183967/0001183967-26-000007.txt",
    "price_at_trade": 20.37,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.4
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 5.5
   },
   {
    "ticker": "ENPH",
@@ -161,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1463101/0001183967-26-000007.txt",
    "price_at_trade": 20.37,
-   "price_now": 21.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.4
+   "price_now": 21.49,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 5.5
   }
  ],
  "trump_trades": [],

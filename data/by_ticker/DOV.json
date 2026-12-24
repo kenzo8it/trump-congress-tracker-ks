@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "DOV",
  "company": {
   "name": "DOVER Corp",
@@ -8,8 +8,8 @@
   "industry": "Construction, Mining & Materials Handling Machinery & Equip",
   "sector": "Construction & Industrials"
  },
- "price_now": 197.36,
- "price_date": "2026-12-21",
+ "price_now": 195.38,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Dover Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "DOV",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-02-12",
+   "notified_date": "2026-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "DOVER Corp",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 228.29,
+   "price_now": 195.38,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -14.4,
+   "days_to_disclose": 313,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Julie Johnson",
@@ -42,9 +72,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 194.13,
-   "price_now": 197.36,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.7,
+   "price_now": 195.38,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 0.6,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 179.67,
-   "price_now": 197.36,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.8,
+   "price_now": 195.38,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 8.7,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -102,14 +132,31 @@
    "sector": "Construction & Industrials",
    "committee_overlap": [],
    "price_at_trade": 159.14,
-   "price_now": 197.36,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0,
+   "price_now": 195.38,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 22.8,
    "days_to_disclose": 277,
    "late_filing": true
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "DOV",
+   "est_shares": 35.0,
+   "avg_price": 228.29,
+   "price_now": 195.38,
+   "est_position_value": 6847,
+   "total_return_pct": -14.4,
+   "total_return_usd": -1153,
+   "first_buy": "2026-02-12",
+   "last_trade": "2026-02-12"
+  }
+ ],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

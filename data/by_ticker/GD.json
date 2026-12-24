@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "GD",
  "company": {
   "name": "GENERAL DYNAMICS CORP",
@@ -8,8 +8,8 @@
   "industry": "Ship & Boat Building & Repairing",
   "sector": "Defense & Aerospace"
  },
- "price_now": 374.88,
- "price_date": "2026-12-21",
+ "price_now": 379.17,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,39 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "General Dynamics Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "GD",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-09-04",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "GENERAL DYNAMICS CORP",
+   "sector": "Defense & Aerospace",
+   "committee_overlap": [
+    "House Committee on Armed Services",
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 357.66,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.0,
+   "days_to_disclose": 109,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Dwight Evans",
@@ -42,9 +75,9 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 337.94,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.9,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.2,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -72,9 +105,9 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 335.62,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.7,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 13.0,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -104,9 +137,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 338.5,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.7,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.0,
    "days_to_disclose": 30,
    "late_filing": false
   },
@@ -136,9 +169,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 342.59,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.4,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.7,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -168,9 +201,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 342.59,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.4,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.7,
    "days_to_disclose": 38,
    "late_filing": false
   },
@@ -200,9 +233,9 @@
     "House Committee on Armed Services"
    ],
    "price_at_trade": 353.89,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.9,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -232,9 +265,9 @@
     "House Committee on Armed Services"
    ],
    "price_at_trade": 347.6,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.8,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 9.1,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -265,9 +298,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 331.34,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 13.1,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 14.4,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -298,31 +331,32 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 337.94,
-   "price_now": 374.88,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.9,
+   "price_now": 379.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.2,
    "days_to_disclose": 28,
    "late_filing": false
   }
  ],
  "congress_holders": [
   {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
+   "name": "Richard McCormick",
+   "party": "Republican",
    "chamber": "House",
-   "state": "CA",
+   "state": "GA",
    "committee_overlap": [
-    "House Committee on Armed Services"
+    "House Committee on Armed Services",
+    "House Committee on Science, Space, and Technology"
    ],
    "ticker": "GD",
-   "est_shares": 0.4,
-   "avg_price": 347.6,
-   "price_now": 374.88,
-   "est_position_value": 153,
-   "total_return_pct": 7.8,
-   "total_return_usd": 11,
-   "first_buy": "2026-01-09",
-   "last_trade": "2026-02-10"
+   "est_shares": 22.4,
+   "avg_price": 357.66,
+   "price_now": 379.17,
+   "est_position_value": 8482,
+   "total_return_pct": 6.0,
+   "total_return_usd": 481,
+   "first_buy": "2026-09-04",
+   "last_trade": "2026-09-04"
   },
   {
    "name": "Jared Moskowitz",
@@ -335,12 +369,30 @@
    "ticker": "GD",
    "est_shares": 70.3,
    "avg_price": 341.22,
-   "price_now": 374.88,
-   "est_position_value": 26369,
-   "total_return_pct": 9.9,
-   "total_return_usd": 2368,
+   "price_now": 379.17,
+   "est_position_value": 26671,
+   "total_return_pct": 11.1,
+   "total_return_usd": 2670,
    "first_buy": "2026-03-23",
    "last_trade": "2026-03-31"
+  },
+  {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "committee_overlap": [
+    "House Committee on Armed Services"
+   ],
+   "ticker": "GD",
+   "est_shares": 0.4,
+   "avg_price": 347.6,
+   "price_now": 379.17,
+   "est_position_value": 155,
+   "total_return_pct": 9.1,
+   "total_return_usd": 13,
+   "first_buy": "2026-01-09",
+   "last_trade": "2026-02-10"
   }
  ],
  "insider_trades": [],
@@ -357,17 +409,6 @@
    "start_date": "2026-10-01",
    "description": "ENTERPRISE CLOUD MODERNIZATION (ECM)",
    "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ27C00280001_1344_-NONE-_-NONE-"
-  },
-  {
-   "award_id": "140D0426F0672",
-   "recipient": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
-   "ticker": "GD",
-   "amount": 37141096.6,
-   "agency": "Department of the Interior",
-   "sub_agency": "Departmental Offices",
-   "start_date": "2026-09-24",
-   "description": "ORDER 10 OF INDEFINITE DELIVERY INDEFINITE QUANTITY (IDIQ) FOR INDIAN HEALTH SERVICE (IHS) ELECTRONIC HEALTH RECORDS (EHR) MODERNIZATION - COHORT 1",
-   "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0672_1406_140D0424D0001_1406"
   },
   {
    "award_id": "7571MN26F80149",

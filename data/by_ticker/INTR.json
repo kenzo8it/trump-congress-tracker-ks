@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "INTR",
  "company": {
   "name": "Inter & Co, Inc.",
@@ -9,7 +9,7 @@
   "sector": "Financials"
  },
  "price_now": 4.05,
- "price_date": "2026-12-21",
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 488998.0,
+   "price": 4.025,
+   "value": 1968216.95,
+   "shares_after": 1369949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000343.txt",
+   "price_at_trade": 4.05,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 488998.0,
+   "price": 4.025,
+   "value": 1968216.95,
+   "shares_after": 1369949.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2131558/0002070979-26-000343.txt",
+   "price_at_trade": 4.05,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-22",
+   "shares": 438600.0,
+   "price": 4.0584,
+   "value": 1780014.24,
+   "shares_after": 1858947.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000343.txt",
+   "price_at_trade": 4.0,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-17",
+   "reported_date": "2026-12-22",
+   "shares": 438600.0,
+   "price": 4.0584,
+   "value": 1780014.24,
+   "shares_after": 1858947.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2131558/0002070979-26-000343.txt",
+   "price_at_trade": 4.0,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.3
+  },
   {
    "ticker": "INTR",
    "company_name": "Inter & Co, Inc.",
@@ -36,8 +112,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000314.txt",
    "price_at_trade": 3.92,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.3
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "INTR",
@@ -55,8 +131,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1999388/0002070979-26-000314.txt",
    "price_at_trade": 3.92,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.3
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "INTR",
@@ -74,8 +150,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000313.txt",
    "price_at_trade": 4.02,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.9
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "INTR",
@@ -93,8 +169,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2002055/0002070979-26-000313.txt",
    "price_at_trade": 4.02,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.9
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.7
   },
   {
    "ticker": "INTR",
@@ -112,8 +188,8 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000313.txt",
    "price_at_trade": 4.08,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "INTR",
@@ -131,8 +207,46 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2002055/0002070979-26-000313.txt",
    "price_at_trade": 4.08,
    "price_now": 4.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.7
+  },
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-22",
+   "shares": 170000.0,
+   "price": 4.76,
+   "value": 809200.0,
+   "shares_after": 2297547.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000343.txt",
+   "price_at_trade": 4.69,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.6
+  },
+  {
+   "ticker": "INTR",
+   "company_name": "Inter & Co, Inc.",
+   "owner_name": "de Souza Maia Maria Fernanda Nazareth Teixeira",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-01",
+   "reported_date": "2026-12-22",
+   "shares": 170000.0,
+   "price": 4.76,
+   "value": 809200.0,
+   "shares_after": 2297547.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2131558/0002070979-26-000343.txt",
+   "price_at_trade": 4.69,
+   "price_now": 4.05,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.6
   }
  ],
  "trump_trades": [],

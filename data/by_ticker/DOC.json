@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "DOC",
  "company": {
   "name": "HEALTHPEAK PROPERTIES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Investment Trusts",
   "sector": "Real Estate"
  },
- "price_now": 20.34,
- "price_date": "2026-12-21",
+ "price_now": 20.67,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Healthpeak Properties, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "DOC",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-27",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "HEALTHPEAK PROPERTIES, INC.",
+   "sector": "Real Estate",
+   "committee_overlap": [],
+   "price_at_trade": 15.84,
+   "price_now": 20.67,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 30.5,
+   "days_to_disclose": 270,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 16.03,
-   "price_now": 20.34,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.8,
+   "price_now": 20.67,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 28.9,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -72,14 +102,30 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 15.67,
-   "price_now": 20.34,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 29.8,
+   "price_now": 20.67,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 31.9,
    "days_to_disclose": 35,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "DOC",
+   "est_shares": 505.1,
+   "avg_price": 15.84,
+   "price_now": 20.67,
+   "est_position_value": 10440,
+   "total_return_pct": 30.5,
+   "total_return_usd": 2440,
+   "first_buy": "2026-03-27",
+   "last_trade": "2026-03-27"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -89,10 +135,10 @@
    "ticker": "DOC",
    "est_shares": 11.5,
    "avg_price": 15.67,
-   "price_now": 20.34,
-   "est_position_value": 233,
-   "total_return_pct": 29.8,
-   "total_return_usd": 54,
+   "price_now": 20.67,
+   "est_position_value": 237,
+   "total_return_pct": 31.9,
+   "total_return_usd": 57,
    "first_buy": "2026-01-09",
    "last_trade": "2026-02-10"
   }

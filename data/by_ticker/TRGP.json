@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "TRGP",
  "company": {
   "name": "Targa Resources Corp.",
@@ -8,8 +8,8 @@
   "industry": "Natural Gas Transmission",
   "sector": "Energy & Utilities"
  },
- "price_now": 308.51,
- "price_date": "2026-12-21",
+ "price_now": 311.17,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Targa Resources, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "TRGP",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Targa Resources Corp.",
+   "sector": "Energy & Utilities",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 265.17,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.3,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +74,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 214.11,
-   "price_now": 308.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 44.1,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 45.3,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -72,9 +104,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 173.59,
-   "price_now": 308.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 77.7,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 79.3,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -102,9 +134,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 175.62,
-   "price_now": 308.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 75.7,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 77.2,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -132,9 +164,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 166.44,
-   "price_now": 308.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 85.4,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 87.0,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -162,14 +194,32 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 167.43,
-   "price_now": 308.51,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 84.3,
+   "price_now": 311.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 85.9,
    "days_to_disclose": 33,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "TRGP",
+   "est_shares": 30.2,
+   "avg_price": 265.17,
+   "price_now": 311.17,
+   "est_position_value": 9388,
+   "total_return_pct": 17.3,
+   "total_return_usd": 1388,
+   "first_buy": "2026-05-14",
+   "last_trade": "2026-05-14"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -179,10 +229,10 @@
    "ticker": "TRGP",
    "est_shares": 132.7,
    "avg_price": 182.23,
-   "price_now": 308.51,
-   "est_position_value": 40935,
-   "total_return_pct": 69.3,
-   "total_return_usd": 16756,
+   "price_now": 311.17,
+   "est_position_value": 41288,
+   "total_return_pct": 70.8,
+   "total_return_usd": 17109,
    "first_buy": "2025-11-12",
    "last_trade": "2026-02-10"
   }

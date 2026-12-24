@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ACCS",
  "company": {
   "name": "ACCESS Newswire Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Management Consulting Services",
   "sector": "Other"
  },
- "price_now": 3.85,
- "price_date": "2026-12-21",
+ "price_now": 4.11,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,82 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ACCS",
+   "company_name": "ACCESS Newswire Inc.",
+   "owner_name": "Pollard Wesley T",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 1200.0,
+   "price": 3.99,
+   "value": 4788.0,
+   "shares_after": 17891.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1493578/0001683168-26-009741.txt",
+   "price_at_trade": 3.85,
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.8
+  },
+  {
+   "ticker": "ACCS",
+   "company_name": "ACCESS Newswire Inc.",
+   "owner_name": "Pollard Wesley T",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 1200.0,
+   "price": 3.99,
+   "value": 4788.0,
+   "shares_after": 17891.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/843006/0001683168-26-009741.txt",
+   "price_at_trade": 3.85,
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.8
+  },
+  {
+   "ticker": "ACCS",
+   "company_name": "ACCESS Newswire Inc.",
+   "owner_name": "Pollard Wesley T",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 361.0,
+   "price": 3.95,
+   "value": 1425.95,
+   "shares_after": 16691.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1493578/0001683168-26-009741.txt",
+   "price_at_trade": 3.95,
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1
+  },
+  {
+   "ticker": "ACCS",
+   "company_name": "ACCESS Newswire Inc.",
+   "owner_name": "Pollard Wesley T",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 361.0,
+   "price": 3.95,
+   "value": 1425.95,
+   "shares_after": 16691.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/843006/0001683168-26-009741.txt",
+   "price_at_trade": 3.95,
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1
+  },
   {
    "ticker": "ACCS",
    "company_name": "ACCESS Newswire Inc.",
@@ -35,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1282217/0001683168-26-009220.txt",
    "price_at_trade": 3.86,
-   "price_now": 3.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.3
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.5
   },
   {
    "ticker": "ACCS",
@@ -54,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/843006/0001683168-26-009220.txt",
    "price_at_trade": 3.86,
-   "price_now": 3.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.3
+   "price_now": 4.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.5
   }
  ],
  "trump_trades": [],

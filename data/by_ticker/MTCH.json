@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "MTCH",
  "company": {
   "name": "Match Group, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming, Data Processing, Etc.",
   "sector": "Technology"
  },
- "price_now": 43.97,
- "price_date": "2026-12-21",
+ "price_now": 42.43,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,40 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Match Group, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "MTCH",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-03-04",
+   "notified_date": "2025-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Match Group, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 29.52,
+   "price_now": 42.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 43.7,
+   "days_to_disclose": 658,
+   "late_filing": true
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +68,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159555/0000891103-26-000169.txt",
    "price_at_trade": 42.05,
-   "price_now": 43.97,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 42.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 0.9
   },
   {
    "ticker": "MTCH",
@@ -54,9 +87,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/891103/0000891103-26-000169.txt",
    "price_at_trade": 42.05,
-   "price_now": 43.97,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 42.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 0.9
   }
  ],
  "trump_trades": [
@@ -73,8 +106,8 @@
    "source_url": "https://www.benzinga.com/news/politics/26/05/52576337/trump-q1-2026-trade-disclosure-nvidia-amd-palantir-microsoft-oracle",
    "price_at_trade": 30.69,
    "price_basis": "price on trade date",
-   "price_now": 43.97,
-   "total_return_pct": 43.3
+   "price_now": 42.43,
+   "total_return_pct": 38.3
   }
  ],
  "trump_sponsor": [],

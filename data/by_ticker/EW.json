@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "EW",
  "company": {
   "name": "Edwards Lifesciences Corp",
@@ -8,8 +8,8 @@
   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
   "sector": "Healthcare"
  },
- "price_now": 105.85,
- "price_date": "2026-12-21",
+ "price_now": 105.77,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,71 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 86.02,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 23.1,
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 23.0,
    "days_to_disclose": 40,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Edwards Lifesciences Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "EW",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2023-09-21",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Edwards Lifesciences Corp",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 70.18,
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 50.7,
+   "days_to_disclose": 1188,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Edwards Lifesciences Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "EW",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-01-06",
+   "notified_date": "2023-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Edwards Lifesciences Corp",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 77.01,
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 37.3,
+   "days_to_disclose": 1446,
+   "late_filing": true
   }
  ],
  "congress_holders": [],
@@ -66,9 +126,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009643.txt",
    "price_at_trade": 105.83,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.0
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "EW",
@@ -85,9 +145,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1226924/0001225208-26-009643.txt",
    "price_at_trade": 105.83,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.0
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "EW",
@@ -104,9 +164,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009582.txt",
    "price_at_trade": 106.31,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "EW",
@@ -123,9 +183,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1196661/0001225208-26-009582.txt",
    "price_at_trade": 106.31,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "EW",
@@ -142,9 +202,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009559.txt",
    "price_at_trade": 106.31,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "EW",
@@ -161,9 +221,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2004380/0001225208-26-009559.txt",
    "price_at_trade": 106.31,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "EW",
@@ -180,9 +240,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009558.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -199,9 +259,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2022347/0001225208-26-009558.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -218,9 +278,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009514.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -237,9 +297,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009514.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -256,9 +316,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009515.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -275,9 +335,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009516.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -294,9 +354,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009516.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -313,9 +373,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1099800/0001225208-26-009517.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -332,9 +392,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1235408/0001225208-26-009516.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -351,9 +411,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1235408/0001225208-26-009516.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -370,9 +430,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1665141/0001225208-26-009514.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -389,9 +449,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1665141/0001225208-26-009514.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -408,9 +468,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1740963/0001225208-26-009517.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "EW",
@@ -427,9 +487,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1991414/0001225208-26-009515.txt",
    "price_at_trade": 107.05,
-   "price_now": 105.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 105.77,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.2
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "LYFT",
  "company": {
   "name": "Lyft, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 15.11,
- "price_date": "2026-12-21",
+ "price_now": 15.56,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,98 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Lyft, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "LYFT",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-06-04",
+   "notified_date": "2025-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Lyft, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 15.26,
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 2.0,
+   "days_to_disclose": 566,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Lyft, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "LYFT",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-01-09",
+   "notified_date": "2025-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Lyft, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 13.36,
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.5,
+   "days_to_disclose": 712,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Lyft, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "LYFT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-07-31",
+   "notified_date": "2024-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Lyft, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 12.05,
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.1,
+   "days_to_disclose": 874,
+   "late_filing": true
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +126,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1759509/0002034826-26-000012.txt",
    "price_at_trade": 17.34,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.9
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "LYFT",
@@ -54,9 +145,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2034826/0002034826-26-000012.txt",
    "price_at_trade": 17.34,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.9
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -10.3
   },
   {
    "ticker": "LYFT",
@@ -73,9 +164,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1759509/0001780227-26-000008.txt",
    "price_at_trade": 17.85,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.4
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "LYFT",
@@ -92,9 +183,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1759509/0002006278-26-000005.txt",
    "price_at_trade": 17.85,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.4
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "LYFT",
@@ -111,9 +202,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1780227/0001780227-26-000008.txt",
    "price_at_trade": 17.85,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.4
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "LYFT",
@@ -130,9 +221,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2006278/0002006278-26-000005.txt",
    "price_at_trade": 17.85,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.4
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -12.8
   },
   {
    "ticker": "LYFT",
@@ -149,9 +240,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1759509/0001973495-26-000008.txt",
    "price_at_trade": 16.97,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -11.0
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -8.3
   },
   {
    "ticker": "LYFT",
@@ -168,9 +259,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1973495/0001973495-26-000008.txt",
    "price_at_trade": 16.97,
-   "price_now": 15.11,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -11.0
+   "price_now": 15.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -8.3
   }
  ],
  "trump_trades": [],

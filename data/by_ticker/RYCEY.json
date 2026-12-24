@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "RYCEY",
  "company": {},
- "price_now": 18.95,
- "price_date": "2026-12-21",
+ "price_now": 19.1,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -12,6 +12,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "ROLLS ROYCE HLDGS S/ADR",
+   "asset_type": "ST",
+   "ticker": "RYCEY",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-08-20",
+   "notified_date": "2026-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ROLLS ROYCE HLDGS S/ADR",
+   "sector": null,
+   "committee_overlap": [],
+   "price_at_trade": 20.34,
+   "price_now": 19.1,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.1,
+   "days_to_disclose": 124,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Tim Moore",
@@ -36,14 +66,30 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 16.86,
-   "price_now": 18.95,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.4,
+   "price_now": 19.1,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 13.3,
    "days_to_disclose": 12,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "RYCEY",
+   "est_shares": 393.3,
+   "avg_price": 20.34,
+   "price_now": 19.1,
+   "est_position_value": 7513,
+   "total_return_pct": -6.1,
+   "total_return_usd": -488,
+   "first_buy": "2026-08-20",
+   "last_trade": "2026-08-20"
+  },
   {
    "name": "Tim Moore",
    "party": "Republican",
@@ -53,10 +99,10 @@
    "ticker": "RYCEY",
    "est_shares": 474.5,
    "avg_price": 16.86,
-   "price_now": 18.95,
-   "est_position_value": 8992,
-   "total_return_pct": 12.4,
-   "total_return_usd": 992,
+   "price_now": 19.1,
+   "est_position_value": 9063,
+   "total_return_pct": 13.3,
+   "total_return_usd": 1063,
    "first_buy": "2026-05-07",
    "last_trade": "2026-05-07"
   }

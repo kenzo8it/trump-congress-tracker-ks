@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "JHX",
  "company": {
   "name": "James Hardie Industries plc",
@@ -8,8 +8,8 @@
   "industry": "Concrete Products, Except Block & Brick",
   "sector": "Other"
  },
- "price_now": 24.29,
- "price_date": "2026-12-21",
+ "price_now": 24.41,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,56 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "James Hardie Industries plc. Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "JHX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-09",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "James Hardie Industries plc",
+   "sector": "Other",
+   "committee_overlap": [],
+   "price_at_trade": 21.43,
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 13.9,
+   "days_to_disclose": 288,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "JHX",
+   "est_shares": 373.3,
+   "avg_price": 21.43,
+   "price_now": 24.41,
+   "est_position_value": 9113,
+   "total_return_pct": 13.9,
+   "total_return_usd": 1113,
+   "first_buy": "2026-03-09",
+   "last_trade": "2026-03-09"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "JHX",
@@ -35,9 +83,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-079403.txt",
    "price_at_trade": 25.33,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.1
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "JHX",
@@ -54,9 +102,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2114288/0001628280-26-079403.txt",
    "price_at_trade": 25.33,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.1
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "JHX",
@@ -73,9 +121,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-077771.txt",
    "price_at_trade": 28.31,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.2
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.8
   },
   {
    "ticker": "JHX",
@@ -92,9 +140,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-077771.txt",
    "price_at_trade": 28.31,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.2
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.8
   },
   {
    "ticker": "JHX",
@@ -111,9 +159,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-077144.txt",
    "price_at_trade": 28.22,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -13.9
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.5
   },
   {
    "ticker": "JHX",
@@ -130,9 +178,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-077144.txt",
    "price_at_trade": 28.22,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -13.9
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.5
   },
   {
    "ticker": "JHX",
@@ -149,9 +197,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-077144.txt",
    "price_at_trade": 28.75,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.5
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.1
   },
   {
    "ticker": "JHX",
@@ -168,9 +216,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-077144.txt",
    "price_at_trade": 28.75,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.5
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.1
   },
   {
    "ticker": "JHX",
@@ -187,9 +235,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-076051.txt",
    "price_at_trade": 28.83,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.7
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.3
   },
   {
    "ticker": "JHX",
@@ -206,9 +254,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-076051.txt",
    "price_at_trade": 28.83,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.7
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.3
   },
   {
    "ticker": "JHX",
@@ -225,9 +273,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-076051.txt",
    "price_at_trade": 28.83,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.7
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.3
   },
   {
    "ticker": "JHX",
@@ -244,9 +292,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-076051.txt",
    "price_at_trade": 28.83,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.7
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -15.3
   },
   {
    "ticker": "JHX",
@@ -263,9 +311,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159152/0001628280-26-076051.txt",
    "price_at_trade": 28.24,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.0
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.6
   },
   {
    "ticker": "JHX",
@@ -282,9 +330,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594032/0001628280-26-076051.txt",
    "price_at_trade": 28.24,
-   "price_now": 24.29,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.0
+   "price_now": 24.41,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.6
   }
  ],
  "trump_trades": [],

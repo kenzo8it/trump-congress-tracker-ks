@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "NAT",
  "company": {
   "name": "NORDIC AMERICAN TANKERS Ltd",
@@ -8,8 +8,8 @@
   "industry": "Water Transportation",
   "sector": "Transport & Autos"
  },
- "price_now": 6.87,
- "price_date": "2026-12-21",
+ "price_now": 7.62,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Hansson Alexander",
    "owner_title": "Director",
    "trade_type": "BUY",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 6.98,
+   "value": 3490000.0,
+   "shares_after": 7000000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1000177/0000919574-26-008572.txt",
+   "price_at_trade": 6.87,
+   "price_now": 7.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.9
+  },
+  {
+   "ticker": "NAT",
+   "company_name": "NORDIC AMERICAN TANKERS Ltd",
+   "owner_name": "Hansson Alexander",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 6.98,
+   "value": 3490000.0,
+   "shares_after": 7000000.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2127731/0000919574-26-008572.txt",
+   "price_at_trade": 6.87,
+   "price_now": 7.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.9
+  },
+  {
+   "ticker": "NAT",
+   "company_name": "NORDIC AMERICAN TANKERS Ltd",
+   "owner_name": "Hansson Alexander",
+   "owner_title": "Director",
+   "trade_type": "BUY",
    "traded_date": "2026-12-01",
    "reported_date": "2026-12-01",
    "shares": 200000.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1000177/0000919574-26-008314.txt",
    "price_at_trade": 6.48,
-   "price_now": 6.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.0
+   "price_now": 7.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.6
   },
   {
    "ticker": "NAT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2127731/0000919574-26-008314.txt",
    "price_at_trade": 6.48,
-   "price_now": 6.87,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.0
+   "price_now": 7.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.6
   }
  ],
  "trump_trades": [],

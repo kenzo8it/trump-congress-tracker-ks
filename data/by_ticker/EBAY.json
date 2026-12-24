@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "EBAY",
  "company": {
   "name": "EBAY INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Business Services, NEC",
   "sector": "Retail & Consumer"
  },
- "price_now": 99.05,
- "price_date": "2026-12-21",
+ "price_now": 98.3,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,9 +17,108 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "eBay Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "EBAY",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2023-06-30",
+   "notified_date": "2023-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "EBAY INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 42.16,
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 133.1,
+   "days_to_disclose": 1271,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "eBay Inc. - Common Stock",
+   "asset_type": null,
+   "ticker": "EBAY",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "EBAY INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 42.3,
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 132.4,
+   "days_to_disclose": 1398,
+   "late_filing": true
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "EBAY",
+   "company_name": "EBAY INC",
+   "owner_name": "Sweetnam Jordan Douglas Bradley",
+   "owner_title": "SVP, Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 37100.0,
+   "price": 98.33,
+   "value": 3648043.0,
+   "shares_after": 96327.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000267.txt",
+   "price_at_trade": 99.05,
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "EBAY",
+   "company_name": "EBAY INC",
+   "owner_name": "Sweetnam Jordan Douglas Bradley",
+   "owner_title": "SVP, Chief Commercial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 37100.0,
+   "price": 98.33,
+   "value": 3648043.0,
+   "shares_after": 96327.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2067199/0001065088-26-000267.txt",
+   "price_at_trade": 99.05,
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.8
+  },
   {
    "ticker": "EBAY",
    "company_name": "EBAY INC",
@@ -35,9 +134,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000261.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -54,9 +153,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000261.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -73,9 +172,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000263.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -92,9 +191,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000263.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -111,9 +210,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000265.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -130,9 +229,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000263.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -149,9 +248,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000263.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -168,9 +267,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1845827/0001065088-26-000261.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -187,9 +286,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1845827/0001065088-26-000261.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -206,9 +305,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2067199/0001065088-26-000265.txt",
    "price_at_trade": 99.63,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.3
   },
   {
    "ticker": "EBAY",
@@ -225,9 +324,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000241.txt",
    "price_at_trade": 109.52,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -9.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "EBAY",
@@ -244,9 +343,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2067199/0001065088-26-000241.txt",
    "price_at_trade": 109.52,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -9.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -10.2
   },
   {
    "ticker": "EBAY",
@@ -263,9 +362,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000239.txt",
    "price_at_trade": 113.0,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.3
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.0
   },
   {
    "ticker": "EBAY",
@@ -282,9 +381,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1845827/0001065088-26-000239.txt",
    "price_at_trade": 113.0,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.3
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.0
   },
   {
    "ticker": "EBAY",
@@ -301,9 +400,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -320,9 +419,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -339,9 +438,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -358,9 +457,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -377,9 +476,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -396,9 +495,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -415,9 +514,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -434,9 +533,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -453,9 +552,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -472,9 +571,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -491,9 +590,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -510,9 +609,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -529,9 +628,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -548,9 +647,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 113.44,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -12.7
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.3
   },
   {
    "ticker": "EBAY",
@@ -567,9 +666,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -586,9 +685,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -605,9 +704,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -624,9 +723,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -643,9 +742,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -662,9 +761,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -681,9 +780,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   },
   {
    "ticker": "EBAY",
@@ -700,275 +799,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1495849/0001065088-26-000237.txt",
    "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Sweetnam Jordan Douglas Bradley",
-   "owner_title": "SVP, Chief Commercial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 35570.0,
-   "price": 117.34,
-   "value": 4173783.8,
-   "shares_after": 68023.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000233.txt",
-   "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Sweetnam Jordan Douglas Bradley",
-   "owner_title": "SVP, Chief Commercial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 35570.0,
-   "price": 117.34,
-   "value": 4173783.8,
-   "shares_after": 68023.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2067199/0001065088-26-000233.txt",
-   "price_at_trade": 117.3,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -15.6
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Sweetnam Jordan Douglas Bradley",
-   "owner_title": "SVP, Chief Commercial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 36354.0,
-   "price": 118.48,
-   "value": 4307221.92,
-   "shares_after": 54036.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000233.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 5701.0,
-   "price": 115.54,
-   "value": 658693.54,
-   "shares_after": 69551.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 7300.0,
-   "price": 116.9,
-   "value": 853370.0,
-   "shares_after": 62251.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 12988.0,
-   "price": 117.98,
-   "value": 1532324.24,
-   "shares_after": 49263.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 9921.0,
-   "price": 118.69,
-   "value": 1177523.49,
-   "shares_after": 39342.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 4800.0,
-   "price": 119.7,
-   "value": 574560.0,
-   "shares_after": 34542.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 5701.0,
-   "price": 115.54,
-   "value": 658693.54,
-   "shares_after": 69551.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 7300.0,
-   "price": 116.9,
-   "value": 853370.0,
-   "shares_after": 62251.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 12988.0,
-   "price": 117.98,
-   "value": 1532324.24,
-   "shares_after": 49263.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 9921.0,
-   "price": 118.69,
-   "value": 1177523.49,
-   "shares_after": 39342.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Rawashdeh Mazen",
-   "owner_title": "SVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 4800.0,
-   "price": 119.7,
-   "value": 574560.0,
-   "shares_after": 34542.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1754322/0001065088-26-000235.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
-  },
-  {
-   "ticker": "EBAY",
-   "company_name": "EBAY INC",
-   "owner_name": "Sweetnam Jordan Douglas Bradley",
-   "owner_title": "SVP, Chief Commercial Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 36354.0,
-   "price": 118.48,
-   "value": 4307221.92,
-   "shares_after": 54036.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2067199/0001065088-26-000233.txt",
-   "price_at_trade": 115.26,
-   "price_now": 99.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.1
+   "price_now": 98.3,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -16.2
   }
  ],
  "trump_trades": [],

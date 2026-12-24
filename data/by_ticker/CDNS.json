@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "CDNS",
  "company": {
   "name": "CADENCE DESIGN SYSTEMS INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 322.41,
- "price_date": "2026-12-21",
+ "price_now": 278.68,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,100 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Mark Tedford",
+   "state_district": "OK01",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "owner": "joint",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-11-27",
+   "notified_date": "2026-12-18",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "T000493",
+   "party": "Republican",
+   "state": "OK",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 303.91,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.3,
+   "days_to_disclose": 25,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-09-23",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 309.09,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -9.8,
+   "days_to_disclose": 90,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-09-16",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 279.9,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.4,
+   "days_to_disclose": 97,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Mark Tedford",
@@ -42,9 +136,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 279.06,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.5,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.1,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -72,9 +166,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 306.67,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.1,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -9.1,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -102,9 +196,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 376.19,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.3,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -25.9,
    "days_to_disclose": 40,
    "late_filing": false
   },
@@ -132,14 +226,193 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 376.19,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -14.3,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -25.9,
    "days_to_disclose": 40,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 352.84,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -21.0,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-12",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 358.04,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -22.2,
+   "days_to_disclose": 224,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-04-02",
+   "notified_date": "2025-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 264.94,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.2,
+   "days_to_disclose": 629,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 243.24,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 14.6,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cadence Design Systems, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CDNS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CADENCE DESIGN SYSTEMS INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 196.62,
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 41.7,
+   "days_to_disclose": 1398,
+   "late_filing": true
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "CDNS",
+   "est_shares": 4.3,
+   "avg_price": 231.28,
+   "price_now": 278.68,
+   "est_position_value": 1196,
+   "total_return_pct": 20.5,
+   "total_return_usd": 203,
+   "first_buy": "2023-02-23",
+   "last_trade": "2026-09-23"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "CDNS",
@@ -156,9 +429,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1847883/0000813672-26-000135.txt",
    "price_at_trade": 302.26,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.7
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -7.8
   },
   {
    "ticker": "CDNS",
@@ -175,9 +448,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000135.txt",
    "price_at_trade": 302.26,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.7
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -7.8
   },
   {
    "ticker": "CDNS",
@@ -194,9 +467,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -213,9 +486,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -232,9 +505,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -251,9 +524,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -270,9 +543,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -289,9 +562,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -308,9 +581,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -327,9 +600,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -346,9 +619,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -365,9 +638,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1751946/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -384,9 +657,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -403,9 +676,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -422,9 +695,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -441,9 +714,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -460,9 +733,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -479,9 +752,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -498,9 +771,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -517,9 +790,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -536,9 +809,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -555,9 +828,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000134.txt",
    "price_at_trade": 305.74,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.5
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.9
   },
   {
    "ticker": "CDNS",
@@ -574,9 +847,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -593,9 +866,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -612,9 +885,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -631,9 +904,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -650,9 +923,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -669,9 +942,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -688,9 +961,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -707,9 +980,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -726,9 +999,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -745,9 +1018,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -764,9 +1037,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -783,9 +1056,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -802,9 +1075,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -821,9 +1094,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1494211/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -840,9 +1113,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -859,9 +1132,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -878,9 +1151,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -897,9 +1170,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -916,9 +1189,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -935,9 +1208,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -954,9 +1227,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -973,9 +1246,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -992,9 +1265,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1011,9 +1284,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1030,9 +1303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1049,9 +1322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1068,9 +1341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1087,9 +1360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0001494211-26-000004.txt",
    "price_at_trade": 297.33,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.4
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "CDNS",
@@ -1106,9 +1379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1181490/0000813672-26-000133.txt",
    "price_at_trade": 294.89,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.3
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "CDNS",
@@ -1125,9 +1398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/0000813672-26-000133.txt",
    "price_at_trade": 294.89,
-   "price_now": 322.41,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.3
+   "price_now": 278.68,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.5
   }
  ],
  "trump_trades": [],

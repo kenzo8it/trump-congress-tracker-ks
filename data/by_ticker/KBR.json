@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "KBR",
  "company": {
   "name": "KBR, INC.",
@@ -8,8 +8,8 @@
   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
   "sector": "Construction & Industrials"
  },
- "price_now": 35.78,
- "price_date": "2026-12-21",
+ "price_now": 35.84,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,56 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "KBR, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "KBR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-06-22",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "KBR, INC.",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 31.82,
+   "price_now": 35.84,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.6,
+   "days_to_disclose": 183,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "KBR",
+   "est_shares": 251.4,
+   "avg_price": 31.82,
+   "price_now": 35.84,
+   "est_position_value": 9011,
+   "total_return_pct": 12.6,
+   "total_return_usd": 1011,
+   "first_buy": "2026-06-22",
+   "last_trade": "2026-06-22"
+  }
+ ],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

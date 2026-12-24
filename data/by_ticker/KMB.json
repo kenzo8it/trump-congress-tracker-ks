@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "KMB",
  "company": {
   "name": "KIMBERLY CLARK CORP",
@@ -8,8 +8,8 @@
   "industry": "Converted Paper & Paperboard Prods (No Contaners/Boxes)",
   "sector": "Other"
  },
- "price_now": 102.59,
- "price_date": "2026-12-21",
+ "price_now": 101.52,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,41 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 105.2,
-   "price_now": 102.59,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.5,
+   "price_now": 101.52,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -3.5,
    "days_to_disclose": 14,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Kimberly-Clark Corporation - Common Stock",
+   "asset_type": "ST",
+   "ticker": "KMB",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-04-24",
+   "notified_date": "2026-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "KIMBERLY CLARK CORP",
+   "sector": "Other",
+   "committee_overlap": [],
+   "price_at_trade": 94.27,
+   "price_now": 101.52,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.7,
+   "days_to_disclose": 242,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -72,14 +102,31 @@
    "sector": "Other",
    "committee_overlap": [],
    "price_at_trade": 97.89,
-   "price_now": 102.59,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.8,
+   "price_now": 101.52,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7,
    "days_to_disclose": 33,
    "late_filing": false
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "KMB",
+   "est_shares": 84.9,
+   "avg_price": 94.27,
+   "price_now": 101.52,
+   "est_position_value": 8616,
+   "total_return_pct": 7.7,
+   "total_return_usd": 615,
+   "first_buy": "2026-04-24",
+   "last_trade": "2026-04-24"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "KMB",
@@ -96,9 +143,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1685154/0001225208-26-009172.txt",
    "price_at_trade": 107.43,
-   "price_now": 102.59,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.5
+   "price_now": 101.52,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "KMB",
@@ -115,9 +162,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/55785/0001225208-26-009172.txt",
    "price_at_trade": 107.43,
-   "price_now": 102.59,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.5
+   "price_now": 101.52,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.5
   }
  ],
  "trump_trades": [],

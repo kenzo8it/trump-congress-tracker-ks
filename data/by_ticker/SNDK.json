@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "SNDK",
  "company": {
   "name": "Sandisk Corp",
@@ -8,8 +8,8 @@
   "industry": "Computer Storage Devices",
   "sector": "Technology"
  },
- "price_now": 91.85,
- "price_date": "2026-12-21",
+ "price_now": 86.34,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,134 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-11-25",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 73.61,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 17.3,
+   "days_to_disclose": 27,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-09-23",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 227.07,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -62.0,
+   "days_to_disclose": 90,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-09-15",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 191.36,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -54.9,
+   "days_to_disclose": 98,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-08-20",
+   "notified_date": "2026-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 200.08,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -56.8,
+   "days_to_disclose": 124,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Josh Gottheimer",
@@ -44,11 +172,43 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 167.49,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -45.2,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -48.5,
    "days_to_disclose": 27,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-06",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 176.25,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -51.0,
+   "days_to_disclose": 230,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -74,11 +234,43 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 82.7,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.1,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.4,
    "days_to_disclose": 25,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sandisk Corporation - Common Stock When-Issued",
+   "asset_type": "ST",
+   "ticker": "SNDK",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-01-26",
+   "notified_date": "2026-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sandisk Corp",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 58.85,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 46.7,
+   "days_to_disclose": 330,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -104,9 +296,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 47.18,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 94.7,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 83.0,
    "days_to_disclose": 35,
    "late_filing": false
   },
@@ -134,9 +326,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 24.92,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 268.6,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 246.5,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -164,9 +356,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 24.48,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 275.2,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 252.7,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -194,29 +386,31 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 24.48,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 275.2,
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 252.7,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [
   {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
+   "name": "Richard McCormick",
+   "party": "Republican",
    "chamber": "House",
-   "state": "CA",
-   "committee_overlap": [],
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
    "ticker": "SNDK",
-   "est_shares": 266.3,
-   "avg_price": 60.08,
-   "price_now": 91.85,
-   "est_position_value": 24461,
-   "total_return_pct": 52.9,
-   "total_return_usd": 8460,
-   "first_buy": "2026-01-09",
-   "last_trade": "2026-03-13"
+   "est_shares": 119.2,
+   "avg_price": 121.62,
+   "price_now": 86.34,
+   "est_position_value": 10293,
+   "total_return_pct": -29.0,
+   "total_return_usd": -4206,
+   "first_buy": "2026-01-26",
+   "last_trade": "2026-11-25"
   },
   {
    "name": "Lisa C. McClain",
@@ -227,12 +421,28 @@
    "ticker": "SNDK",
    "est_shares": 5.8,
    "avg_price": 24.48,
-   "price_now": 91.85,
-   "est_position_value": 530,
-   "total_return_pct": 275.2,
-   "total_return_usd": 389,
+   "price_now": 86.34,
+   "est_position_value": 498,
+   "total_return_pct": 252.7,
+   "total_return_usd": 357,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
+  },
+  {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "party": "Democrat",
+   "chamber": "House",
+   "state": "CA",
+   "committee_overlap": [],
+   "ticker": "SNDK",
+   "est_shares": 266.3,
+   "avg_price": 60.08,
+   "price_now": 86.34,
+   "est_position_value": 22994,
+   "total_return_pct": 43.7,
+   "total_return_usd": 6993,
+   "first_buy": "2026-01-09",
+   "last_trade": "2026-03-13"
   },
   {
    "name": "Josh Gottheimer",
@@ -245,10 +455,10 @@
    "ticker": "SNDK",
    "est_shares": 47.8,
    "avg_price": 167.49,
-   "price_now": 91.85,
-   "est_position_value": 4387,
-   "total_return_pct": -45.2,
-   "total_return_usd": -3613,
+   "price_now": 86.34,
+   "est_position_value": 4124,
+   "total_return_pct": -48.5,
+   "total_return_usd": -3876,
    "first_buy": "2026-05-07",
    "last_trade": "2026-05-07"
   }
@@ -269,9 +479,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -288,9 +498,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -307,9 +517,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -326,9 +536,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -345,9 +555,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -364,9 +574,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -383,9 +593,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -402,9 +612,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -421,9 +631,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -440,9 +650,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -459,9 +669,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -478,9 +688,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -497,9 +707,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -516,9 +726,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -535,9 +745,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   },
   {
    "ticker": "SNDK",
@@ -554,85 +764,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000063.txt",
    "price_at_trade": 85.36,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.6
-  },
-  {
-   "ticker": "SNDK",
-   "company_name": "Sandisk Corp",
-   "owner_name": "Ilkbahar Alper",
-   "owner_title": "EVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 1968.0,
-   "price": 98.01,
-   "value": 192883.68,
-   "shares_after": 332345.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000055.txt",
-   "price_at_trade": 87.71,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
-  },
-  {
-   "ticker": "SNDK",
-   "company_name": "Sandisk Corp",
-   "owner_name": "Pokorny Michael",
-   "owner_title": "VP, Chief Accounting Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 26016.0,
-   "price": 90.9904,
-   "value": 2367206.25,
-   "shares_after": 139810.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/0001242648-26-000059.txt",
-   "price_at_trade": 87.71,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
-  },
-  {
-   "ticker": "SNDK",
-   "company_name": "Sandisk Corp",
-   "owner_name": "Pokorny Michael",
-   "owner_title": "VP, Chief Accounting Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 26016.0,
-   "price": 90.9904,
-   "value": 2367206.25,
-   "shares_after": 139810.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2058338/0001242648-26-000059.txt",
-   "price_at_trade": 87.71,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
-  },
-  {
-   "ticker": "SNDK",
-   "company_name": "Sandisk Corp",
-   "owner_name": "Ilkbahar Alper",
-   "owner_title": "EVP, Chief Technology Officer",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 1968.0,
-   "price": 98.01,
-   "value": 192883.68,
-   "shares_after": 332345.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2059630/0001242648-26-000055.txt",
-   "price_at_trade": 87.71,
-   "price_now": 91.85,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
+   "price_now": 86.34,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.1
   }
  ],
  "trump_trades": [],

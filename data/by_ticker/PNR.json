@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "PNR",
  "company": {
   "name": "PENTAIR plc",
@@ -8,8 +8,8 @@
   "industry": "Special Industry Machinery (No Metalworking Machinery)",
   "sector": "Construction & Industrials"
  },
- "price_now": 65.63,
- "price_date": "2026-12-21",
+ "price_now": 65.78,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,86 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Pentair plc. Ordinary Share",
+   "asset_type": "ST",
+   "ticker": "PNR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "PENTAIR plc",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 52.57,
+   "price_now": 65.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 25.1,
+   "days_to_disclose": 1398,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Pentair plc. Ordinary Share",
+   "asset_type": "ST",
+   "ticker": "PNR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2022-03-14",
+   "notified_date": "2022-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "PENTAIR plc",
+   "sector": "Construction & Industrials",
+   "committee_overlap": [],
+   "price_at_trade": 50.59,
+   "price_now": 65.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 30.0,
+   "days_to_disclose": 1744,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "PNR",
+   "est_shares": 310.3,
+   "avg_price": 51.56,
+   "price_now": 65.78,
+   "est_position_value": 20414,
+   "total_return_pct": 27.6,
+   "total_return_usd": 4413,
+   "first_buy": "2022-03-14",
+   "last_trade": "2023-02-23"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "PNR",
@@ -35,9 +113,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1197608/0000897069-26-002011.txt",
    "price_at_trade": 70.54,
-   "price_now": 65.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.0
+   "price_now": 65.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.7
   },
   {
    "ticker": "PNR",
@@ -54,9 +132,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/77360/0000897069-26-002011.txt",
    "price_at_trade": 70.54,
-   "price_now": 65.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.0
+   "price_now": 65.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.7
   }
  ],
  "trump_trades": [],

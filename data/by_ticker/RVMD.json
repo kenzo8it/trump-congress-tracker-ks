@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "RVMD",
  "company": {
   "name": "Revolution Medicines, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Biological Products, (No Diagnostic Substances)",
   "sector": "Healthcare"
  },
- "price_now": 174.1,
- "price_date": "2026-12-21",
+ "price_now": 175.41,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,9 +17,95 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Revolution Medicines, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "RVMD",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-10-30",
+   "notified_date": "2026-10-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Revolution Medicines, Inc.",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 191.31,
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -8.3,
+   "days_to_disclose": 53,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "RVMD",
+   "est_shares": 41.8,
+   "avg_price": 191.31,
+   "price_now": 175.41,
+   "est_position_value": 7336,
+   "total_return_pct": -8.3,
+   "total_return_usd": -665,
+   "first_buy": "2026-10-30",
+   "last_trade": "2026-10-30"
+  }
+ ],
  "insider_trades": [
+  {
+   "ticker": "RVMD",
+   "company_name": "Revolution Medicines, Inc.",
+   "owner_name": "Sandler Alan B.",
+   "owner_title": "Chief Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2896.0,
+   "price": 179.92,
+   "value": 521048.32,
+   "shares_after": 43699.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-507066.txt",
+   "price_at_trade": 175.43,
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.0
+  },
+  {
+   "ticker": "RVMD",
+   "company_name": "Revolution Medicines, Inc.",
+   "owner_name": "Sandler Alan B.",
+   "owner_title": "Chief Development Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2896.0,
+   "price": 179.92,
+   "value": 521048.32,
+   "shares_after": 43699.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835966/0001193125-26-507066.txt",
+   "price_at_trade": 175.43,
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.0
+  },
   {
    "ticker": "RVMD",
    "company_name": "Revolution Medicines, Inc.",
@@ -35,9 +121,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1246842/0001193125-26-503516.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -54,9 +140,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1294192/0001193125-26-503514.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -73,9 +159,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1462808/0001193125-26-503511.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -92,9 +178,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503511.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -111,9 +197,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503512.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -130,9 +216,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503513.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -149,9 +235,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503514.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -168,9 +254,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503515.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -187,9 +273,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503516.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -206,9 +292,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-503517.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -225,9 +311,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1800668/0001193125-26-503517.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -244,9 +330,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1835966/0001193125-26-503515.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -263,9 +349,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1969082/0001193125-26-503513.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -282,9 +368,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2124509/0001193125-26-503512.txt",
    "price_at_trade": 175.5,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "RVMD",
@@ -301,9 +387,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -320,9 +406,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -339,9 +425,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -358,9 +444,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -377,9 +463,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -396,9 +482,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1758247/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -415,9 +501,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1758247/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -434,9 +520,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1758247/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -453,9 +539,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1758247/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -472,9 +558,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1758247/0001193125-26-499700.txt",
    "price_at_trade": 177.53,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.9
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -1.2
   },
   {
    "ticker": "RVMD",
@@ -491,9 +577,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1462808/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -510,9 +596,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1462808/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -529,9 +615,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1462808/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -548,9 +634,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1462808/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -567,9 +653,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -586,9 +672,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -605,9 +691,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   },
   {
    "ticker": "RVMD",
@@ -624,9 +710,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1628171/0001193125-26-496298.txt",
    "price_at_trade": 181.04,
-   "price_now": 174.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.8
+   "price_now": 175.41,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.1
   }
  ],
  "trump_trades": [],

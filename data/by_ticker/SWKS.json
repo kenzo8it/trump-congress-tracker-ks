@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "SWKS",
  "company": {
   "name": "SKYWORKS SOLUTIONS, INC.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 79.3,
- "price_date": "2026-12-21",
+ "price_now": 78.12,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Skyworks Solutions, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "SWKS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-07-22",
+   "notified_date": "2026-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "SKYWORKS SOLUTIONS, INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 63.16,
+   "price_now": 78.12,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 23.7,
+   "days_to_disclose": 153,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +74,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 61.04,
-   "price_now": 79.3,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 29.9,
+   "price_now": 78.12,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 28.0,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -72,14 +104,32 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 58.94,
-   "price_now": 79.3,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 34.5,
+   "price_now": 78.12,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 32.5,
    "days_to_disclose": 35,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "SWKS",
+   "est_shares": 126.7,
+   "avg_price": 63.16,
+   "price_now": 78.12,
+   "est_position_value": 9895,
+   "total_return_pct": 23.7,
+   "total_return_usd": 1895,
+   "first_buy": "2026-07-22",
+   "last_trade": "2026-07-22"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -89,10 +139,10 @@
    "ticker": "SWKS",
    "est_shares": 4.7,
    "avg_price": 58.94,
-   "price_now": 79.3,
-   "est_position_value": 370,
-   "total_return_pct": 34.5,
-   "total_return_usd": 95,
+   "price_now": 78.12,
+   "est_position_value": 365,
+   "total_return_pct": 32.5,
+   "total_return_usd": 90,
    "first_buy": "2026-01-09",
    "last_trade": "2026-02-10"
   }

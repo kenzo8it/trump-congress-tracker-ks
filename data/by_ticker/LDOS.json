@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "LDOS",
  "company": {
   "name": "Leidos Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Integrated Systems Design",
   "sector": "Technology"
  },
- "price_now": 139.31,
- "price_date": "2026-12-21",
+ "price_now": 139.44,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,60 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Leidos Holdings, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "LDOS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-07-14",
+   "notified_date": "2025-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Leidos Holdings, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 160.93,
+   "price_now": 139.44,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -13.4,
+   "days_to_disclose": 526,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "LDOS",
+   "est_shares": 49.7,
+   "avg_price": 160.93,
+   "price_now": 139.44,
+   "est_position_value": 6932,
+   "total_return_pct": -13.4,
+   "total_return_usd": -1068,
+   "first_buy": "2025-07-14",
+   "last_trade": "2025-07-14"
+  }
+ ],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "VYLR",
  "company": {
   "name": "Vylor Inc.",
@@ -8,8 +8,8 @@
   "industry": "Agricultural Production-Crops",
   "sector": "Agriculture & Food"
  },
- "price_now": 68.18,
- "price_date": "2026-12-21",
+ "price_now": 66.95,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,38 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Vylor Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "VYLR",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-11-25",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Vylor Inc.",
+   "sector": "Agriculture & Food",
+   "committee_overlap": [],
+   "price_at_trade": 69.34,
+   "price_now": 66.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.4,
+   "days_to_disclose": 27,
+   "late_filing": false
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +66,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1555586/0001225208-26-009592.txt",
    "price_at_trade": 68.94,
-   "price_now": 68.18,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 66.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.9
   },
   {
    "ticker": "VYLR",
@@ -54,9 +85,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2128626/0001225208-26-009592.txt",
    "price_at_trade": 68.94,
-   "price_now": 68.18,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.1
+   "price_now": 66.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.9
   }
  ],
  "trump_trades": [],

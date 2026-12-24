@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "STX",
  "company": {
   "name": "Seagate Technology Holdings plc",
@@ -8,8 +8,8 @@
   "industry": "Computer Storage Devices",
   "sector": "Technology"
  },
- "price_now": 611.68,
- "price_date": "2026-12-21",
+ "price_now": 606.11,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,98 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Mark Tedford",
+   "state_district": "OK01",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "owner": "self",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-12-15",
+   "notified_date": "2026-12-18",
+   "size_lower": 15001,
+   "size_upper": 50000,
+   "size_mid": 32500.5,
+   "bioguide": "T000493",
+   "party": "Republican",
+   "state": "OK",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 510.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 18.8,
+   "days_to_disclose": 7,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Mark Tedford",
+   "state_district": "OK01",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "owner": "self",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-11-30",
+   "notified_date": "2026-12-18",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "T000493",
+   "party": "Republican",
+   "state": "OK",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [],
+   "price_at_trade": 562.86,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.7,
+   "days_to_disclose": 22,
+   "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-12",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 544.44,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 11.3,
+   "days_to_disclose": 40,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Mark Tedford",
@@ -41,10 +133,10 @@
    "company_name": "Seagate Technology Holdings plc",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 501.62,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.9,
+   "price_at_trade": 500.97,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 21.0,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -71,12 +163,44 @@
    "company_name": "Seagate Technology Holdings plc",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 630.49,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.0,
+   "price_at_trade": 629.68,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -3.7,
    "days_to_disclose": 5,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-10-20",
+   "notified_date": "2026-10-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 674.26,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -10.1,
+   "days_to_disclose": 63,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -101,12 +225,44 @@
    "company_name": "Seagate Technology Holdings plc",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 922.34,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -33.7,
+   "price_at_trade": 921.15,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -34.2,
    "days_to_disclose": 12,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-09-16",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 781.54,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -22.4,
+   "days_to_disclose": 97,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -131,12 +287,172 @@
    "company_name": "Seagate Technology Holdings plc",
    "sector": "Technology",
    "committee_overlap": [],
-   "price_at_trade": 771.19,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -20.7,
+   "price_at_trade": 770.2,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -21.3,
    "days_to_disclose": 10,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 802.51,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -24.5,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-06",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 784.22,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -22.7,
+   "days_to_disclose": 230,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-04-28",
+   "notified_date": "2026-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 577.41,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0,
+   "days_to_disclose": 238,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-04-24",
+   "notified_date": "2026-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 584.61,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7,
+   "days_to_disclose": 242,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Seagate Technology Holdings PLC - Ordinary Shares",
+   "asset_type": "ST",
+   "ticker": "STX",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-23",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Seagate Technology Holdings plc",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 402.19,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 50.7,
+   "days_to_disclose": 274,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -163,10 +479,10 @@
    "committee_overlap": [
     "House Committee on Homeland Security"
    ],
-   "price_at_trade": 290.29,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 110.7,
+   "price_at_trade": 289.91,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 109.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -195,16 +511,73 @@
    "committee_overlap": [
     "House Committee on Homeland Security"
    ],
-   "price_at_trade": 261.02,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 134.3,
+   "price_at_trade": 260.68,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 132.5,
    "days_to_disclose": 28,
    "late_filing": false
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "STX",
+   "est_shares": 84.5,
+   "avg_price": 597.51,
+   "price_now": 606.11,
+   "est_position_value": 51194,
+   "total_return_pct": 1.4,
+   "total_return_usd": 726,
+   "first_buy": "2026-03-23",
+   "last_trade": "2026-11-12"
+  }
+ ],
  "insider_trades": [
+  {
+   "ticker": "STX",
+   "company_name": "Seagate Technology Holdings plc",
+   "owner_name": "Morris John Christopher",
+   "owner_title": "EVP & CTO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 3687.0,
+   "price": 610.04,
+   "value": 2249217.48,
+   "shares_after": 17263.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000358.txt",
+   "price_at_trade": 610.89,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.8
+  },
+  {
+   "ticker": "STX",
+   "company_name": "Seagate Technology Holdings plc",
+   "owner_name": "Morris John Christopher",
+   "owner_title": "EVP & CTO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 3687.0,
+   "price": 610.04,
+   "value": 2249217.48,
+   "shares_after": 17263.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1988271/0001137789-26-000358.txt",
+   "price_at_trade": 610.89,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.8
+  },
   {
    "ticker": "STX",
    "company_name": "Seagate Technology Holdings plc",
@@ -219,10 +592,10 @@
    "shares_after": 333495.25,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000352.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -238,10 +611,10 @@
    "shares_after": 72821.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000353.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -257,10 +630,10 @@
    "shares_after": 20035.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000356.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -276,10 +649,10 @@
    "shares_after": 333495.25,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000352.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -295,10 +668,10 @@
    "shares_after": 72821.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1764650/0001137789-26-000353.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -314,10 +687,10 @@
    "shares_after": 20035.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1988271/0001137789-26-000356.txt",
-   "price_at_trade": 525.71,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.4
+   "price_at_trade": 525.03,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.4
   },
   {
    "ticker": "STX",
@@ -333,10 +706,10 @@
    "shares_after": 331958.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000342.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -352,10 +725,10 @@
    "shares_after": 19562.5,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000343.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -371,10 +744,10 @@
    "shares_after": 72036.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000344.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -390,10 +763,10 @@
    "shares_after": 331958.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000342.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -409,10 +782,10 @@
    "shares_after": 72036.0,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1764650/0001137789-26-000344.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -428,10 +801,10 @@
    "shares_after": 19562.5,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1988271/0001137789-26-000343.txt",
-   "price_at_trade": 504.57,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.2
+   "price_at_trade": 503.92,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 20.3
   },
   {
    "ticker": "STX",
@@ -447,10 +820,10 @@
    "shares_after": 799.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000336.txt",
-   "price_at_trade": 577.38,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.9
+   "price_at_trade": 576.63,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.1
   },
   {
    "ticker": "STX",
@@ -466,10 +839,10 @@
    "shares_after": 799.0,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1773423/0001137789-26-000336.txt",
-   "price_at_trade": 577.38,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.9
+   "price_at_trade": 576.63,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.1
   },
   {
    "ticker": "STX",
@@ -485,10 +858,10 @@
    "shares_after": 360256.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -504,10 +877,10 @@
    "shares_after": 359016.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -523,10 +896,10 @@
    "shares_after": 357616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -542,10 +915,10 @@
    "shares_after": 357016.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -561,10 +934,10 @@
    "shares_after": 356104.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -580,10 +953,10 @@
    "shares_after": 354976.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -599,10 +972,10 @@
    "shares_after": 354023.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -618,10 +991,10 @@
    "shares_after": 353176.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -637,10 +1010,10 @@
    "shares_after": 352336.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -656,10 +1029,10 @@
    "shares_after": 351696.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -675,10 +1048,10 @@
    "shares_after": 350338.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -694,10 +1067,10 @@
    "shares_after": 349136.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -713,10 +1086,10 @@
    "shares_after": 347616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -732,10 +1105,10 @@
    "shares_after": 346896.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -751,10 +1124,10 @@
    "shares_after": 346616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -770,10 +1143,10 @@
    "shares_after": 346176.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -789,10 +1162,10 @@
    "shares_after": 345115.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -808,10 +1181,10 @@
    "shares_after": 343816.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -827,10 +1200,10 @@
    "shares_after": 343616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -846,10 +1219,10 @@
    "shares_after": 343456.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -865,10 +1238,10 @@
    "shares_after": 343252.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -884,10 +1257,10 @@
    "shares_after": 342816.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -903,10 +1276,10 @@
    "shares_after": 342178.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -922,10 +1295,10 @@
    "shares_after": 341459.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -941,10 +1314,10 @@
    "shares_after": 340177.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -960,10 +1333,10 @@
    "shares_after": 339097.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -979,10 +1352,10 @@
    "shares_after": 338587.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -998,10 +1371,10 @@
    "shares_after": 337657.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1017,10 +1390,10 @@
    "shares_after": 336416.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1036,10 +1409,10 @@
    "shares_after": 335225.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1055,10 +1428,10 @@
    "shares_after": 333337.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1074,10 +1447,10 @@
    "shares_after": 330856.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1093,10 +1466,10 @@
    "shares_after": 360256.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1112,10 +1485,10 @@
    "shares_after": 359016.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1131,10 +1504,10 @@
    "shares_after": 357616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1150,10 +1523,10 @@
    "shares_after": 357016.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1169,10 +1542,10 @@
    "shares_after": 356104.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1188,10 +1561,10 @@
    "shares_after": 354976.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1207,10 +1580,10 @@
    "shares_after": 354023.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1226,10 +1599,10 @@
    "shares_after": 353176.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1245,10 +1618,10 @@
    "shares_after": 352336.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1264,10 +1637,10 @@
    "shares_after": 351696.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1283,10 +1656,10 @@
    "shares_after": 350338.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1302,10 +1675,10 @@
    "shares_after": 349136.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1321,10 +1694,10 @@
    "shares_after": 347616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1340,10 +1713,10 @@
    "shares_after": 346896.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1359,10 +1732,10 @@
    "shares_after": 346616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1378,10 +1751,10 @@
    "shares_after": 346176.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1397,10 +1770,10 @@
    "shares_after": 345115.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1416,10 +1789,10 @@
    "shares_after": 343816.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1435,10 +1808,10 @@
    "shares_after": 343616.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1454,10 +1827,10 @@
    "shares_after": 343456.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1473,10 +1846,10 @@
    "shares_after": 343252.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1492,10 +1865,10 @@
    "shares_after": 342816.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1511,10 +1884,10 @@
    "shares_after": 342178.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1530,10 +1903,10 @@
    "shares_after": 341459.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1549,10 +1922,10 @@
    "shares_after": 340177.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1568,10 +1941,10 @@
    "shares_after": 339097.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1587,10 +1960,10 @@
    "shares_after": 338587.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000334.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1606,10 +1979,10 @@
    "shares_after": 337657.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1625,10 +1998,10 @@
    "shares_after": 336416.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1644,10 +2017,10 @@
    "shares_after": 335225.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1663,10 +2036,10 @@
    "shares_after": 333337.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "STX",
@@ -1682,200 +2055,10 @@
    "shares_after": 330856.25,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000335.txt",
-   "price_at_trade": 593.65,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.0
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Romano Gianluca",
-   "owner_title": "EVP & CFO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 670.75,
-   "price": 551.01,
-   "value": 369589.96,
-   "shares_after": 71344.75,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000325.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Morris John Christopher",
-   "owner_title": "EVP & CTO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 218.25,
-   "price": 551.0108,
-   "value": 120258.11,
-   "shares_after": 19250.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000326.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Lee James CI",
-   "owner_title": "EVP & CLO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 165.75,
-   "price": 550.9928,
-   "value": 91327.06,
-   "shares_after": 1249.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000328.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "MOSLEY WILLIAM D",
-   "owner_title": "Director, CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 853.0,
-   "price": 551.01,
-   "value": 470011.53,
-   "shares_after": 346856.25,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000330.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "MOSLEY WILLIAM D",
-   "owner_title": "Director, CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 853.0,
-   "price": 551.01,
-   "value": 470011.53,
-   "shares_after": 346856.25,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1388390/0001137789-26-000330.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Romano Gianluca",
-   "owner_title": "EVP & CFO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 670.75,
-   "price": 551.01,
-   "value": 369589.96,
-   "shares_after": 71344.75,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1764650/0001137789-26-000325.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Lee James CI",
-   "owner_title": "EVP & CLO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 165.75,
-   "price": 550.9928,
-   "value": 91327.06,
-   "shares_after": 1249.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1773423/0001137789-26-000328.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Morris John Christopher",
-   "owner_title": "EVP & CTO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 218.25,
-   "price": 551.0108,
-   "value": 120258.11,
-   "shares_after": 19250.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1988271/0001137789-26-000326.txt",
-   "price_at_trade": 520.1,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.6
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Morris John Christopher",
-   "owner_title": "EVP & CTO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 2820.0,
-   "price": 506.09,
-   "value": 1427173.8,
-   "shares_after": 19027.25,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/0001137789-26-000326.txt",
-   "price_at_trade": 457.01,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 33.8
-  },
-  {
-   "ticker": "STX",
-   "company_name": "Seagate Technology Holdings plc",
-   "owner_name": "Morris John Christopher",
-   "owner_title": "EVP & CTO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 2820.0,
-   "price": 506.09,
-   "value": 1427173.8,
-   "shares_after": 19027.25,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1988271/0001137789-26-000326.txt",
-   "price_at_trade": 457.01,
-   "price_now": 611.68,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 33.8
+   "price_at_trade": 592.88,
+   "price_now": 606.11,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   }
  ],
  "trump_trades": [],

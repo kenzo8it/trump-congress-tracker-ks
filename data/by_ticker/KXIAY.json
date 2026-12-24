@@ -1,0 +1,74 @@
+{
+ "updated": "2026-12-24T02:57+00:00",
+ "ticker": "KXIAY",
+ "company": {
+  "name": "Kioxia Holdings Corporation/ADR",
+  "cik": 2053383,
+  "sic": null,
+  "industry": "",
+  "sector": null
+ },
+ "price_now": 5.86,
+ "price_date": "2026-12-23",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "KIOXIA HLDGS CORP U/ADR",
+   "asset_type": "ST",
+   "ticker": "KXIAY",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-06-09",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Kioxia Holdings Corporation/ADR",
+   "sector": null,
+   "committee_overlap": [],
+   "price_at_trade": 15.23,
+   "price_now": 5.86,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -61.5,
+   "days_to_disclose": 196,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "KXIAY",
+   "est_shares": 525.3,
+   "avg_price": 15.23,
+   "price_now": 5.86,
+   "est_position_value": 3078,
+   "total_return_pct": -61.5,
+   "total_return_usd": -4922,
+   "first_buy": "2026-06-09",
+   "last_trade": "2026-06-09"
+  }
+ ],
+ "insider_trades": [],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

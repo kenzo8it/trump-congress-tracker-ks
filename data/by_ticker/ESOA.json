@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-24T02:57+00:00",
+ "ticker": "ESOA",
+ "company": {
+  "name": "Energy Services of America CORP",
+  "cik": 1357971,
+  "sic": 1623,
+  "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
+  "sector": "Construction & Industrials"
+ },
+ "price_now": 9.01,
+ "price_date": "2026-12-23",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "ESOA",
+   "company_name": "Energy Services of America CORP",
+   "owner_name": "Farrell Patrick J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 3475.0,
+   "price": 8.17,
+   "value": 28390.75,
+   "shares_after": 15934.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1357971/0001104659-26-139953.txt",
+   "price_at_trade": 8.11,
+   "price_now": 9.01,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 11.1
+  },
+  {
+   "ticker": "ESOA",
+   "company_name": "Energy Services of America CORP",
+   "owner_name": "Farrell Patrick J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 3475.0,
+   "price": 8.17,
+   "value": 28390.75,
+   "shares_after": 15934.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1926445/0001104659-26-139953.txt",
+   "price_at_trade": 8.11,
+   "price_now": 9.01,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 11.1
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}

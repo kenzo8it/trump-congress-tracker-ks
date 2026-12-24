@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "CMS",
  "company": {
   "name": "CMS ENERGY CORP",
@@ -8,8 +8,8 @@
   "industry": "Electric & Other Services Combined",
   "sector": "Energy & Utilities"
  },
- "price_now": 69.1,
- "price_date": "2026-12-21",
+ "price_now": 70.17,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "CMS Energy Corporation Common Stock",
+   "asset_type": "ST",
+   "ticker": "CMS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-12",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CMS ENERGY CORP",
+   "sector": "Energy & Utilities",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 69.22,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.4,
+   "days_to_disclose": 40,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +74,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 67.87,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.4,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -74,9 +106,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 68.43,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.0,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -106,9 +138,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 68.26,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.2,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.8,
    "days_to_disclose": 37,
    "late_filing": false
   },
@@ -138,9 +170,9 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 68.35,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.1,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.7,
    "days_to_disclose": 240,
    "late_filing": true
   },
@@ -170,14 +202,32 @@
     "House Committee on Foreign Affairs"
    ],
    "price_at_trade": 71.65,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.6,
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -2.1,
    "days_to_disclose": 28,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "CMS",
+   "est_shares": 115.6,
+   "avg_price": 69.22,
+   "price_now": 70.17,
+   "est_position_value": 8110,
+   "total_return_pct": 1.4,
+   "total_return_usd": 110,
+   "first_buy": "2026-11-12",
+   "last_trade": "2026-11-12"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -187,10 +237,10 @@
    "ticker": "CMS",
    "est_shares": 117.9,
    "avg_price": 67.87,
-   "price_now": 69.1,
-   "est_position_value": 8145,
-   "total_return_pct": 1.8,
-   "total_return_usd": 145,
+   "price_now": 70.17,
+   "est_position_value": 8272,
+   "total_return_pct": 3.4,
+   "total_return_usd": 271,
    "first_buy": "2026-10-20",
    "last_trade": "2026-10-20"
   }
@@ -211,9 +261,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1910076/0001910076-26-000010.txt",
    "price_at_trade": 70.3,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.7
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "CMS",
@@ -230,9 +280,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/811156/0001910076-26-000010.txt",
    "price_at_trade": 70.3,
-   "price_now": 69.1,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -1.7
+   "price_now": 70.17,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.2
   }
  ],
  "trump_trades": [],

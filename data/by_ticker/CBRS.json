@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "CBRS",
  "company": {
   "name": "Cerebras Systems Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 141.38,
- "price_date": "2026-12-21",
+ "price_now": 127.89,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,60 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Cerebras Systems Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "CBRS",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-07-07",
+   "notified_date": "2026-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Cerebras Systems Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 176.61,
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -27.6,
+   "days_to_disclose": 168,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "CBRS",
+   "est_shares": 45.3,
+   "avg_price": 176.61,
+   "price_now": 127.89,
+   "est_position_value": 5793,
+   "total_return_pct": -27.6,
+   "total_return_usd": -2207,
+   "first_buy": "2026-07-07",
+   "last_trade": "2026-07-07"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "CBRS",
@@ -35,9 +87,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -54,9 +106,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -73,9 +125,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -92,9 +144,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -111,9 +163,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -130,9 +182,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -149,9 +201,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -168,9 +220,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -187,9 +239,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -206,9 +258,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -225,9 +277,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -244,9 +296,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -263,9 +315,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -282,9 +334,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -301,9 +353,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -320,9 +372,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -339,9 +391,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -358,9 +410,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -377,9 +429,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -396,9 +448,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -415,9 +467,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -434,9 +486,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -453,9 +505,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -472,9 +524,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -491,9 +543,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -510,9 +562,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -529,9 +581,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -548,9 +600,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-499480.txt",
    "price_at_trade": 102.03,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.6
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.3
   },
   {
    "ticker": "CBRS",
@@ -567,9 +619,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -586,9 +638,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -605,9 +657,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -624,9 +676,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -643,9 +695,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -662,9 +714,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -681,9 +733,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -700,9 +752,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -719,9 +771,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -738,9 +790,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -757,9 +809,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -776,9 +828,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -795,9 +847,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -814,9 +866,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -833,9 +885,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -852,9 +904,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -871,9 +923,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -890,9 +942,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -909,9 +961,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -928,9 +980,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -947,9 +999,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -966,9 +1018,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -985,9 +1037,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1004,9 +1056,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1023,9 +1075,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1042,9 +1094,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1061,9 +1113,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1080,9 +1132,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1099,9 +1151,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1118,9 +1170,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1137,9 +1189,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1156,9 +1208,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1175,9 +1227,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1194,9 +1246,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1213,9 +1265,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1232,9 +1284,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1251,9 +1303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1270,9 +1322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1289,9 +1341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1308,9 +1360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1327,9 +1379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1346,9 +1398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1365,9 +1417,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1384,9 +1436,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1403,9 +1455,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1422,9 +1474,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1441,9 +1493,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1460,9 +1512,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1479,9 +1531,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1498,9 +1550,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1517,9 +1569,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1536,9 +1588,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1555,9 +1607,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1574,9 +1626,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1593,9 +1645,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1612,9 +1664,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-486987.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1631,9 +1683,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1650,9 +1702,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1669,9 +1721,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1688,9 +1740,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2132472/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1707,9 +1759,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2132472/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1726,9 +1778,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2132472/0001628280-26-076865.txt",
    "price_at_trade": 116.77,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.1
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.5
   },
   {
    "ticker": "CBRS",
@@ -1745,9 +1797,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1764,9 +1816,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1783,9 +1835,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1802,9 +1854,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1821,9 +1873,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1840,9 +1892,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1859,9 +1911,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1878,9 +1930,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1897,9 +1949,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1916,9 +1968,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1935,9 +1987,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1954,9 +2006,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1973,9 +2025,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -1992,9 +2044,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1832895/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2011,9 +2063,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2030,9 +2082,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2049,9 +2101,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2068,9 +2120,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2087,9 +2139,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2106,9 +2158,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2125,9 +2177,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2144,9 +2196,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2163,9 +2215,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2182,9 +2234,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2201,9 +2253,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2220,9 +2272,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2239,9 +2291,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   },
   {
    "ticker": "CBRS",
@@ -2258,9 +2310,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2021728/0001193125-26-484029.txt",
    "price_at_trade": 94.24,
-   "price_now": 141.38,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 50.0
+   "price_now": 127.89,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 35.7
   }
  ],
  "trump_trades": [],

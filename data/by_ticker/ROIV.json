@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ROIV",
  "company": {
   "name": "Roivant Sciences Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 42.0,
- "price_date": "2026-12-21",
+ "price_now": 42.29,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Roivant Sciences Ltd. - Common Shares",
+   "asset_type": "ST",
+   "ticker": "ROIV",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-12",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Roivant Sciences Ltd.",
+   "sector": "Healthcare",
+   "committee_overlap": [],
+   "price_at_trade": 39.99,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 5.8,
+   "days_to_disclose": 40,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Lisa C. McClain",
@@ -42,9 +72,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 19.99,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 110.1,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 111.6,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +102,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 19.58,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 114.5,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 116.0,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -102,14 +132,30 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 19.58,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 114.5,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 116.0,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "ROIV",
+   "est_shares": 200.1,
+   "avg_price": 39.99,
+   "price_now": 42.29,
+   "est_position_value": 8461,
+   "total_return_pct": 5.8,
+   "total_return_usd": 460,
+   "first_buy": "2026-11-12",
+   "last_trade": "2026-11-12"
+  },
   {
    "name": "Lisa C. McClain",
    "party": "Republican",
@@ -119,10 +165,10 @@
    "ticker": "ROIV",
    "est_shares": 8.4,
    "avg_price": 19.58,
-   "price_now": 42.0,
-   "est_position_value": 352,
-   "total_return_pct": 114.5,
-   "total_return_usd": 188,
+   "price_now": 42.29,
+   "est_position_value": 354,
+   "total_return_pct": 116.0,
+   "total_return_usd": 190,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   }
@@ -131,6 +177,120 @@
   {
    "ticker": "ROIV",
    "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "MANCHESTER KEITH S",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1244828/0001193125-26-507044.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "QVT Financial LP",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1290162/0001193125-26-506949.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "QVT Financial LP",
+   "owner_title": null,
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-506949.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "Gold Daniel Allen",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-506985.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "MANCHESTER KEITH S",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001193125-26-507044.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
+   "owner_name": "Gold Daniel Allen",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000000.0,
+   "price": 41.68,
+   "value": 41680000.0,
+   "shares_after": 12467960.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1832142/0001193125-26-506985.txt",
+   "price_at_trade": 41.68,
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.5
+  },
+  {
+   "ticker": "ROIV",
+   "company_name": "Roivant Sciences Ltd.",
    "owner_name": "Torti Frank",
    "owner_title": "President and Vant Chair",
    "trade_type": "SELL",
@@ -143,9 +303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001635088-26-000161.txt",
    "price_at_trade": 46.67,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -10.0
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "ROIV",
@@ -162,9 +322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001635088-26-000161.txt",
    "price_at_trade": 46.67,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -10.0
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "ROIV",
@@ -181,9 +341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1647805/0001635088-26-000161.txt",
    "price_at_trade": 46.67,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -10.0
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "ROIV",
@@ -200,9 +360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1647805/0001635088-26-000161.txt",
    "price_at_trade": 46.67,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -10.0
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -9.4
   },
   {
    "ticker": "ROIV",
@@ -219,9 +379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001635088-26-000161.txt",
    "price_at_trade": 45.19,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.1
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "ROIV",
@@ -238,9 +398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1647805/0001635088-26-000161.txt",
    "price_at_trade": 45.19,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.1
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.4
   },
   {
    "ticker": "ROIV",
@@ -257,9 +417,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1635088/0001635088-26-000159.txt",
    "price_at_trade": 42.34,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "ROIV",
@@ -276,9 +436,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1647805/0001635088-26-000159.txt",
    "price_at_trade": 42.34,
-   "price_now": 42.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 42.29,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   }
  ],
  "trump_trades": [],

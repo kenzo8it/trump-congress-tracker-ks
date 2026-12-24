@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "OKTA",
  "company": {
   "name": "Okta, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 224.23,
- "price_date": "2026-12-21",
+ "price_now": 225.95,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,43 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 191.46,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.1,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 18.0,
    "days_to_disclose": 25,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Okta, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "OKTA",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-10-30",
+   "notified_date": "2026-10-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Okta, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 208.24,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 8.5,
+   "days_to_disclose": 53,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -72,14 +104,46 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 206.64,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.5,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.3,
    "days_to_disclose": 13,
    "late_filing": false
   },
   {
    "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Okta, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "OKTA",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-09-04",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Okta, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 170.6,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.4,
+   "days_to_disclose": 109,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
    "politician_name": "Maria Elvira Salazar",
    "state_district": "FL27",
    "reported_date": "2026-10-07",
@@ -102,9 +166,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 170.6,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 31.4,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.4,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -132,14 +196,96 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 170.6,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 31.4,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.4,
    "days_to_disclose": 33,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Okta, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "OKTA",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-07-25",
+   "notified_date": "2025-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Okta, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 101.1,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 123.5,
+   "days_to_disclose": 515,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Okta, Inc. - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "OKTA",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-07-31",
+   "notified_date": "2024-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Okta, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 93.94,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 140.5,
+   "days_to_disclose": 874,
+   "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "OKTA",
+   "est_shares": 14.5,
+   "avg_price": 161.86,
+   "price_now": 225.95,
+   "est_position_value": 3278,
+   "total_return_pct": 39.6,
+   "total_return_usd": 930,
+   "first_buy": "2024-07-31",
+   "last_trade": "2026-10-30"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -149,10 +295,10 @@
    "ticker": "OKTA",
    "est_shares": 41.8,
    "avg_price": 191.46,
-   "price_now": 224.23,
-   "est_position_value": 9370,
-   "total_return_pct": 17.1,
-   "total_return_usd": 1369,
+   "price_now": 225.95,
+   "est_position_value": 9442,
+   "total_return_pct": 18.0,
+   "total_return_usd": 1441,
    "first_buy": "2026-11-20",
    "last_trade": "2026-11-20"
   },
@@ -165,10 +311,10 @@
    "ticker": "OKTA",
    "est_shares": 55.1,
    "avg_price": 170.6,
-   "price_now": 224.23,
-   "est_position_value": 12350,
-   "total_return_pct": 31.4,
-   "total_return_usd": 2954,
+   "price_now": 225.95,
+   "est_position_value": 12444,
+   "total_return_pct": 32.4,
+   "total_return_usd": 3048,
    "first_buy": "2026-09-04",
    "last_trade": "2026-09-24"
   }
@@ -177,6 +323,538 @@
   {
    "ticker": "OKTA",
    "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 134.0,
+   "price": 227.8,
+   "value": 30525.2,
+   "shares_after": 20267.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 224.23,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 134.0,
+   "price": 227.8,
+   "value": 30525.2,
+   "shares_after": 20267.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 224.23,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.8
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 3788.0,
+   "price": 217.8748,
+   "value": 825309.74,
+   "shares_after": 2358.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 600.0,
+   "price": 222.7733,
+   "value": 133663.98,
+   "shares_after": 1758.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 958.0,
+   "price": 223.7541,
+   "value": 214356.43,
+   "shares_after": 800.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 500.0,
+   "price": 224.538,
+   "value": 112269.0,
+   "shares_after": 300.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 300.0,
+   "price": 226.6267,
+   "value": 67988.01,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 218.05,
+   "value": 21805.0,
+   "shares_after": 26698.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 220.74,
+   "value": 22074.0,
+   "shares_after": 26598.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000.0,
+   "price": 222.63,
+   "value": 222630.0,
+   "shares_after": 25598.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2797.0,
+   "price": 223.6,
+   "value": 625409.2,
+   "shares_after": 22801.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1500.0,
+   "price": 224.42,
+   "value": 336630.0,
+   "shares_after": 21301.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 600.0,
+   "price": 226.32,
+   "value": 135792.0,
+   "shares_after": 20701.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 200.0,
+   "price": 227.27,
+   "value": 45454.0,
+   "shares_after": 20501.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 228.05,
+   "value": 22805.0,
+   "shares_after": 20401.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 3788.0,
+   "price": 217.8748,
+   "value": 825309.74,
+   "shares_after": 2358.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 600.0,
+   "price": 222.7733,
+   "value": 133663.98,
+   "shares_after": 1758.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 958.0,
+   "price": 223.7541,
+   "value": 214356.43,
+   "shares_after": 800.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 500.0,
+   "price": 224.538,
+   "value": 112269.0,
+   "shares_after": 300.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Addison Jonathan James",
+   "owner_title": "Chief Revenue Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 300.0,
+   "price": 226.6267,
+   "value": 67988.01,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000010.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 218.05,
+   "value": 21805.0,
+   "shares_after": 26698.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 220.74,
+   "value": 22074.0,
+   "shares_after": 26598.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1000.0,
+   "price": 222.63,
+   "value": 222630.0,
+   "shares_after": 25598.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2797.0,
+   "price": 223.6,
+   "value": 625409.2,
+   "shares_after": 22801.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 1500.0,
+   "price": 224.42,
+   "value": 336630.0,
+   "shares_after": 21301.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 600.0,
+   "price": 226.32,
+   "value": 135792.0,
+   "shares_after": 20701.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 200.0,
+   "price": 227.27,
+   "value": 45454.0,
+   "shares_after": 20501.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
+   "owner_name": "Kelleher Eric Robert",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 100.0,
+   "price": 228.05,
+   "value": 22805.0,
+   "shares_after": 20401.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2053652/0002053652-26-000012.txt",
+   "price_at_trade": 223.88,
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "OKTA",
+   "company_name": "Okta, Inc.",
    "owner_name": "Tighe Brett",
    "owner_title": "Chief Financial Officer",
    "trade_type": "SELL",
@@ -189,9 +867,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -208,9 +886,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -227,9 +905,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -246,9 +924,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -265,9 +943,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -284,9 +962,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -303,9 +981,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -322,9 +1000,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -341,9 +1019,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -360,9 +1038,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -379,9 +1057,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -398,9 +1076,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -417,9 +1095,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -436,9 +1114,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -455,9 +1133,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -474,9 +1152,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -493,9 +1171,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -512,9 +1190,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -531,9 +1209,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -550,9 +1228,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -569,9 +1247,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -588,9 +1266,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -607,9 +1285,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -626,9 +1304,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -645,9 +1323,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -664,9 +1342,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -683,9 +1361,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -702,9 +1380,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -721,9 +1399,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -740,9 +1418,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -759,9 +1437,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -778,9 +1456,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -797,9 +1475,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -816,9 +1494,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -835,9 +1513,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -854,9 +1532,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1865084/0001865084-26-000011.txt",
    "price_at_trade": 209.54,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.0
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.8
   },
   {
    "ticker": "OKTA",
@@ -873,9 +1551,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -892,9 +1570,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -911,9 +1589,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -930,9 +1608,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -949,9 +1627,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -968,9 +1646,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -987,9 +1665,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1006,9 +1684,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1025,9 +1703,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1044,9 +1722,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1063,9 +1741,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1082,9 +1760,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1101,9 +1779,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1120,9 +1798,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1139,9 +1817,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1158,9 +1836,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1177,9 +1855,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1196,9 +1874,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1215,9 +1893,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1234,9 +1912,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1253,9 +1931,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1272,9 +1950,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1291,9 +1969,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1310,9 +1988,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1329,9 +2007,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1348,9 +2026,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1367,9 +2045,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   },
   {
    "ticker": "OKTA",
@@ -1386,9 +2064,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2010033/0002010033-26-000007.txt",
    "price_at_trade": 196.28,
-   "price_now": 224.23,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2
+   "price_now": 225.95,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.1
   }
  ],
  "trump_trades": [],

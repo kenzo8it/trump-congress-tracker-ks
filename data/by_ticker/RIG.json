@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "RIG",
  "company": {
   "name": "Transocean Ltd.",
@@ -8,8 +8,8 @@
   "industry": "Drilling Oil & Gas Wells",
   "sector": "Energy & Utilities"
  },
- "price_now": 4.93,
- "price_date": "2026-12-21",
+ "price_now": 4.79,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Energy & Utilities",
    "committee_overlap": [],
    "price_at_trade": 5.45,
-   "price_now": 4.93,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -9.5,
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -12.1,
    "days_to_disclose": 28,
    "late_filing": false
   }
@@ -59,15 +59,91 @@
    "ticker": "RIG",
    "est_shares": 5963.4,
    "avg_price": 5.45,
-   "price_now": 4.93,
-   "est_position_value": 29400,
-   "total_return_pct": -9.5,
-   "total_return_usd": -3101,
+   "price_now": 4.79,
+   "est_position_value": 28565,
+   "total_return_pct": -12.1,
+   "total_return_usd": -3936,
    "first_buy": "2026-09-14",
    "last_trade": "2026-09-14"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "RIG",
+   "company_name": "Transocean Ltd.",
+   "owner_name": "THIGPEN JEREMY D",
+   "owner_title": "Director, Executive Chair",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 4.96,
+   "value": 2480000.0,
+   "shares_after": 1501714.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1240666/0001240666-26-000008.txt",
+   "price_at_trade": 4.93,
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -2.8
+  },
+  {
+   "ticker": "RIG",
+   "company_name": "Transocean Ltd.",
+   "owner_name": "THIGPEN JEREMY D",
+   "owner_title": "Director, Executive Chair",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 4.96,
+   "value": 2480000.0,
+   "shares_after": 1501714.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1451505/0001240666-26-000008.txt",
+   "price_at_trade": 4.93,
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -2.8
+  },
+  {
+   "ticker": "RIG",
+   "company_name": "Transocean Ltd.",
+   "owner_name": "THIGPEN JEREMY D",
+   "owner_title": "Director, Executive Chair",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 4.87,
+   "value": 2435000.0,
+   "shares_after": 2001714.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1240666/0001240666-26-000008.txt",
+   "price_at_trade": 4.87,
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.6
+  },
+  {
+   "ticker": "RIG",
+   "company_name": "Transocean Ltd.",
+   "owner_name": "THIGPEN JEREMY D",
+   "owner_title": "Director, Executive Chair",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 500000.0,
+   "price": 4.87,
+   "value": 2435000.0,
+   "shares_after": 2001714.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1451505/0001240666-26-000008.txt",
+   "price_at_trade": 4.87,
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.6
+  },
   {
    "ticker": "RIG",
    "company_name": "Transocean Ltd.",
@@ -83,9 +159,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1451505/0001729638-26-000007.txt",
    "price_at_trade": 4.84,
-   "price_now": 4.93,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.9
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "RIG",
@@ -102,9 +178,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1729638/0001729638-26-000007.txt",
    "price_at_trade": 4.84,
-   "price_now": 4.93,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.9
+   "price_now": 4.79,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.0
   }
  ],
  "trump_trades": [],

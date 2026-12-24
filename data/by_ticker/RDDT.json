@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "RDDT",
  "company": {
   "name": "Reddit, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 113.44,
- "price_date": "2026-12-21",
+ "price_now": 114.23,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,156 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Reddit, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "RDDT",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-03-23",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Reddit, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 140.96,
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -19.0,
+   "days_to_disclose": 274,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Reddit, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "RDDT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-05-21",
+   "notified_date": "2025-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Reddit, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 95.85,
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 19.2,
+   "days_to_disclose": 580,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Reddit, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "RDDT",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-05-07",
+   "notified_date": "2025-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Reddit, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 105.53,
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 8.2,
+   "days_to_disclose": 594,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Reddit, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "RDDT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-11-13",
+   "notified_date": "2024-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Reddit, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 132.06,
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.5,
+   "days_to_disclose": 769,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "RDDT",
+   "est_shares": 26.7,
+   "avg_price": 95.85,
+   "price_now": 114.23,
+   "est_position_value": 3051,
+   "total_return_pct": 19.2,
+   "total_return_usd": 491,
+   "first_buy": "2024-11-13",
+   "last_trade": "2026-03-23"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "RDDT",
@@ -35,9 +183,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001827011-26-000047.txt",
    "price_at_trade": 100.53,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.8
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.6
   },
   {
    "ticker": "RDDT",
@@ -54,9 +202,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1827011/0001827011-26-000047.txt",
    "price_at_trade": 100.53,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.8
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.6
   },
   {
    "ticker": "RDDT",
@@ -73,9 +221,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663651/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -92,9 +240,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663651/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -111,9 +259,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663651/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -130,9 +278,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663651/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -149,9 +297,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663651/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -168,9 +316,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -187,9 +335,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -206,9 +354,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -225,9 +373,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -244,9 +392,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001663651-26-000028.txt",
    "price_at_trade": 97.84,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.9
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.8
   },
   {
    "ticker": "RDDT",
@@ -263,9 +411,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000132.txt",
    "price_at_trade": 96.29,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.8
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 18.6
   },
   {
    "ticker": "RDDT",
@@ -282,9 +430,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1924581/0001713445-26-000132.txt",
    "price_at_trade": 96.29,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.8
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 18.6
   },
   {
    "ticker": "RDDT",
@@ -301,9 +449,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -320,9 +468,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -339,9 +487,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -358,9 +506,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -377,9 +525,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1713445/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -396,9 +544,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2164682/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -415,9 +563,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2164682/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -434,9 +582,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2164682/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -453,9 +601,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2164682/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   },
   {
    "ticker": "RDDT",
@@ -472,9 +620,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2164682/0001713445-26-000131.txt",
    "price_at_trade": 91.51,
-   "price_now": 113.44,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 24.0
+   "price_now": 114.23,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 24.8
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "TW",
  "company": {
   "name": "Tradeweb Markets Inc.",
@@ -8,8 +8,8 @@
   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
   "sector": "Financials"
  },
- "price_now": 125.91,
- "price_date": "2026-12-21",
+ "price_now": 125.18,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,70 +18,6 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
-  {
-   "chamber": "House",
-   "politician_name": "Byron Donalds",
-   "state_district": "FL19",
-   "reported_date": "2025-11-18",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf",
-   "owner": "spouse",
-   "asset": "Tradeweb Markets Inc. - Class A Common Stock",
-   "asset_type": "ST",
-   "ticker": "TW",
-   "trade_type": "BUY",
-   "partial": false,
-   "traded_date": "2025-10-09",
-   "notified_date": "2025-11-01",
-   "size_lower": 1001,
-   "size_upper": 15000,
-   "size_mid": 8000.5,
-   "bioguide": "D000032",
-   "party": "Republican",
-   "state": "FL",
-   "company_name": "Tradeweb Markets Inc.",
-   "sector": "Financials",
-   "committee_overlap": [
-    "House Committee on Financial Services"
-   ],
-   "price_at_trade": 108.12,
-   "price_now": 125.91,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.5,
-   "days_to_disclose": 40,
-   "late_filing": false
-  },
-  {
-   "chamber": "House",
-   "politician_name": "Byron Donalds",
-   "state_district": "FL19",
-   "reported_date": "2025-11-18",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf",
-   "owner": "self",
-   "asset": "Tradeweb Markets Inc. - Class A Common Stock",
-   "asset_type": "ST",
-   "ticker": "TW",
-   "trade_type": "BUY",
-   "partial": false,
-   "traded_date": "2025-10-09",
-   "notified_date": "2025-11-01",
-   "size_lower": 1001,
-   "size_upper": 15000,
-   "size_mid": 8000.5,
-   "bioguide": "D000032",
-   "party": "Republican",
-   "state": "FL",
-   "company_name": "Tradeweb Markets Inc.",
-   "sector": "Financials",
-   "committee_overlap": [
-    "House Committee on Financial Services"
-   ],
-   "price_at_trade": 108.12,
-   "price_now": 125.91,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 16.5,
-   "days_to_disclose": 40,
-   "late_filing": false
-  },
   {
    "chamber": "House",
    "politician_name": "Julia Letlow",
@@ -106,9 +42,9 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 106.95,
-   "price_now": 125.91,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 17.7,
+   "price_now": 125.18,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 17.0,
    "days_to_disclose": 104,
    "late_filing": true
   },
@@ -136,33 +72,14 @@
    "sector": "Financials",
    "committee_overlap": [],
    "price_at_trade": 137.34,
-   "price_now": 125.91,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -8.3,
+   "price_now": 125.18,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -8.9,
    "days_to_disclose": 168,
    "late_filing": true
   }
  ],
- "congress_holders": [
-  {
-   "name": "Byron Donalds",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "FL",
-   "committee_overlap": [
-    "House Committee on Financial Services"
-   ],
-   "ticker": "TW",
-   "est_shares": 148.0,
-   "avg_price": 108.12,
-   "price_now": 125.91,
-   "est_position_value": 18634,
-   "total_return_pct": 16.5,
-   "total_return_usd": 2633,
-   "first_buy": "2025-10-09",
-   "last_trade": "2025-10-09"
-  }
- ],
+ "congress_holders": [],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

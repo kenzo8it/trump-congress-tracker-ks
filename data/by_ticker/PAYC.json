@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "PAYC",
  "company": {
   "name": "Paycom Software, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 241.71,
- "price_date": "2026-12-21",
+ "price_now": 247.78,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Paycom Software, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "PAYC",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-09-04",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Paycom Software, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 231.31,
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 7.1,
+   "days_to_disclose": 109,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +74,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 119.13,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 102.9,
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 108.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -72,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 124.97,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 93.4,
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 98.3,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -104,9 +136,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 217.27,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.3,
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 14.0,
    "days_to_disclose": 316,
    "late_filing": true
   },
@@ -136,14 +168,32 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 217.27,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 11.3,
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 14.0,
    "days_to_disclose": 316,
    "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "PAYC",
+   "est_shares": 34.6,
+   "avg_price": 231.31,
+   "price_now": 247.78,
+   "est_position_value": 8570,
+   "total_return_pct": 7.1,
+   "total_return_usd": 570,
+   "first_buy": "2026-09-04",
+   "last_trade": "2026-09-04"
+  },
   {
    "name": "Julie Johnson",
    "party": "Democrat",
@@ -155,10 +205,10 @@
    "ticker": "PAYC",
    "est_shares": 36.8,
    "avg_price": 217.27,
-   "price_now": 241.71,
-   "est_position_value": 8900,
-   "total_return_pct": 11.2,
-   "total_return_usd": 900,
+   "price_now": 247.78,
+   "est_position_value": 9124,
+   "total_return_pct": 14.0,
+   "total_return_usd": 1123,
    "first_buy": "2025-09-23",
    "last_trade": "2025-09-23"
   }
@@ -179,9 +229,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-499361.txt",
    "price_at_trade": 238.41,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.4
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.9
   },
   {
    "ticker": "PAYC",
@@ -198,9 +248,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082976/0001193125-26-499361.txt",
    "price_at_trade": 238.41,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.4
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.9
   },
   {
    "ticker": "PAYC",
@@ -217,9 +267,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-493193.txt",
    "price_at_trade": 261.33,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.5
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.2
   },
   {
    "ticker": "PAYC",
@@ -236,9 +286,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-493193.txt",
    "price_at_trade": 261.33,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.5
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.2
   },
   {
    "ticker": "PAYC",
@@ -255,9 +305,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -274,9 +324,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -293,9 +343,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -312,9 +362,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -331,9 +381,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -350,9 +400,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -369,9 +419,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -388,9 +438,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -407,9 +457,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -426,9 +476,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-490011.txt",
    "price_at_trade": 256.66,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.5
   },
   {
    "ticker": "PAYC",
@@ -445,9 +495,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-486967.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -464,9 +514,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -483,9 +533,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -502,9 +552,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -521,9 +571,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -540,9 +590,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -559,9 +609,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594487/0001193125-26-487298.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -578,9 +628,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1594541/0001193125-26-486967.txt",
    "price_at_trade": 247.08,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.2
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
   },
   {
    "ticker": "PAYC",
@@ -597,9 +647,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-482183.txt",
    "price_at_trade": 239.51,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.9
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.5
   },
   {
    "ticker": "PAYC",
@@ -616,9 +666,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082976/0001193125-26-482183.txt",
    "price_at_trade": 239.51,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.9
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.5
   },
   {
    "ticker": "PAYC",
@@ -635,9 +685,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1185120/0001193125-26-479338.txt",
    "price_at_trade": 247.49,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.3
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "PAYC",
@@ -654,9 +704,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-479338.txt",
    "price_at_trade": 247.49,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.3
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "PAYC",
@@ -673,9 +723,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590955/0001193125-26-478761.txt",
    "price_at_trade": 247.49,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.3
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "PAYC",
@@ -692,9 +742,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2082976/0001193125-26-478761.txt",
    "price_at_trade": 247.49,
-   "price_now": 241.71,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.3
+   "price_now": 247.78,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   }
  ],
  "trump_trades": [
@@ -711,8 +761,8 @@
    "source_url": "https://www.benzinga.com/news/politics/26/05/52576337/trump-q1-2026-trade-disclosure-nvidia-amd-palantir-microsoft-oracle",
    "price_at_trade": 125.84,
    "price_basis": "price on trade date",
-   "price_now": 241.71,
-   "total_return_pct": 92.1
+   "price_now": 247.78,
+   "total_return_pct": 96.9
   }
  ],
  "trump_sponsor": [],

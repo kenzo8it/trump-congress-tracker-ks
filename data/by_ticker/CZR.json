@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "CZR",
  "company": {
   "name": "Caesars Entertainment, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Hotels & Motels",
   "sector": "Retail & Consumer"
  },
- "price_now": 29.5,
- "price_date": "2026-12-21",
+ "price_now": 29.4,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,116 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Caesars Entertainment, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CZR",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2024-09-17",
+   "notified_date": "2024-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Caesars Entertainment, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 40.25,
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -27.0,
+   "days_to_disclose": 826,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Caesars Entertainment, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CZR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-04-29",
+   "notified_date": "2024-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Caesars Entertainment, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 37.57,
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -21.7,
+   "days_to_disclose": 967,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Caesars Entertainment, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "CZR",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Caesars Entertainment, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 52.53,
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -44.0,
+   "days_to_disclose": 1398,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "CZR",
+   "est_shares": 166.5,
+   "avg_price": 43.81,
+   "price_now": 29.4,
+   "est_position_value": 4895,
+   "total_return_pct": -32.9,
+   "total_return_usd": -2399,
+   "first_buy": "2023-02-23",
+   "last_trade": "2024-09-17"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "CZR",
@@ -35,9 +143,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590895/0001619264-26-000011.txt",
    "price_at_trade": 29.53,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.1
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
   },
   {
    "ticker": "CZR",
@@ -54,9 +162,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1619264/0001619264-26-000011.txt",
    "price_at_trade": 29.53,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.1
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
   },
   {
    "ticker": "CZR",
@@ -73,9 +181,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590895/0001618255-26-000009.txt",
    "price_at_trade": 29.36,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.5
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "CZR",
@@ -92,9 +200,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1618255/0001618255-26-000009.txt",
    "price_at_trade": 29.36,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.5
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "CZR",
@@ -111,9 +219,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1415959/0001415959-26-000012.txt",
    "price_at_trade": 29.37,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.4
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "CZR",
@@ -130,9 +238,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590895/0001415959-26-000012.txt",
    "price_at_trade": 29.37,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.4
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "CZR",
@@ -149,9 +257,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590895/0001663606-26-000017.txt",
    "price_at_trade": 29.42,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.3
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "CZR",
@@ -168,9 +276,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1663606/0001663606-26-000017.txt",
    "price_at_trade": 29.42,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.3
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.1
   },
   {
    "ticker": "CZR",
@@ -187,9 +295,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1559438/0001559438-26-000005.txt",
    "price_at_trade": 29.55,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.2
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.5
   },
   {
    "ticker": "CZR",
@@ -206,9 +314,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1590895/0001559438-26-000005.txt",
    "price_at_trade": 29.55,
-   "price_now": 29.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.2
+   "price_now": 29.4,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.5
   }
  ],
  "trump_trades": [],

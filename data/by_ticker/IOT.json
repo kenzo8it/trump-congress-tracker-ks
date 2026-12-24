@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "IOT",
  "company": {
   "name": "Samsara Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Integrated Systems Design",
   "sector": "Technology"
  },
- "price_now": 42.84,
- "price_date": "2026-12-21",
+ "price_now": 43.24,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,60 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Samsara Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "IOT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Samsara Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 27.99,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 54.5,
+   "days_to_disclose": 222,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "IOT",
+   "est_shares": 285.8,
+   "avg_price": 27.99,
+   "price_now": 43.24,
+   "est_position_value": 12359,
+   "total_return_pct": 54.5,
+   "total_return_usd": 4359,
+   "first_buy": "2026-05-14",
+   "last_trade": "2026-05-14"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "IOT",
@@ -26,6 +78,234 @@
    "owner_name": "Andreessen Marc L",
    "owner_title": "Director",
    "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 250030.0,
+   "price": 42.8265,
+   "value": 10707909.79,
+   "shares_after": 806457.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 43.24,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 49970.0,
+   "price": 43.3047,
+   "value": 2163935.86,
+   "shares_after": 756487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 43.24,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 250030.0,
+   "price": 42.8265,
+   "value": 10707909.79,
+   "shares_after": 806457.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 43.24,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-22",
+   "shares": 49970.0,
+   "price": 43.3047,
+   "value": 2163935.86,
+   "shares_after": 756487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 43.24,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 276220.0,
+   "price": 43.0468,
+   "value": 11890387.1,
+   "shares_after": 1080267.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 42.84,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 23780.0,
+   "price": 43.6742,
+   "value": 1038572.48,
+   "shares_after": 1056487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 42.84,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 276220.0,
+   "price": 43.0468,
+   "value": 11890387.1,
+   "shares_after": 1080267.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 42.84,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 23780.0,
+   "price": 43.6742,
+   "value": 1038572.48,
+   "shares_after": 1056487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 42.84,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.9
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 209937.0,
+   "price": 43.4487,
+   "value": 9121489.73,
+   "shares_after": 1446550.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 43.4,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 90063.0,
+   "price": 44.0586,
+   "value": 3968049.69,
+   "shares_after": 1356487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000016.txt",
+   "price_at_trade": 43.4,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 209937.0,
+   "price": 43.4487,
+   "value": 9121489.73,
+   "shares_after": 1446550.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 43.4,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 90063.0,
+   "price": 44.0586,
+   "value": 3968049.69,
+   "shares_after": 1356487.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000016.txt",
+   "price_at_trade": 43.4,
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "IOT",
+   "company_name": "Samsara Inc.",
+   "owner_name": "Andreessen Marc L",
+   "owner_title": "Director",
+   "trade_type": "SELL",
    "traded_date": "2026-12-17",
    "reported_date": "2026-12-18",
    "shares": 55718.0,
@@ -35,9 +315,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -54,9 +334,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -73,9 +353,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -92,9 +372,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -111,9 +391,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -130,9 +410,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000015.txt",
    "price_at_trade": 42.81,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0
   },
   {
    "ticker": "IOT",
@@ -149,9 +429,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000015.txt",
    "price_at_trade": 40.48,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.8
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "IOT",
@@ -168,9 +448,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1160077/0001160077-26-000015.txt",
    "price_at_trade": 40.48,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.8
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "IOT",
@@ -187,9 +467,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000015.txt",
    "price_at_trade": 40.48,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.8
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "IOT",
@@ -206,9 +486,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001160077-26-000015.txt",
    "price_at_trade": 40.48,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.8
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.8
   },
   {
    "ticker": "IOT",
@@ -225,9 +505,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -244,9 +524,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -263,9 +543,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -282,9 +562,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -301,9 +581,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -320,9 +600,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -339,9 +619,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -358,9 +638,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -377,9 +657,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -396,9 +676,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -415,9 +695,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -434,9 +714,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -453,9 +733,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -472,9 +752,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -491,9 +771,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -510,9 +790,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895148/0001895148-26-000020.txt",
    "price_at_trade": 43.02,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.4
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.5
   },
   {
    "ticker": "IOT",
@@ -529,9 +809,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895101-26-000022.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -548,9 +828,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895101/0001895101-26-000022.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -567,9 +847,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -586,9 +866,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -605,9 +885,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -624,9 +904,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -643,9 +923,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -662,9 +942,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -681,9 +961,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -700,9 +980,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -719,9 +999,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -738,9 +1018,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -757,9 +1037,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -776,9 +1056,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -795,9 +1075,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -814,9 +1094,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -833,9 +1113,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -852,9 +1132,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -871,9 +1151,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -890,9 +1170,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -909,9 +1189,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -928,9 +1208,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -947,9 +1227,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -966,9 +1246,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -985,9 +1265,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1004,9 +1284,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1023,9 +1303,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1042,9 +1322,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1061,9 +1341,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1080,9 +1360,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 38.86,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 10.2
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 11.3
   },
   {
    "ticker": "IOT",
@@ -1099,9 +1379,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1118,9 +1398,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1137,9 +1417,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1156,9 +1436,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1175,9 +1455,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1194,9 +1474,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1213,9 +1493,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1232,9 +1512,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1251,9 +1531,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1270,9 +1550,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1289,9 +1569,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1308,9 +1588,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1327,9 +1607,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1346,9 +1626,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1642896/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1365,9 +1645,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1384,9 +1664,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1403,9 +1683,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1422,9 +1702,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1441,9 +1721,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1460,9 +1740,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1479,9 +1759,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895106/0001895106-26-000025.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1498,9 +1778,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1517,9 +1797,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1536,9 +1816,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1555,9 +1835,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1574,9 +1854,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1593,9 +1873,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   },
   {
    "ticker": "IOT",
@@ -1612,9 +1892,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1895111/0001895111-26-000023.txt",
    "price_at_trade": 39.42,
-   "price_now": 42.84,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 43.24,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 9.7
   }
  ],
  "trump_trades": [],

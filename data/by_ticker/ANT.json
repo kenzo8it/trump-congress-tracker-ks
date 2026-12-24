@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ANT",
  "company": {
   "name": "Anthropic, PBC",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 148.5,
- "price_date": "2026-12-21",
+ "price_now": 137.85,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,38 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Anthropic, PBC - Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "ANT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-30",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Anthropic, PBC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 106.45,
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.5,
+   "days_to_disclose": 22,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Jared Moskowitz",
@@ -44,9 +76,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6,
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -76,9 +108,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6,
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -108,9 +140,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 82.79,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 79.4,
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 66.5,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -140,14 +172,32 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 97.17,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 52.8,
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 41.9,
    "days_to_disclose": 29,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "ANT",
+   "est_shares": 75.2,
+   "avg_price": 106.45,
+   "price_now": 137.85,
+   "est_position_value": 10360,
+   "total_return_pct": 29.5,
+   "total_return_usd": 2360,
+   "first_buy": "2026-11-30",
+   "last_trade": "2026-11-30"
+  },
   {
    "name": "Jared Moskowitz",
    "party": "Democrat",
@@ -159,10 +209,10 @@
    "ticker": "ANT",
    "est_shares": 270.8,
    "avg_price": 88.64,
-   "price_now": 148.5,
-   "est_position_value": 40212,
-   "total_return_pct": 67.5,
-   "total_return_usd": 16210,
+   "price_now": 137.85,
+   "est_position_value": 37328,
+   "total_return_pct": 55.5,
+   "total_return_usd": 13327,
    "first_buy": "2026-11-25",
    "last_trade": "2026-11-27"
   },
@@ -177,10 +227,10 @@
    "ticker": "ANT",
    "est_shares": 82.3,
    "avg_price": 97.17,
-   "price_now": 148.5,
-   "est_position_value": 12227,
-   "total_return_pct": 52.8,
-   "total_return_usd": 4226,
+   "price_now": 137.85,
+   "est_position_value": 11350,
+   "total_return_pct": 41.9,
+   "total_return_usd": 3349,
    "first_buy": "2026-11-19",
    "last_trade": "2026-11-19"
   }
@@ -201,9 +251,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/0002158002-26-000003.txt",
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0
   },
   {
    "ticker": "ANT",
@@ -220,9 +270,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/0002158002-26-000003.txt",
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0
   },
   {
    "ticker": "ANT",
@@ -239,9 +289,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2158002/0002158002-26-000003.txt",
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0
   },
   {
    "ticker": "ANT",
@@ -258,9 +308,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2158002/0002158002-26-000003.txt",
    "price_at_trade": 91.88,
-   "price_now": 148.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 61.6
+   "price_now": 137.85,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 50.0
   }
  ],
  "trump_trades": [],

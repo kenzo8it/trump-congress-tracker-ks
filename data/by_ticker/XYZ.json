@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "XYZ",
  "company": {
   "name": "Block, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 73.52,
- "price_date": "2026-12-21",
+ "price_now": 74.27,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,86 +17,61 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
- "insider_trades": [
+ "congress_trades": [
   {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Block, Inc. Class A Common Stock,",
+   "asset_type": "ST",
    "ticker": "XYZ",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-25",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
    "company_name": "Block, Inc.",
-   "owner_name": "Ahuja Amrita",
-   "owner_title": "CFO & COO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-24",
-   "shares": 12614.0,
-   "price": 75.0,
-   "value": 946050.0,
-   "shares_after": 392247.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/0001628280-26-075838.txt",
-   "price_at_trade": 74.15,
-   "price_now": 73.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
-  },
-  {
-   "ticker": "XYZ",
-   "company_name": "Block, Inc.",
-   "owner_name": "Jennings Owen Britton",
-   "owner_title": "Business Lead",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-24",
-   "shares": 1102.0,
-   "price": 72.75,
-   "value": 80170.5,
-   "shares_after": 443072.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/0001628280-26-075839.txt",
-   "price_at_trade": 74.15,
-   "price_now": 73.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
-  },
-  {
-   "ticker": "XYZ",
-   "company_name": "Block, Inc.",
-   "owner_name": "Ahuja Amrita",
-   "owner_title": "CFO & COO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-24",
-   "shares": 12614.0,
-   "price": 75.0,
-   "value": 946050.0,
-   "shares_after": 392247.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1765417/0001628280-26-075838.txt",
-   "price_at_trade": 74.15,
-   "price_now": 73.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
-  },
-  {
-   "ticker": "XYZ",
-   "company_name": "Block, Inc.",
-   "owner_name": "Jennings Owen Britton",
-   "owner_title": "Business Lead",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-24",
-   "shares": 1102.0,
-   "price": 72.75,
-   "value": 80170.5,
-   "shares_after": 443072.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2047775/0001628280-26-075839.txt",
-   "price_at_trade": 74.15,
-   "price_now": 73.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 76.1,
+   "price_now": 74.27,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.4,
+   "days_to_disclose": 27,
+   "late_filing": false
   }
  ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "XYZ",
+   "est_shares": 105.1,
+   "avg_price": 76.1,
+   "price_now": 74.27,
+   "est_position_value": 7808,
+   "total_return_pct": -2.4,
+   "total_return_usd": -192,
+   "first_buy": "2026-11-25",
+   "last_trade": "2026-11-25"
+  }
+ ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [
   {
@@ -106,9 +81,9 @@
    "involvement": "Corporate commitment",
    "involvement_date": "2026-01-29",
    "source_url": "https://home.treasury.gov/news/press-releases/sb0374",
-   "price_now": 73.52,
-   "price_now_date": "2026-12-21",
-   "return_since_involvement_pct": 18.2,
+   "price_now": 74.27,
+   "price_now_date": "2026-12-22",
+   "return_since_involvement_pct": 19.4,
    "price_at_involvement": 62.21
   }
  ],

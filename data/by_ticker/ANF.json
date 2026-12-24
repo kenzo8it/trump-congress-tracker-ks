@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ANF",
  "company": {
   "name": "ABERCROMBIE & FITCH CO /DE/",
@@ -8,8 +8,8 @@
   "industry": "Retail-Family Clothing Stores",
   "sector": "Retail & Consumer"
  },
- "price_now": 179.52,
- "price_date": "2026-12-21",
+ "price_now": 188.43,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,116 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Abercrombie & Fitch Company Common Stock",
+   "asset_type": "ST",
+   "ticker": "ANF",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-09-04",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ABERCROMBIE & FITCH CO /DE/",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 149.67,
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 25.9,
+   "days_to_disclose": 109,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Abercrombie & Fitch Company Common Stock",
+   "asset_type": "ST",
+   "ticker": "ANF",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-08-12",
+   "notified_date": "2026-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ABERCROMBIE & FITCH CO /DE/",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 112.23,
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 67.9,
+   "days_to_disclose": 132,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Abercrombie & Fitch Company Common Stock",
+   "asset_type": "ST",
+   "ticker": "ANF",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-06-23",
+   "notified_date": "2025-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ABERCROMBIE & FITCH CO /DE/",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 76.76,
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 145.5,
+   "days_to_disclose": 547,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "ANF",
+   "est_shares": 17.8,
+   "avg_price": 112.23,
+   "price_now": 188.43,
+   "est_position_value": 3360,
+   "total_return_pct": 67.9,
+   "total_return_usd": 1359,
+   "first_buy": "2026-08-12",
+   "last_trade": "2026-09-04"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "ANF",
@@ -35,9 +143,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009460.txt",
    "price_at_trade": 178.06,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.8
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.8
   },
   {
    "ticker": "ANF",
@@ -54,9 +162,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1294722/0001225208-26-009460.txt",
    "price_at_trade": 178.06,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.8
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.8
   },
   {
    "ticker": "ANF",
@@ -73,9 +181,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009244.txt",
    "price_at_trade": 186.12,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.5
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "ANF",
@@ -92,9 +200,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1923467/0001225208-26-009244.txt",
    "price_at_trade": 186.12,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.5
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.2
   },
   {
    "ticker": "ANF",
@@ -111,9 +219,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009219.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -130,9 +238,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009220.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -149,9 +257,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009221.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -168,9 +276,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009222.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -187,9 +295,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009223.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -206,9 +314,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1018840/0001225208-26-009224.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -225,9 +333,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1187789/0001225208-26-009224.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -244,9 +352,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1718601/0001225208-26-009222.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -263,9 +371,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1871578/0001225208-26-009220.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -282,9 +390,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1923467/0001225208-26-009223.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -301,9 +409,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2045415/0001225208-26-009221.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "ANF",
@@ -320,9 +428,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2045705/0001225208-26-009219.txt",
    "price_at_trade": 184.43,
-   "price_now": 179.52,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.7
+   "price_now": 188.43,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   }
  ],
  "trump_trades": [],

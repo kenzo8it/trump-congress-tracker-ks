@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ADI",
  "company": {
   "name": "ANALOG DEVICES INC",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 368.22,
- "price_date": "2026-12-21",
+ "price_now": 362.62,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,75 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 404.65,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -9.0,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -10.4,
    "days_to_disclose": 4,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-08-20",
+   "notified_date": "2026-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 367.96,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.5,
+   "days_to_disclose": 124,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-08-12",
+   "notified_date": "2026-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 382.06,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.1,
+   "days_to_disclose": 132,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -74,9 +138,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 364.41,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.0,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.5,
    "days_to_disclose": 15,
    "late_filing": false
   },
@@ -106,9 +170,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 394.72,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.7,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.1,
    "days_to_disclose": 15,
    "late_filing": false
   },
@@ -138,9 +202,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 415.21,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -11.3,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -12.7,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -170,9 +234,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 415.21,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -11.3,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -12.7,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -202,9 +266,9 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 410.63,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -10.3,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -11.7,
    "days_to_disclose": 15,
    "late_filing": false
   },
@@ -234,9 +298,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 385.85,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.6,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.0,
    "days_to_disclose": 208,
    "late_filing": true
   },
@@ -266,9 +330,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 385.85,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.6,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -6.0,
    "days_to_disclose": 23,
    "late_filing": false
   },
@@ -298,9 +362,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 307.68,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 19.7,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.9,
    "days_to_disclose": 19,
    "late_filing": false
   },
@@ -330,11 +394,139 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 307.68,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 19.7,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.9,
    "days_to_disclose": 19,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-09",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 316.87,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 14.4,
+   "days_to_disclose": 288,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-02",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 348.19,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1,
+   "days_to_disclose": 295,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-02",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 348.19,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.1,
+   "days_to_disclose": 295,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-02-27",
+   "notified_date": "2026-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 351.53,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.2,
+   "days_to_disclose": 298,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -362,9 +554,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 271.63,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 35.6,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 33.5,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -394,9 +586,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 233.86,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 57.5,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 55.1,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -426,14 +618,288 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 232.35,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 58.5,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 56.1,
    "days_to_disclose": 34,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-02-21",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 232.22,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 56.2,
+   "days_to_disclose": 669,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-01-09",
+   "notified_date": "2025-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 214.27,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 69.2,
+   "days_to_disclose": 712,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2023-09-26",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 163.95,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 121.2,
+   "days_to_disclose": 1183,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2023-09-20",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 167.5,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 116.5,
+   "days_to_disclose": 1189,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 169.0,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 114.6,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-03-01",
+   "notified_date": "2023-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 172.54,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 110.2,
+   "days_to_disclose": 1392,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-27",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 172.6,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 110.1,
+   "days_to_disclose": 1394,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Analog Devices, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ADI",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "ANALOG DEVICES INC",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 174.12,
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 108.3,
+   "days_to_disclose": 1398,
+   "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "ADI",
+   "est_shares": 68.9,
+   "avg_price": 313.92,
+   "price_now": 362.62,
+   "est_position_value": 24998,
+   "total_return_pct": 15.5,
+   "total_return_usd": 3357,
+   "first_buy": "2023-02-23",
+   "last_trade": "2026-08-20"
+  },
   {
    "name": "Josh Gottheimer",
    "party": "Democrat",
@@ -445,10 +911,10 @@
    "ticker": "ADI",
    "est_shares": 19.5,
    "avg_price": 410.63,
-   "price_now": 368.22,
-   "est_position_value": 7174,
-   "total_return_pct": -10.3,
-   "total_return_usd": -826,
+   "price_now": 362.62,
+   "est_position_value": 7065,
+   "total_return_pct": -11.7,
+   "total_return_usd": -935,
    "first_buy": "2026-05-19",
    "last_trade": "2026-05-19"
   },
@@ -461,10 +927,10 @@
    "ticker": "ADI",
    "est_shares": 19.8,
    "avg_price": 404.65,
-   "price_now": 368.22,
-   "est_position_value": 7280,
-   "total_return_pct": -9.0,
-   "total_return_usd": -720,
+   "price_now": 362.62,
+   "est_position_value": 7170,
+   "total_return_pct": -10.4,
+   "total_return_usd": -831,
    "first_buy": "2026-10-08",
    "last_trade": "2026-10-08"
   }
@@ -485,9 +951,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009110/0002009110-26-000015.txt",
    "price_at_trade": 323.19,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 13.9
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.2
   },
   {
    "ticker": "ADI",
@@ -504,9 +970,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0002009110-26-000015.txt",
    "price_at_trade": 323.19,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 13.9
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.2
   },
   {
    "ticker": "ADI",
@@ -523,9 +989,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201872/0001201872-26-000022.txt",
    "price_at_trade": 338.61,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1
   },
   {
    "ticker": "ADI",
@@ -542,9 +1008,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0001201872-26-000022.txt",
    "price_at_trade": 338.61,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.7
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1
   },
   {
    "ticker": "ADI",
@@ -561,9 +1027,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -580,9 +1046,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -599,9 +1065,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -618,9 +1084,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -637,9 +1103,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -656,9 +1122,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -675,9 +1141,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -694,9 +1160,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -713,9 +1179,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -732,9 +1198,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -751,9 +1217,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -770,9 +1236,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -789,9 +1255,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -808,9 +1274,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -827,9 +1293,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -846,9 +1312,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -865,9 +1331,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -884,9 +1350,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -903,9 +1369,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -922,9 +1388,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -941,9 +1407,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -960,9 +1426,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -979,9 +1445,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -998,9 +1464,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 327.89,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.6
   },
   {
    "ticker": "ADI",
@@ -1017,9 +1483,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1036,9 +1502,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1055,9 +1521,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1074,9 +1540,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1093,9 +1559,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1112,9 +1578,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1131,9 +1597,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1150,9 +1616,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1169,9 +1635,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1188,9 +1654,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1207,9 +1673,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1226,9 +1692,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1245,9 +1711,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1264,9 +1730,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1283,9 +1749,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1302,9 +1768,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1321,9 +1787,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1340,9 +1806,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1359,9 +1825,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1378,9 +1844,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1397,9 +1863,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1416,9 +1882,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/900729/0000900729-26-000023.txt",
    "price_at_trade": 345.51,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.6
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0
   },
   {
    "ticker": "ADI",
@@ -1435,9 +1901,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2009110/0002009110-26-000013.txt",
    "price_at_trade": 368.03,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.5
   },
   {
    "ticker": "ADI",
@@ -1454,9 +1920,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/0002009110-26-000013.txt",
    "price_at_trade": 368.03,
-   "price_now": 368.22,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 0.1
+   "price_now": 362.62,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -1.5
   }
  ],
  "trump_trades": [],

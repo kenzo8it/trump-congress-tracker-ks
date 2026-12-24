@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "TMO",
  "company": {
   "name": "THERMO FISHER SCIENTIFIC INC.",
@@ -8,8 +8,8 @@
   "industry": "Measuring & Controlling Devices, NEC",
   "sector": "Technology"
  },
- "price_now": 721.57,
- "price_date": "2026-12-21",
+ "price_now": 719.78,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 694.27,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 3.9,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 526.28,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.1,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.8,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 473.29,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 52.5,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 52.1,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -132,9 +132,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 565.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 27.7,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 27.4,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -162,9 +162,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 553.88,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 30.3,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 30.0,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -192,11 +192,43 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 553.88,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 30.3,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 30.0,
    "days_to_disclose": 22,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-08-07",
+   "notified_date": "2025-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 452.42,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 59.1,
+   "days_to_disclose": 502,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -222,10 +254,74 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 475.88,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 51.6,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 51.3,
    "days_to_disclose": 172,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-07-03",
+   "notified_date": "2025-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 427.14,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 68.5,
+   "days_to_disclose": 537,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-06-23",
+   "notified_date": "2025-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 398.17,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 80.8,
+   "days_to_disclose": 547,
    "late_filing": true
   },
   {
@@ -252,9 +348,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 418.76,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 72.3,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 71.9,
    "days_to_disclose": 260,
    "late_filing": true
   },
@@ -282,10 +378,74 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 435.23,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 65.8,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 65.4,
    "days_to_disclose": 606,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-03-07",
+   "notified_date": "2025-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 528.01,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.3,
+   "days_to_disclose": 655,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-03-04",
+   "notified_date": "2025-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 512.97,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 40.3,
+   "days_to_disclose": 658,
    "late_filing": true
   },
   {
@@ -314,9 +474,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 520.96,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 38.5,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 38.2,
    "days_to_disclose": 603,
    "late_filing": true
   },
@@ -344,14 +504,128 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 572.05,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.1,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 25.8,
    "days_to_disclose": 447,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 509.27,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 41.3,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-02-23",
+   "notified_date": "2023-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 544.17,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 32.3,
+   "days_to_disclose": 1398,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Thermo Fisher Scientific Inc Common Stock",
+   "asset_type": "ST",
+   "ticker": "TMO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2022-03-14",
+   "notified_date": "2022-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "THERMO FISHER SCIENTIFIC INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 528.12,
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.3,
+   "days_to_disclose": 1744,
    "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "TMO",
+   "est_shares": 71.3,
+   "avg_price": 445.94,
+   "price_now": 719.78,
+   "est_position_value": 51335,
+   "total_return_pct": 61.4,
+   "total_return_usd": 19530,
+   "first_buy": "2022-03-14",
+   "last_trade": "2025-08-07"
+  },
   {
    "name": "Julia Letlow",
    "party": "Republican",
@@ -361,10 +635,10 @@
    "ticker": "TMO",
    "est_shares": 16.8,
    "avg_price": 475.88,
-   "price_now": 721.57,
-   "est_position_value": 12131,
-   "total_return_pct": 51.6,
-   "total_return_usd": 4131,
+   "price_now": 719.78,
+   "est_position_value": 12101,
+   "total_return_pct": 51.3,
+   "total_return_usd": 4100,
    "first_buy": "2024-10-23",
    "last_trade": "2025-07-25"
   },
@@ -377,10 +651,10 @@
    "ticker": "TMO",
    "est_shares": 6.9,
    "avg_price": 435.23,
-   "price_now": 721.57,
-   "est_position_value": 4949,
-   "total_return_pct": 65.8,
-   "total_return_usd": 1964,
+   "price_now": 719.78,
+   "est_position_value": 4937,
+   "total_return_pct": 65.4,
+   "total_return_usd": 1952,
    "first_buy": "2025-04-04",
    "last_trade": "2026-11-06"
   },
@@ -393,10 +667,10 @@
    "ticker": "TMO",
    "est_shares": 0.3,
    "avg_price": 553.88,
-   "price_now": 721.57,
+   "price_now": 719.78,
    "est_position_value": 205,
-   "total_return_pct": 30.3,
-   "total_return_usd": 48,
+   "total_return_pct": 30.0,
+   "total_return_usd": 47,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   }
@@ -417,9 +691,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -436,9 +710,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -455,9 +729,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -474,9 +748,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -493,9 +767,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -512,9 +786,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -531,9 +805,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -550,9 +824,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -569,9 +843,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -588,9 +862,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -607,9 +881,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -626,9 +900,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -645,9 +919,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -664,9 +938,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -683,9 +957,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -702,9 +976,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -721,9 +995,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -740,9 +1014,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -759,9 +1033,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -778,9 +1052,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -797,9 +1071,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -816,9 +1090,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000016.txt",
    "price_at_trade": 708.84,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 1.5
   },
   {
    "ticker": "TMO",
@@ -835,9 +1109,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -854,9 +1128,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -873,9 +1147,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -892,9 +1166,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -911,9 +1185,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -930,9 +1204,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -949,9 +1223,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -968,9 +1242,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -987,9 +1261,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1006,9 +1280,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1025,9 +1299,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1044,9 +1318,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1063,9 +1337,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1082,9 +1356,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1101,9 +1375,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1120,9 +1394,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1139,9 +1413,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1158,9 +1432,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1177,9 +1451,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1196,9 +1470,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1215,9 +1489,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1234,9 +1508,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 705.43,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.3
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.0
   },
   {
    "ticker": "TMO",
@@ -1253,9 +1527,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1272,9 +1546,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1291,9 +1565,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1310,9 +1584,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1329,9 +1603,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1348,9 +1622,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1367,9 +1641,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1386,9 +1660,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1405,9 +1679,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1424,9 +1698,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1443,9 +1717,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1462,9 +1736,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1481,9 +1755,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1500,9 +1774,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1519,9 +1793,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1538,9 +1812,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1557,9 +1831,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1576,9 +1850,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0000097745-26-000186.txt",
    "price_at_trade": 694.02,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.0
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "TMO",
@@ -1595,9 +1869,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1614,9 +1888,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1633,9 +1907,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1652,9 +1926,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1671,9 +1945,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1690,9 +1964,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1709,9 +1983,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1728,9 +2002,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1747,9 +2021,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1766,9 +2040,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1785,9 +2059,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1804,9 +2078,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1823,9 +2097,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1842,9 +2116,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1861,9 +2135,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1880,9 +2154,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1899,9 +2173,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1918,9 +2192,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1937,9 +2211,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1956,9 +2230,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 702.01,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.8
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.5
   },
   {
    "ticker": "TMO",
@@ -1975,9 +2249,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1216055/0001216055-26-000014.txt",
    "price_at_trade": 676.49,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.7
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.4
   },
   {
    "ticker": "TMO",
@@ -1994,9 +2268,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/0001216055-26-000014.txt",
    "price_at_trade": 676.49,
-   "price_now": 721.57,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 6.7
+   "price_now": 719.78,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.4
   }
  ],
  "trump_trades": [],

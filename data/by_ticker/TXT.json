@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "TXT",
  "company": {
   "name": "TEXTRON INC",
@@ -8,8 +8,8 @@
   "industry": "Aircraft & Parts",
   "sector": "Defense & Aerospace"
  },
- "price_now": 80.27,
- "price_date": "2026-12-21",
+ "price_now": 82.39,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,11 +42,44 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 86.75,
-   "price_now": 80.27,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -7.5,
+   "price_now": 82.39,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.0,
    "days_to_disclose": 35,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Textron Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "TXT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-11-12",
+   "notified_date": "2025-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "TEXTRON INC",
+   "sector": "Defense & Aerospace",
+   "committee_overlap": [
+    "House Committee on Armed Services",
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 82.38,
+   "price_now": 82.39,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 0.0,
+   "days_to_disclose": 405,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -72,9 +105,9 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 80.72,
-   "price_now": 80.27,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.6,
+   "price_now": 82.39,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.1,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -102,9 +135,9 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 79.33,
-   "price_now": 80.27,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.2,
+   "price_now": 82.39,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.9,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -132,14 +165,33 @@
    "sector": "Defense & Aerospace",
    "committee_overlap": [],
    "price_at_trade": 79.33,
-   "price_now": 80.27,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 1.2,
+   "price_now": 82.39,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.9,
    "days_to_disclose": 22,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Armed Services",
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "TXT",
+   "est_shares": 97.1,
+   "avg_price": 82.38,
+   "price_now": 82.39,
+   "est_position_value": 8001,
+   "total_return_pct": 0.0,
+   "total_return_usd": 1,
+   "first_buy": "2025-11-12",
+   "last_trade": "2025-11-12"
+  },
   {
    "name": "Lisa C. McClain",
    "party": "Republican",
@@ -149,10 +201,10 @@
    "ticker": "TXT",
    "est_shares": 1.7,
    "avg_price": 79.33,
-   "price_now": 80.27,
-   "est_position_value": 139,
-   "total_return_pct": 1.2,
-   "total_return_usd": 2,
+   "price_now": 82.39,
+   "est_position_value": 143,
+   "total_return_pct": 3.9,
+   "total_return_usd": 5,
    "first_buy": "2025-10-30",
    "last_trade": "2025-10-31"
   },
@@ -165,10 +217,10 @@
    "ticker": "TXT",
    "est_shares": 92.2,
    "avg_price": 86.75,
-   "price_now": 80.27,
-   "est_position_value": 7403,
-   "total_return_pct": -7.5,
-   "total_return_usd": -598,
+   "price_now": 82.39,
+   "est_position_value": 7598,
+   "total_return_pct": -5.0,
+   "total_return_usd": -402,
    "first_buy": "2025-12-11",
    "last_trade": "2025-12-11"
   }

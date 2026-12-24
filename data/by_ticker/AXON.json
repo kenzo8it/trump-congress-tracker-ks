@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "AXON",
  "company": {
   "name": "AXON ENTERPRISE, INC.",
@@ -8,8 +8,8 @@
   "industry": "Ordnance & Accessories, (No Vehicles/Guided Missiles)",
   "sector": "Defense & Aerospace"
  },
- "price_now": 445.76,
- "price_date": "2026-12-21",
+ "price_now": 423.93,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "AXON",
+   "company_name": "AXON ENTERPRISE, INC.",
+   "owner_name": "Fields Isaiah",
+   "owner_title": "Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 1017.0,
+   "price": 450.0,
+   "value": 457650.0,
+   "shares_after": 60941.588,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1069183/0001628280-26-080900.txt",
+   "price_at_trade": 445.76,
+   "price_now": 423.93,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -4.9
+  },
+  {
+   "ticker": "AXON",
+   "company_name": "AXON ENTERPRISE, INC.",
+   "owner_name": "Fields Isaiah",
+   "owner_title": "Chief Legal Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 1017.0,
+   "price": 450.0,
+   "value": 457650.0,
+   "shares_after": 60941.588,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2104464/0001628280-26-080900.txt",
+   "price_at_trade": 445.76,
+   "price_now": 423.93,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -4.9
+  },
   {
    "ticker": "AXON",
    "company_name": "AXON ENTERPRISE, INC.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1069183/0001628280-26-077515.txt",
    "price_at_trade": 360.56,
-   "price_now": 445.76,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 23.6
+   "price_now": 423.93,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.6
   },
   {
    "ticker": "AXON",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1969784/0001628280-26-077515.txt",
    "price_at_trade": 360.56,
-   "price_now": 445.76,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 23.6
+   "price_now": 423.93,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 17.6
   }
  ],
  "trump_trades": [],

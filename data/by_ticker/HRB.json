@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "HRB",
  "company": {
   "name": "H&R BLOCK INC",
@@ -8,8 +8,8 @@
   "industry": "Services-Personal Services",
   "sector": "Retail & Consumer"
  },
- "price_now": 48.37,
- "price_date": "2026-12-21",
+ "price_now": 48.48,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,128 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "H&R Block, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "HRB",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "H&R BLOCK INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 34.64,
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 39.9,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "H&R Block, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "HRB",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-07-03",
+   "notified_date": "2025-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "H&R BLOCK INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 52.75,
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.1,
+   "days_to_disclose": 537,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "H&R Block, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "HRB",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-09-17",
+   "notified_date": "2024-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "H&R BLOCK INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 58.51,
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -17.1,
+   "days_to_disclose": 826,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "H&R Block, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "HRB",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-08",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "H&R BLOCK INC",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 35.5,
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.6,
+   "days_to_disclose": 1201,
+   "late_filing": true
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +156,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/12659/0001225208-26-009548.txt",
    "price_at_trade": 51.37,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.6
   },
   {
    "ticker": "HRB",
@@ -54,9 +175,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/12659/0001225208-26-009549.txt",
    "price_at_trade": 51.37,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.6
   },
   {
    "ticker": "HRB",
@@ -73,9 +194,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1854231/0001225208-26-009548.txt",
    "price_at_trade": 51.37,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.6
   },
   {
    "ticker": "HRB",
@@ -92,9 +213,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1906564/0001225208-26-009549.txt",
    "price_at_trade": 51.37,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.8
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.6
   },
   {
    "ticker": "HRB",
@@ -111,9 +232,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/12659/0001225208-26-009549.txt",
    "price_at_trade": 51.02,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.2
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.0
   },
   {
    "ticker": "HRB",
@@ -130,9 +251,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1906564/0001225208-26-009549.txt",
    "price_at_trade": 51.02,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.2
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.0
   },
   {
    "ticker": "HRB",
@@ -149,9 +270,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/12659/0001225208-26-009510.txt",
    "price_at_trade": 51.02,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.2
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.0
   },
   {
    "ticker": "HRB",
@@ -168,9 +289,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1854196/0001225208-26-009510.txt",
    "price_at_trade": 51.02,
-   "price_now": 48.37,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -5.2
+   "price_now": 48.48,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -5.0
   }
  ],
  "trump_trades": [],

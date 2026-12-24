@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "TRU",
  "company": {
   "name": "TransUnion",
@@ -8,8 +8,8 @@
   "industry": "Services-Consumer Credit Reporting, Collection Agencies",
   "sector": "Retail & Consumer"
  },
- "price_now": 71.0,
- "price_date": "2026-12-21",
+ "price_now": 71.75,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,116 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "TransUnion Common Stock",
+   "asset_type": "ST",
+   "ticker": "TRU",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "TransUnion",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 65.86,
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 8.9,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "TransUnion Common Stock",
+   "asset_type": null,
+   "ticker": "TRU",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "TransUnion",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 78.42,
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -8.5,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "TransUnion Common Stock",
+   "asset_type": "ST",
+   "ticker": "TRU",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-06-15",
+   "notified_date": "2023-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "TransUnion",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 74.57,
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.8,
+   "days_to_disclose": 1286,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "TRU",
+   "est_shares": 330.8,
+   "avg_price": 72.56,
+   "price_now": 71.75,
+   "est_position_value": 23734,
+   "total_return_pct": -1.1,
+   "total_return_usd": -268,
+   "first_buy": "2023-06-15",
+   "last_trade": "2026-05-14"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "TRU",
@@ -35,9 +143,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001776865-26-000030.txt",
    "price_at_trade": 75.9,
-   "price_now": 71.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.5
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -54,9 +162,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1552033/0001879101-26-000034.txt",
    "price_at_trade": 75.9,
-   "price_now": 71.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.5
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -73,9 +181,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1776865/0001776865-26-000030.txt",
    "price_at_trade": 75.9,
-   "price_now": 71.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.5
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "TRU",
@@ -92,9 +200,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1879101/0001879101-26-000034.txt",
    "price_at_trade": 75.9,
-   "price_now": 71.0,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.5
+   "price_now": 71.75,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   }
  ],
  "trump_trades": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "INVH",
  "company": {
   "name": "Invitation Homes Inc.",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Operators (No Developers) & Lessors",
   "sector": "Real Estate"
  },
- "price_now": 27.12,
- "price_date": "2026-12-21",
+ "price_now": 27.44,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Invitation Homes Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "INVH",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-03-27",
+   "notified_date": "2026-03-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Invitation Homes Inc.",
+   "sector": "Real Estate",
+   "committee_overlap": [],
+   "price_at_trade": 23.95,
+   "price_now": 27.44,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 14.6,
+   "days_to_disclose": 270,
+   "late_filing": true
+  },
   {
    "chamber": "House",
    "politician_name": "Gilbert Ray Cisneros, Jr.",
@@ -42,9 +72,9 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 26.48,
-   "price_now": 27.12,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.4,
+   "price_now": 27.44,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.6,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -72,14 +102,30 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 25.87,
-   "price_now": 27.12,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.8,
+   "price_now": 27.44,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 6.1,
    "days_to_disclose": 24,
    "late_filing": false
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "INVH",
+   "est_shares": 334.1,
+   "avg_price": 23.95,
+   "price_now": 27.44,
+   "est_position_value": 9166,
+   "total_return_pct": 14.6,
+   "total_return_usd": 1166,
+   "first_buy": "2026-03-27",
+   "last_trade": "2026-03-27"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -89,10 +135,10 @@
    "ticker": "INVH",
    "est_shares": 7.1,
    "avg_price": 25.87,
-   "price_now": 27.12,
-   "est_position_value": 193,
-   "total_return_pct": 4.8,
-   "total_return_usd": 9,
+   "price_now": 27.44,
+   "est_position_value": 195,
+   "total_return_pct": 6.1,
+   "total_return_usd": 11,
    "first_buy": "2025-12-19",
    "last_trade": "2026-02-10"
   }

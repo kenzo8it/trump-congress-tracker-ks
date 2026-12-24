@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "NXT",
  "company": {
   "name": "Nextpower Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 76.63,
- "price_date": "2026-12-21",
+ "price_now": 75.56,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,7 +17,72 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Nextpower Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "NXT",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2026-09-23",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Nextpower Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 81.81,
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.6,
+   "days_to_disclose": 90,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Nextpower Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "NXT",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-06-22",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Nextpower Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 129.07,
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -41.5,
+   "days_to_disclose": 183,
+   "late_filing": true
+  }
+ ],
  "congress_holders": [],
  "insider_trades": [
   {
@@ -35,9 +100,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1387222/0000950103-26-019171.txt",
    "price_at_trade": 68.25,
-   "price_now": 76.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 10.7
   },
   {
    "ticker": "NXT",
@@ -54,9 +119,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1852131/0000950103-26-019171.txt",
    "price_at_trade": 68.25,
-   "price_now": 76.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 12.3
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 10.7
   },
   {
    "ticker": "NXT",
@@ -73,9 +138,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1181212/0000950103-26-018873.txt",
    "price_at_trade": 77.16,
-   "price_now": 76.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.7
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.1
   },
   {
    "ticker": "NXT",
@@ -92,9 +157,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1852131/0000950103-26-018873.txt",
    "price_at_trade": 77.16,
-   "price_now": 76.63,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.7
+   "price_now": 75.56,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.1
   }
  ],
  "trump_trades": [],

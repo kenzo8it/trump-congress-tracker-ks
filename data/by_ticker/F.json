@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "F",
  "company": {
   "name": "FORD MOTOR CO",
@@ -8,8 +8,8 @@
   "industry": "Motor Vehicles & Passenger Car Bodies",
   "sector": "Transport & Autos"
  },
- "price_now": 12.5,
- "price_date": "2026-12-21",
+ "price_now": 12.59,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -18,6 +18,36 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Ford Motor Company Common Stock",
+   "asset_type": "ST",
+   "ticker": "F",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-11-25",
+   "notified_date": "2026-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "FORD MOTOR CO",
+   "sector": "Transport & Autos",
+   "committee_overlap": [],
+   "price_at_trade": 12.17,
+   "price_now": 12.59,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.5,
+   "days_to_disclose": 27,
+   "late_filing": false
+  },
   {
    "chamber": "House",
    "politician_name": "Mark Tedford",
@@ -42,9 +72,9 @@
    "sector": "Transport & Autos",
    "committee_overlap": [],
    "price_at_trade": 13.77,
-   "price_now": 12.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -9.2,
+   "price_now": 12.59,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.6,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -72,14 +102,31 @@
    "sector": "Transport & Autos",
    "committee_overlap": [],
    "price_at_trade": 11.81,
-   "price_now": 12.5,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.8,
+   "price_now": 12.59,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.6,
    "days_to_disclose": 40,
    "late_filing": false
   }
  ],
- "congress_holders": [],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "F",
+   "est_shares": 657.4,
+   "avg_price": 12.17,
+   "price_now": 12.59,
+   "est_position_value": 8277,
+   "total_return_pct": 3.5,
+   "total_return_usd": 276,
+   "first_buy": "2026-11-25",
+   "last_trade": "2026-11-25"
+  }
+ ],
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],

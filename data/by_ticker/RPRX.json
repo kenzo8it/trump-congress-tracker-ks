@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "RPRX",
  "company": {
   "name": "Royalty Pharma plc",
@@ -8,8 +8,8 @@
   "industry": "Pharmaceutical Preparations",
   "sector": "Healthcare"
  },
- "price_now": 66.81,
- "price_date": "2026-12-21",
+ "price_now": 66.99,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "RPRX",
+   "company_name": "Royalty Pharma plc",
+   "owner_name": "Urist Marshall",
+   "owner_title": "EVP, Research & Investments",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 25000.0,
+   "price": 66.63,
+   "value": 1665750.0,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000045.txt",
+   "price_at_trade": 66.81,
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
+  },
+  {
+   "ticker": "RPRX",
+   "company_name": "Royalty Pharma plc",
+   "owner_name": "Urist Marshall",
+   "owner_title": "EVP, Research & Investments",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 25000.0,
+   "price": 66.63,
+   "value": 1665750.0,
+   "shares_after": 0.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000045.txt",
+   "price_at_trade": 66.81,
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.3
+  },
   {
    "ticker": "RPRX",
    "company_name": "Royalty Pharma plc",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0002096372-26-000007.txt",
    "price_at_trade": 66.95,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.2
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "RPRX",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2096372/0002096372-26-000007.txt",
    "price_at_trade": 66.95,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.2
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.1
   },
   {
    "ticker": "RPRX",
@@ -73,9 +111,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000042.txt",
    "price_at_trade": 68.7,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.5
   },
   {
    "ticker": "RPRX",
@@ -92,9 +130,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000042.txt",
    "price_at_trade": 68.7,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.5
   },
   {
    "ticker": "RPRX",
@@ -111,9 +149,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000042.txt",
    "price_at_trade": 68.7,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.5
   },
   {
    "ticker": "RPRX",
@@ -130,9 +168,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000042.txt",
    "price_at_trade": 68.7,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -2.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -2.5
   },
   {
    "ticker": "RPRX",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001814238-26-000024.txt",
    "price_at_trade": 71.49,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.5
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.3
   },
   {
    "ticker": "RPRX",
@@ -168,8 +206,46 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1814238/0001814238-26-000024.txt",
    "price_at_trade": 71.49,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.3
+  },
+  {
+   "ticker": "RPRX",
+   "company_name": "Royalty Pharma plc",
+   "owner_name": "Urist Marshall",
+   "owner_title": "EVP, Research & Investments",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 22750.0,
+   "price": 71.8728,
+   "value": 1635106.2,
+   "shares_after": 52250.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000039.txt",
+   "price_at_trade": 71.68,
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.5
+  },
+  {
+   "ticker": "RPRX",
+   "company_name": "Royalty Pharma plc",
+   "owner_name": "Urist Marshall",
+   "owner_title": "EVP, Research & Investments",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-07",
+   "reported_date": "2026-12-09",
+   "shares": 2250.0,
+   "price": 72.542,
+   "value": 163219.5,
+   "shares_after": 50000.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000039.txt",
+   "price_at_trade": 71.68,
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
    "total_return_pct": -6.5
   },
   {
@@ -185,49 +261,11 @@
    "value": 1635106.2,
    "shares_after": 52250.0,
    "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000039.txt",
-   "price_at_trade": 71.68,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.8
-  },
-  {
-   "ticker": "RPRX",
-   "company_name": "Royalty Pharma plc",
-   "owner_name": "Urist Marshall",
-   "owner_title": "EVP, Research & Investments",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-07",
-   "reported_date": "2026-12-09",
-   "shares": 2250.0,
-   "price": 72.542,
-   "value": 163219.5,
-   "shares_after": 50000.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000039.txt",
-   "price_at_trade": 71.68,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.8
-  },
-  {
-   "ticker": "RPRX",
-   "company_name": "Royalty Pharma plc",
-   "owner_name": "Urist Marshall",
-   "owner_title": "EVP, Research & Investments",
-   "trade_type": "SELL",
-   "traded_date": "2026-12-07",
-   "reported_date": "2026-12-09",
-   "shares": 22750.0,
-   "price": 71.8728,
-   "value": 1635106.2,
-   "shares_after": 52250.0,
-   "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000039.txt",
    "price_at_trade": 71.68,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.5
   },
   {
    "ticker": "RPRX",
@@ -244,9 +282,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000039.txt",
    "price_at_trade": 71.68,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.8
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -6.5
   },
   {
    "ticker": "RPRX",
@@ -263,9 +301,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000037.txt",
    "price_at_trade": 69.5,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.9
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "RPRX",
@@ -282,9 +320,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000037.txt",
    "price_at_trade": 69.5,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.9
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "RPRX",
@@ -301,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000037.txt",
    "price_at_trade": 69.5,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.9
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.6
   },
   {
    "ticker": "RPRX",
@@ -320,47 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000037.txt",
    "price_at_trade": 69.5,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -3.9
-  },
-  {
-   "ticker": "RPRX",
-   "company_name": "Royalty Pharma plc",
-   "owner_name": "Urist Marshall",
-   "owner_title": "EVP, Research & Investments",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 25000.0,
-   "price": 68.834,
-   "value": 1720850.0,
-   "shares_after": 100000.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1802768/0001838139-26-000035.txt",
-   "price_at_trade": 69.58,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.0
-  },
-  {
-   "ticker": "RPRX",
-   "company_name": "Royalty Pharma plc",
-   "owner_name": "Urist Marshall",
-   "owner_title": "EVP, Research & Investments",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 25000.0,
-   "price": 68.834,
-   "value": 1720850.0,
-   "shares_after": 100000.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1838139/0001838139-26-000035.txt",
-   "price_at_trade": 69.58,
-   "price_now": 66.81,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -4.0
+   "price_now": 66.99,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -3.6
   }
  ],
  "trump_trades": [],

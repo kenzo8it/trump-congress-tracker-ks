@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "LITE",
  "company": {
   "name": "Lumentum Holdings Inc.",
@@ -8,8 +8,8 @@
   "industry": "Communications Equipment, NEC",
   "sector": "Technology"
  },
- "price_now": 688.78,
- "price_date": "2026-12-21",
+ "price_now": 632.87,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 460.54,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 49.6,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 37.4,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 626.75,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.9,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 1.0,
    "days_to_disclose": 14,
    "late_filing": false
   },
@@ -104,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 822.51,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -16.3,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -23.1,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -134,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 732.82,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -6.0,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -13.6,
    "days_to_disclose": 49,
    "late_filing": true
   },
@@ -166,11 +166,43 @@
     "House Permanent Select Committee on Intelligence"
    ],
    "price_at_trade": 946.9,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -27.3,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -33.2,
    "days_to_disclose": 12,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Lumentum Holdings Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "LITE",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-04-14",
+   "notified_date": "2026-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Lumentum Holdings Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 852.79,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -25.8,
+   "days_to_disclose": 252,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -196,14 +228,64 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 852.79,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -19.2,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -25.8,
    "days_to_disclose": 24,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Lumentum Holdings Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "LITE",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-11-12",
+   "notified_date": "2025-11-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Lumentum Holdings Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 253.81,
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 149.3,
+   "days_to_disclose": 405,
+   "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "LITE",
+   "est_shares": 22.1,
+   "avg_price": 253.81,
+   "price_now": 632.87,
+   "est_position_value": 14012,
+   "total_return_pct": 149.3,
+   "total_return_usd": 8392,
+   "first_buy": "2025-11-12",
+   "last_trade": "2026-04-14"
+  },
   {
    "name": "Josh Gottheimer",
    "party": "Democrat",
@@ -215,10 +297,10 @@
    "ticker": "LITE",
    "est_shares": 8.4,
    "avg_price": 946.9,
-   "price_now": 688.78,
-   "est_position_value": 5820,
-   "total_return_pct": -27.3,
-   "total_return_usd": -2181,
+   "price_now": 632.87,
+   "est_position_value": 5347,
+   "total_return_pct": -33.2,
+   "total_return_usd": -2653,
    "first_buy": "2026-05-22",
    "last_trade": "2026-05-22"
   }
@@ -239,9 +321,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 476.58,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 44.5
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.8
   },
   {
    "ticker": "LITE",
@@ -258,9 +340,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 476.58,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 44.5
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.8
   },
   {
    "ticker": "LITE",
@@ -277,9 +359,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 487.12,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 41.4
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.9
   },
   {
    "ticker": "LITE",
@@ -296,9 +378,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 487.12,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 41.4
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.9
   },
   {
    "ticker": "LITE",
@@ -315,9 +397,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1489550/0001489550-26-000018.txt",
    "price_at_trade": 544.38,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.5
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.3
   },
   {
    "ticker": "LITE",
@@ -334,9 +416,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1633978/0001489550-26-000018.txt",
    "price_at_trade": 544.38,
-   "price_now": 688.78,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.5
+   "price_now": 632.87,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.3
   }
  ],
  "trump_trades": [],

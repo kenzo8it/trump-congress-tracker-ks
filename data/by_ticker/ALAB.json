@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ALAB",
  "company": {
   "name": "Astera Labs, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 224.49,
- "price_date": "2026-12-21",
+ "price_now": 208.36,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,92 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Astera Labs, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ALAB",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-12-30",
+   "notified_date": "2025-12-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Astera Labs, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 170.84,
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 22.0,
+   "days_to_disclose": 357,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Astera Labs, Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "ALAB",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-04-17",
+   "notified_date": "2025-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Astera Labs, Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 58.96,
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 253.4,
+   "days_to_disclose": 614,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "ALAB",
+   "est_shares": 88.9,
+   "avg_price": 58.96,
+   "price_now": 208.36,
+   "est_position_value": 18516,
+   "total_return_pct": 253.4,
+   "total_return_usd": 13276,
+   "first_buy": "2025-04-17",
+   "last_trade": "2025-12-30"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "ALAB",
@@ -35,9 +119,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1484394/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -54,9 +138,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1484394/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -73,9 +157,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1484394/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -92,9 +176,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -111,9 +195,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -130,9 +214,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001484394-26-000019.txt",
    "price_at_trade": 207.54,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.2
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 0.4
   },
   {
    "ticker": "ALAB",
@@ -149,9 +233,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -168,9 +252,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -187,9 +271,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -206,9 +290,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -225,9 +309,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -244,9 +328,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -263,9 +347,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -282,9 +366,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -301,9 +385,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -320,9 +404,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -339,9 +423,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -358,9 +442,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -377,9 +461,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -396,9 +480,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -415,9 +499,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -434,9 +518,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -453,9 +537,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -472,9 +556,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -491,9 +575,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -510,9 +594,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -529,9 +613,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -548,9 +632,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -567,9 +651,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -586,9 +670,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -605,9 +689,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -624,9 +708,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -643,9 +727,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -662,9 +746,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1134727/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -681,9 +765,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -700,9 +784,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -719,9 +803,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -738,9 +822,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -757,9 +841,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -776,9 +860,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -795,9 +879,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -814,9 +898,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -833,9 +917,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -852,9 +936,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -871,9 +955,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -890,9 +974,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -909,9 +993,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -928,9 +1012,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -947,9 +1031,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -966,9 +1050,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -985,9 +1069,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1004,9 +1088,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1023,9 +1107,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1042,9 +1126,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1061,9 +1145,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1080,9 +1164,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1099,9 +1183,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1118,9 +1202,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1137,9 +1221,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1156,9 +1240,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1175,9 +1259,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1194,9 +1278,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001134727-26-000015.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1213,9 +1297,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736297/0001830532-26-000013.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   },
   {
    "ticker": "ALAB",
@@ -1232,9 +1316,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1830532/0001830532-26-000013.txt",
    "price_at_trade": 226.33,
-   "price_now": 224.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.8
+   "price_now": 208.36,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -7.9
   }
  ],
  "trump_trades": [],

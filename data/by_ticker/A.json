@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "A",
  "company": {
   "name": "AGILENT TECHNOLOGIES, INC.",
@@ -8,8 +8,8 @@
   "industry": "Laboratory Analytical Instruments",
   "sector": "Technology"
  },
- "price_now": 186.86,
- "price_date": "2026-12-21",
+ "price_now": 183.83,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 124.75,
-   "price_now": 186.86,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 49.8,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 47.4,
    "days_to_disclose": 316,
    "late_filing": true
   },
@@ -76,14 +76,96 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 124.75,
-   "price_now": 186.86,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 49.8,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 47.4,
    "days_to_disclose": 316,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Agilent Technologies, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "A",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-01-09",
+   "notified_date": "2025-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 135.13,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.0,
+   "days_to_disclose": 712,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Agilent Technologies, Inc. Common Stock",
+   "asset_type": "ST",
+   "ticker": "A",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-10-24",
+   "notified_date": "2023-10-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 103.31,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 77.9,
+   "days_to_disclose": 1155,
    "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "A",
+   "est_shares": 18.2,
+   "avg_price": 103.31,
+   "price_now": 183.83,
+   "est_position_value": 3352,
+   "total_return_pct": 77.9,
+   "total_return_usd": 1468,
+   "first_buy": "2023-10-24",
+   "last_trade": "2025-01-09"
+  },
   {
    "name": "Julie Johnson",
    "party": "Democrat",
@@ -95,15 +177,53 @@
    "ticker": "A",
    "est_shares": 64.1,
    "avg_price": 124.75,
-   "price_now": 186.86,
-   "est_position_value": 11984,
-   "total_return_pct": 49.8,
-   "total_return_usd": 3983,
+   "price_now": 183.83,
+   "est_position_value": 11789,
+   "total_return_pct": 47.4,
+   "total_return_usd": 3789,
    "first_buy": "2025-09-23",
    "last_trade": "2025-09-23"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "A",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "owner_name": "Anand Mala",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2611.0,
+   "price": 185.2976,
+   "value": 483812.03,
+   "shares_after": 14094.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090872/0001090872-26-000109.txt",
+   "price_at_trade": 184.58,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.4
+  },
+  {
+   "ticker": "A",
+   "company_name": "AGILENT TECHNOLOGIES, INC.",
+   "owner_name": "Anand Mala",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-18",
+   "reported_date": "2026-12-22",
+   "shares": 2611.0,
+   "price": 185.2976,
+   "value": 483812.03,
+   "shares_after": 14094.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1688894/0001090872-26-000109.txt",
+   "price_at_trade": 184.58,
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.4
+  },
   {
    "ticker": "A",
    "company_name": "AGILENT TECHNOLOGIES, INC.",
@@ -119,9 +239,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1090872/0001090872-26-000087.txt",
    "price_at_trade": 178.44,
-   "price_now": 186.86,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.0
   },
   {
    "ticker": "A",
@@ -138,9 +258,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2045649/0001090872-26-000087.txt",
    "price_at_trade": 178.44,
-   "price_now": 186.86,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.7
+   "price_now": 183.83,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 3.0
   }
  ],
  "trump_trades": [],

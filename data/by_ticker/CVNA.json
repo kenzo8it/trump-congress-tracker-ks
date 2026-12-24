@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "CVNA",
  "company": {
   "name": "CARVANA CO.",
@@ -8,8 +8,8 @@
   "industry": "Retail-Auto Dealers & Gasoline Stations",
   "sector": "Retail & Consumer"
  },
- "price_now": 81.05,
- "price_date": "2026-12-21",
+ "price_now": 81.02,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 67.17,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.7,
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 20.6,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -76,8 +76,8 @@
     "House Committee on Small Business"
    ],
    "price_at_trade": 74.84,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 8.3,
    "days_to_disclose": 24,
    "late_filing": false
@@ -106,11 +106,131 @@
    "sector": "Retail & Consumer",
    "committee_overlap": [],
    "price_at_trade": 72.31,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 12.1,
    "days_to_disclose": 26,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Carvana Co. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "CVNA",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-07-14",
+   "notified_date": "2025-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CARVANA CO.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 69.47,
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 16.6,
+   "days_to_disclose": 526,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Carvana Co. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "CVNA",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-05-21",
+   "notified_date": "2025-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CARVANA CO.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 58.42,
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 38.7,
+   "days_to_disclose": 580,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Carvana Co. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "CVNA",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-04-30",
+   "notified_date": "2025-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CARVANA CO.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 48.87,
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 65.8,
+   "days_to_disclose": 601,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Carvana Co. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "CVNA",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-07-31",
+   "notified_date": "2024-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "CARVANA CO.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 26.65,
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 204.1,
+   "days_to_disclose": 874,
+   "late_filing": true
   }
  ],
  "congress_holders": [],
@@ -130,8 +250,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001702455-26-000016.txt",
    "price_at_trade": 79.66,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 1.7
   },
   {
@@ -149,8 +269,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1702455/0001702455-26-000016.txt",
    "price_at_trade": 79.66,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 1.7
   },
   {
@@ -168,8 +288,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -187,8 +307,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -206,8 +326,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -225,8 +345,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -244,8 +364,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700537/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -263,8 +383,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700537/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -282,8 +402,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700537/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -301,8 +421,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700537/0001700537-26-000030.txt",
    "price_at_trade": 74.27,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 9.1
   },
   {
@@ -320,9 +440,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1607889/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -339,9 +459,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1607889/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -358,9 +478,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1607889/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -377,9 +497,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -396,9 +516,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -415,9 +535,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001607889-26-000046.txt",
    "price_at_trade": 77.5,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.6
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 4.5
   },
   {
    "ticker": "CVNA",
@@ -434,8 +554,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -453,8 +573,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -472,8 +592,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -491,8 +611,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -510,8 +630,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700540/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -529,8 +649,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700540/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -548,8 +668,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700540/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   },
   {
@@ -567,8 +687,8 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1700540/0001700540-26-000026.txt",
    "price_at_trade": 72.94,
-   "price_now": 81.05,
-   "price_now_date": "2026-12-21",
+   "price_now": 81.02,
+   "price_now_date": "2026-12-22",
    "total_return_pct": 11.1
   }
  ],

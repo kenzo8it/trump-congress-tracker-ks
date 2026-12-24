@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "SG",
  "company": {
   "name": "Sweetgreen, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Retail-Eating  Places",
   "sector": "Retail & Consumer"
  },
- "price_now": 12.28,
- "price_date": "2026-12-21",
+ "price_now": 12.64,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -17,8 +17,56 @@
   "senate": "Senate trades not yet included.",
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
- "congress_trades": [],
- "congress_holders": [],
+ "congress_trades": [
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Sweetgreen, Inc. Class A Common Stock",
+   "asset_type": "ST",
+   "ticker": "SG",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-04-09",
+   "notified_date": "2024-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Sweetgreen, Inc.",
+   "sector": "Retail & Consumer",
+   "committee_overlap": [],
+   "price_at_trade": 22.86,
+   "price_now": 12.64,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -44.7,
+   "days_to_disclose": 987,
+   "late_filing": true
+  }
+ ],
+ "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [],
+   "ticker": "SG",
+   "est_shares": 350.0,
+   "avg_price": 22.86,
+   "price_now": 12.64,
+   "est_position_value": 4424,
+   "total_return_pct": -44.7,
+   "total_return_usd": -3577,
+   "first_buy": "2024-04-09",
+   "last_trade": "2024-04-09"
+  }
+ ],
  "insider_trades": [
   {
    "ticker": "SG",
@@ -35,9 +83,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1477815/0001712044-26-000004.txt",
    "price_at_trade": 13.38,
-   "price_now": 12.28,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -8.2
+   "price_now": 12.64,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   },
   {
    "ticker": "SG",
@@ -54,9 +102,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1712044/0001712044-26-000004.txt",
    "price_at_trade": 13.38,
-   "price_now": 12.28,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -8.2
+   "price_now": 12.64,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.5
   }
  ],
  "trump_trades": [],

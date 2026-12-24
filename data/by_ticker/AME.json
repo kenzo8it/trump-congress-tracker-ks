@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "AME",
  "company": {
   "name": "AMETEK INC/",
@@ -8,8 +8,8 @@
   "industry": "Industrial Instruments For Measurement, Display, and Control",
   "sector": "Technology"
  },
- "price_now": 241.49,
- "price_date": "2026-12-21",
+ "price_now": 241.06,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 222.39,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 8.6,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 8.4,
    "days_to_disclose": 175,
    "late_filing": true
   },
@@ -74,9 +74,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 231.73,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 4.2,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 4.0,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -104,14 +104,192 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 209.39,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.3,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.1,
    "days_to_disclose": 35,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "AMETEK, Inc.",
+   "asset_type": "ST",
+   "ticker": "AME",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-02-06",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AMETEK INC/",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 180.6,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 33.5,
+   "days_to_disclose": 684,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "AMETEK, Inc.",
+   "asset_type": "ST",
+   "ticker": "AME",
+   "trade_type": "SELL",
+   "partial": false,
+   "traded_date": "2025-02-04",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AMETEK INC/",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 178.23,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 35.3,
+   "days_to_disclose": 686,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "AMETEK, Inc.",
+   "asset_type": "ST",
+   "ticker": "AME",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-12-09",
+   "notified_date": "2024-12-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AMETEK INC/",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 187.5,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 28.6,
+   "days_to_disclose": 743,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "AMETEK, Inc.",
+   "asset_type": "ST",
+   "ticker": "AME",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AMETEK INC/",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 150.08,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 60.6,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "AMETEK, Inc.",
+   "asset_type": "ST",
+   "ticker": "AME",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-05-08",
+   "notified_date": "2023-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "AMETEK INC/",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 141.6,
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 70.2,
+   "days_to_disclose": 1324,
+   "late_filing": true
   }
  ],
  "congress_holders": [
+  {
+   "name": "Richard McCormick",
+   "party": "Republican",
+   "chamber": "House",
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "ticker": "AME",
+   "est_shares": 63.3,
+   "avg_price": 157.41,
+   "price_now": 241.06,
+   "est_position_value": 15257,
+   "total_return_pct": 53.1,
+   "total_return_usd": 5294,
+   "first_buy": "2023-05-08",
+   "last_trade": "2025-02-06"
+  },
   {
    "name": "Gilbert Ray Cisneros, Jr.",
    "party": "Democrat",
@@ -121,10 +299,10 @@
    "ticker": "AME",
    "est_shares": 3.7,
    "avg_price": 209.39,
-   "price_now": 241.49,
-   "est_position_value": 890,
-   "total_return_pct": 15.3,
-   "total_return_usd": 118,
+   "price_now": 241.06,
+   "est_position_value": 888,
+   "total_return_pct": 15.1,
+   "total_return_usd": 117,
    "first_buy": "2026-01-09",
    "last_trade": "2026-02-10"
   },
@@ -139,10 +317,10 @@
    "ticker": "AME",
    "est_shares": 36.0,
    "avg_price": 222.39,
-   "price_now": 241.49,
-   "est_position_value": 8688,
-   "total_return_pct": 8.6,
-   "total_return_usd": 687,
+   "price_now": 241.06,
+   "est_position_value": 8672,
+   "total_return_pct": 8.4,
+   "total_return_usd": 672,
    "first_buy": "2026-06-01",
    "last_trade": "2026-06-01"
   }
@@ -163,9 +341,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001037868-26-000204.txt",
    "price_at_trade": 235.81,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.4
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "AME",
@@ -182,9 +360,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001037868-26-000204.txt",
    "price_at_trade": 235.81,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 2.4
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.2
   },
   {
    "ticker": "AME",
@@ -201,9 +379,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -220,9 +398,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -239,9 +417,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -258,9 +436,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -277,9 +455,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -296,9 +474,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -315,9 +493,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -334,9 +512,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -353,9 +531,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -372,9 +550,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -391,9 +569,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -410,9 +588,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -429,9 +607,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -448,9 +626,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -467,9 +645,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -486,9 +664,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -505,9 +683,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -524,9 +702,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -543,9 +721,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -562,9 +740,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -581,9 +759,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   },
   {
    "ticker": "AME",
@@ -600,9 +778,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1262305/0001262305-26-000007.txt",
    "price_at_trade": 242.75,
-   "price_now": 241.49,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": -0.5
+   "price_now": 241.06,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -0.7
   }
  ],
  "trump_trades": [],

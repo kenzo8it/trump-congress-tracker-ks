@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "AVGO",
  "company": {
   "name": "Broadcom Inc.",
@@ -8,8 +8,8 @@
   "industry": "Semiconductors & Related Devices",
   "sector": "Technology"
  },
- "price_now": 399.79,
- "price_date": "2026-12-21",
+ "price_now": 399.65,
+ "price_date": "2026-12-23",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 350.15,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 14.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 14.1,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -72,8 +72,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 363.69,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 9.9,
    "days_to_disclose": 26,
    "late_filing": false
@@ -104,9 +104,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 293.15,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 36.4,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 36.3,
    "days_to_disclose": 45,
    "late_filing": false
   },
@@ -134,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 290.99,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.4,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 37.3,
    "days_to_disclose": 7,
    "late_filing": false
   },
@@ -164,8 +164,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 349.71,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 14.3,
    "days_to_disclose": 38,
    "late_filing": false
@@ -196,9 +196,9 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 338.27,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 18.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 18.1,
    "days_to_disclose": 68,
    "late_filing": true
   },
@@ -226,11 +226,75 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 338.27,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 18.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 18.1,
    "days_to_disclose": 26,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-09-09",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 363.05,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 10.1,
+   "days_to_disclose": 104,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-09-04",
+   "notified_date": "2026-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 356.59,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 12.1,
+   "days_to_disclose": 109,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -256,8 +320,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 354.29,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 12.8,
    "days_to_disclose": 10,
    "late_filing": false
@@ -286,8 +350,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 354.29,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 12.8,
    "days_to_disclose": 10,
    "late_filing": false
@@ -318,8 +382,8 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 414.53,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": -3.6,
    "days_to_disclose": 41,
    "late_filing": false
@@ -348,9 +412,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 380.52,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 5.1,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 5.0,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -380,8 +444,8 @@
     "House Committee on Energy and Commerce"
    ],
    "price_at_trade": 387.69,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 3.1,
    "days_to_disclose": 35,
    "late_filing": false
@@ -412,10 +476,138 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 359.13,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 11.3,
    "days_to_disclose": 144,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-06-30",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 376.37,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 6.2,
+   "days_to_disclose": 175,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2026-06-09",
+   "notified_date": "2026-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 390.11,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 2.4,
+   "days_to_disclose": 196,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-14",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 437.49,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -8.6,
+   "days_to_disclose": 222,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-05-12",
+   "notified_date": "2026-05-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 417.11,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": -4.2,
+   "days_to_disclose": 224,
    "late_filing": true
   },
   {
@@ -444,8 +636,8 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 403.33,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": -0.9,
    "days_to_disclose": 208,
    "late_filing": true
@@ -474,8 +666,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 416.01,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": -3.9,
    "days_to_disclose": 10,
    "late_filing": false
@@ -504,8 +696,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 416.01,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": -3.9,
    "days_to_disclose": 10,
    "late_filing": false
@@ -536,8 +728,8 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 307.89,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 29.8,
    "days_to_disclose": 30,
    "late_filing": false
@@ -566,9 +758,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 317.14,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.1,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 26.0,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -596,9 +788,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 319.35,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 25.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 25.1,
    "days_to_disclose": 8,
    "late_filing": false
   },
@@ -626,8 +818,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 328.75,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 21.6,
    "days_to_disclose": 28,
    "late_filing": false
@@ -656,9 +848,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 328.31,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 21.8,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 21.7,
    "days_to_disclose": 4,
    "late_filing": false
   },
@@ -686,14 +878,46 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 349.14,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 14.5,
    "days_to_disclose": 17,
    "late_filing": false
   },
   {
    "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2026-01-08",
+   "notified_date": "2026-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 330.05,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 21.1,
+   "days_to_disclose": 348,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
    "politician_name": "David J. Taylor",
    "state_district": "OH02",
    "reported_date": "2026-01-21",
@@ -716,8 +940,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 330.05,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 21.1,
    "days_to_disclose": 13,
    "late_filing": false
@@ -746,11 +970,75 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 330.05,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 21.1,
    "days_to_disclose": 13,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-12-30",
+   "notified_date": "2025-12-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 347.29,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.1,
+   "days_to_disclose": 357,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-12-19",
+   "notified_date": "2025-12-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 337.23,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 18.5,
+   "days_to_disclose": 368,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -776,9 +1064,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 323.02,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 23.8,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 23.7,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -806,8 +1094,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 402.63,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": -0.7,
    "days_to_disclose": 35,
    "late_filing": false
@@ -836,8 +1124,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 337.36,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 18.5,
    "days_to_disclose": 27,
    "late_filing": false
@@ -866,11 +1154,43 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 366.23,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 9.1,
    "days_to_disclose": 21,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-10-30",
+   "notified_date": "2025-10-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 373.0,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1,
+   "days_to_disclose": 418,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -896,9 +1216,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 373.0,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1,
    "days_to_disclose": 22,
    "late_filing": false
   },
@@ -926,40 +1246,10 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 373.0,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 7.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 7.1,
    "days_to_disclose": 22,
-   "late_filing": false
-  },
-  {
-   "chamber": "House",
-   "politician_name": "Gilbert Ray Cisneros, Jr.",
-   "state_district": "CA31",
-   "reported_date": "2025-11-18",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033455.pdf",
-   "owner": "self",
-   "asset": "Broadcom Inc. - Common Stock",
-   "asset_type": "ST",
-   "ticker": "AVGO",
-   "trade_type": "BUY",
-   "partial": false,
-   "traded_date": "2025-10-17",
-   "notified_date": "2025-11-12",
-   "size_lower": 1001,
-   "size_upper": 15000,
-   "size_mid": 8000.5,
-   "bioguide": "C001123",
-   "party": "Democrat",
-   "state": "CA",
-   "company_name": "Broadcom Inc.",
-   "sector": "Technology",
-   "committee_overlap": [],
-   "price_at_trade": 346.11,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.5,
-   "days_to_disclose": 32,
    "late_filing": false
   },
   {
@@ -986,8 +1276,8 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 350.89,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 13.9,
    "days_to_disclose": 89,
    "late_filing": true
@@ -1018,8 +1308,8 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 321.64,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
@@ -1050,8 +1340,8 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 321.64,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
@@ -1082,11 +1372,203 @@
     "House Committee on the Judiciary"
    ],
    "price_at_trade": 321.64,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 24.3,
    "days_to_disclose": 43,
    "late_filing": false
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-08-21",
+   "notified_date": "2025-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 286.44,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 39.5,
+   "days_to_disclose": 488,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-04-02",
+   "notified_date": "2025-04-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 169.81,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 135.3,
+   "days_to_disclose": 629,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-02-25",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 199.26,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 100.6,
+   "days_to_disclose": 665,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-02-21",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 215.12,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 85.8,
+   "days_to_disclose": 669,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2025-02-06",
+   "notified_date": "2025-02-28",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 227.61,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 75.6,
+   "days_to_disclose": 684,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "SELL",
+   "partial": true,
+   "traded_date": "2025-01-24",
+   "notified_date": "2025-01-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 240.74,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 66.0,
+   "days_to_disclose": 697,
+   "late_filing": true
   },
   {
    "chamber": "House",
@@ -1112,10 +1594,42 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 219.41,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 82.2,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 82.1,
    "days_to_disclose": 391,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-12-09",
+   "notified_date": "2024-12-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 175.57,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 127.6,
+   "days_to_disclose": 743,
    "late_filing": true
   },
   {
@@ -1142,29 +1656,191 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 170.24,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
    "total_return_pct": 134.8,
    "days_to_disclose": 447,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2024-07-31",
+   "notified_date": "2024-07-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 157.14,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 154.3,
+   "days_to_disclose": 874,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-09-11",
+   "notified_date": "2023-09-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 82.57,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 384.0,
+   "days_to_disclose": 1198,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-06-15",
+   "notified_date": "2023-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 84.45,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 373.2,
+   "days_to_disclose": 1286,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "self",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2023-06-14",
+   "notified_date": "2023-06-30",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": 84.71,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 371.8,
+   "days_to_disclose": 1287,
+   "late_filing": true
+  },
+  {
+   "chamber": "House",
+   "politician_name": "Richard McCormick",
+   "state_district": "GA07",
+   "reported_date": "2026-12-22",
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "owner": "spouse",
+   "asset": "Broadcom Inc. - Common Stock",
+   "asset_type": "ST",
+   "ticker": "AVGO",
+   "trade_type": "BUY",
+   "partial": false,
+   "traded_date": "2019-08-23",
+   "notified_date": "2019-08-31",
+   "size_lower": 1001,
+   "size_upper": 15000,
+   "size_mid": 8000.5,
+   "bioguide": "M001218",
+   "party": "Republican",
+   "state": "GA",
+   "company_name": "Broadcom Inc.",
+   "sector": "Technology",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
+   "price_at_trade": null,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": null,
+   "days_to_disclose": 2678,
    "late_filing": true
   }
  ],
  "congress_holders": [
   {
-   "name": "Gilbert Ray Cisneros, Jr.",
-   "party": "Democrat",
+   "name": "Richard McCormick",
+   "party": "Republican",
    "chamber": "House",
-   "state": "CA",
-   "committee_overlap": [],
+   "state": "GA",
+   "committee_overlap": [
+    "House Committee on Science, Space, and Technology"
+   ],
    "ticker": "AVGO",
-   "est_shares": 22.7,
-   "avg_price": 335.22,
-   "price_now": 399.79,
-   "est_position_value": 9083,
-   "total_return_pct": 19.3,
-   "total_return_usd": 1467,
-   "first_buy": "2025-10-17",
-   "last_trade": "2026-09-16"
+   "est_shares": 377.3,
+   "avg_price": 172.17,
+   "price_now": 399.65,
+   "est_position_value": 150789,
+   "total_return_pct": 132.1,
+   "total_return_usd": 85827,
+   "first_buy": "2023-06-14",
+   "last_trade": "2026-09-09"
   },
   {
    "name": "Jared Moskowitz",
@@ -1177,10 +1853,10 @@
    "ticker": "AVGO",
    "est_shares": 65.9,
    "avg_price": 319.62,
-   "price_now": 399.79,
-   "est_position_value": 26351,
-   "total_return_pct": 25.1,
-   "total_return_usd": 5284,
+   "price_now": 399.65,
+   "est_position_value": 26342,
+   "total_return_pct": 25.0,
+   "total_return_usd": 5275,
    "first_buy": "2025-10-10",
    "last_trade": "2026-11-06"
   },
@@ -1193,10 +1869,10 @@
    "ticker": "AVGO",
    "est_shares": 104.6,
    "avg_price": 339.73,
-   "price_now": 399.79,
-   "est_position_value": 41834,
-   "total_return_pct": 17.7,
-   "total_return_usd": 6285,
+   "price_now": 399.65,
+   "est_position_value": 41820,
+   "total_return_pct": 17.6,
+   "total_return_usd": 6270,
    "first_buy": "2026-01-29",
    "last_trade": "2026-11-05"
   },
@@ -1209,10 +1885,10 @@
    "ticker": "AVGO",
    "est_shares": 22.8,
    "avg_price": 350.15,
-   "price_now": 399.79,
-   "est_position_value": 9135,
-   "total_return_pct": 14.2,
-   "total_return_usd": 1134,
+   "price_now": 399.65,
+   "est_position_value": 9132,
+   "total_return_pct": 14.1,
+   "total_return_usd": 1131,
    "first_buy": "2026-12-11",
    "last_trade": "2026-12-11"
   },
@@ -1227,10 +1903,10 @@
    "ticker": "AVGO",
    "est_shares": 39.9,
    "avg_price": 400.66,
-   "price_now": 399.79,
-   "est_position_value": 15966,
-   "total_return_pct": -0.2,
-   "total_return_usd": -35,
+   "price_now": 399.65,
+   "est_position_value": 15961,
+   "total_return_pct": -0.3,
+   "total_return_usd": -40,
    "first_buy": "2026-07-14",
    "last_trade": "2026-08-12"
   },
@@ -1243,10 +1919,10 @@
    "ticker": "AVGO",
    "est_shares": 22.0,
    "avg_price": 363.69,
-   "price_now": 399.79,
-   "est_position_value": 8795,
+   "price_now": 399.65,
+   "est_position_value": 8792,
    "total_return_pct": 9.9,
-   "total_return_usd": 794,
+   "total_return_usd": 791,
    "first_buy": "2026-11-12",
    "last_trade": "2026-11-12"
   }
@@ -1267,9 +1943,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1286,9 +1962,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1305,9 +1981,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1324,9 +2000,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1343,9 +2019,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1362,9 +2038,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1381,9 +2057,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1400,9 +2076,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1419,9 +2095,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1438,9 +2114,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1457,9 +2133,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1476,9 +2152,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1495,9 +2171,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1514,9 +2190,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1533,9 +2209,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1552,9 +2228,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1571,9 +2247,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1590,9 +2266,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1609,9 +2285,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1628,9 +2304,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1647,9 +2323,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1666,9 +2342,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1685,9 +2361,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1704,9 +2380,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1723,9 +2399,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1742,9 +2418,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1761,9 +2437,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1780,9 +2456,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1799,9 +2475,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1818,9 +2494,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1837,9 +2513,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1856,9 +2532,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1875,9 +2551,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1201633/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1894,9 +2570,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1913,9 +2589,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1932,9 +2608,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1951,9 +2627,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1970,9 +2646,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -1989,9 +2665,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2008,9 +2684,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2027,9 +2703,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2046,9 +2722,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2065,9 +2741,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2084,9 +2760,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2103,9 +2779,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2122,9 +2798,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2141,9 +2817,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2160,9 +2836,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2179,9 +2855,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137882.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2198,9 +2874,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2217,9 +2893,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2236,9 +2912,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2255,9 +2931,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2274,9 +2950,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2293,9 +2969,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2312,9 +2988,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2331,9 +3007,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2350,9 +3026,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2369,9 +3045,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2388,9 +3064,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2407,9 +3083,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2426,9 +3102,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2445,9 +3121,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2464,9 +3140,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2483,9 +3159,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   },
   {
    "ticker": "AVGO",
@@ -2502,9 +3178,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/0001104659-26-137886.txt",
    "price_at_trade": 347.48,
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 15.1
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "total_return_pct": 15.0
   }
  ],
  "trump_trades": [],
@@ -2516,9 +3192,9 @@
    "involvement": "Corporate commitment",
    "involvement_date": "2026-01-29",
    "source_url": "https://home.treasury.gov/news/press-releases/sb0374",
-   "price_now": 399.79,
-   "price_now_date": "2026-12-21",
-   "return_since_involvement_pct": 21.8,
+   "price_now": 399.65,
+   "price_now_date": "2026-12-23",
+   "return_since_involvement_pct": 21.7,
    "price_at_involvement": 328.31
   }
  ],

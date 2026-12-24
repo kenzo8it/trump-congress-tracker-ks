@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34+00:00",
+ "updated": "2026-12-24T02:57+00:00",
  "ticker": "ELMT",
  "company": {
   "name": "Elmet Group Co.",
@@ -8,8 +8,8 @@
   "industry": "Miscellaneous Fabricated Metal Products",
   "sector": "Other"
  },
- "price_now": 24.08,
- "price_date": "2026-12-21",
+ "price_now": 22.72,
+ "price_date": "2026-12-22",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "ELMT",
+   "company_name": "Elmet Group Co.",
+   "owner_name": "Chandler Christian T.",
+   "owner_title": "Executive Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 30000.0,
+   "price": 23.66,
+   "value": 709800.0,
+   "shares_after": 285678.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-131649.txt",
+   "price_at_trade": 24.08,
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.6
+  },
+  {
+   "ticker": "ELMT",
+   "company_name": "Elmet Group Co.",
+   "owner_name": "Chandler Christian T.",
+   "owner_title": "Executive Vice President",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-22",
+   "shares": 30000.0,
+   "price": 23.66,
+   "value": 709800.0,
+   "shares_after": 285678.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2129235/0001213900-26-131649.txt",
+   "price_at_trade": 24.08,
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": -5.6
+  },
   {
    "ticker": "ELMT",
    "company_name": "Elmet Group Co.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1888951/0001213900-26-131389.txt",
    "price_at_trade": 21.91,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "ELMT",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-131389.txt",
    "price_at_trade": 21.91,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "ELMT",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-131390.txt",
    "price_at_trade": 21.91,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "ELMT",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129235/0001213900-26-131390.txt",
    "price_at_trade": 21.91,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 9.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 3.7
   },
   {
    "ticker": "ELMT",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-129136.txt",
    "price_at_trade": 17.48,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 30.0
   },
   {
    "ticker": "ELMT",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-129136.txt",
    "price_at_trade": 17.48,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 30.0
   },
   {
    "ticker": "ELMT",
@@ -149,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-128153.txt",
    "price_at_trade": 18.06,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 33.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.8
   },
   {
    "ticker": "ELMT",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-128153.txt",
    "price_at_trade": 18.06,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 33.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 25.8
   },
   {
    "ticker": "ELMT",
@@ -187,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-128153.txt",
    "price_at_trade": 17.66,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 36.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 28.7
   },
   {
    "ticker": "ELMT",
@@ -206,9 +244,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-128153.txt",
    "price_at_trade": 17.66,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 36.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 28.7
   },
   {
    "ticker": "ELMT",
@@ -225,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-127453.txt",
    "price_at_trade": 17.52,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.7
   },
   {
    "ticker": "ELMT",
@@ -244,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-127453.txt",
    "price_at_trade": 17.52,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.7
   },
   {
    "ticker": "ELMT",
@@ -263,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-127453.txt",
    "price_at_trade": 17.52,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.7
   },
   {
    "ticker": "ELMT",
@@ -282,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-127453.txt",
    "price_at_trade": 17.52,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 37.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 29.7
   },
   {
    "ticker": "ELMT",
@@ -301,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-127453.txt",
    "price_at_trade": 18.87,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 27.6
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 20.4
   },
   {
    "ticker": "ELMT",
@@ -320,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-127453.txt",
    "price_at_trade": 18.87,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 27.6
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 20.4
   },
   {
    "ticker": "ELMT",
@@ -339,9 +377,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-127453.txt",
    "price_at_trade": 18.87,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 27.6
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 20.4
   },
   {
    "ticker": "ELMT",
@@ -358,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-127453.txt",
    "price_at_trade": 18.87,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 27.6
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 20.4
   },
   {
    "ticker": "ELMT",
@@ -377,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-126941.txt",
    "price_at_trade": 19.61,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 22.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.9
   },
   {
    "ticker": "ELMT",
@@ -396,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-126941.txt",
    "price_at_trade": 19.61,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 22.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 15.9
   },
   {
    "ticker": "ELMT",
@@ -415,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-126941.txt",
    "price_at_trade": 19.94,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "ELMT",
@@ -434,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-126941.txt",
    "price_at_trade": 19.94,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.8
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.9
   },
   {
    "ticker": "ELMT",
@@ -453,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-125728.txt",
    "price_at_trade": 20.02,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.5
   },
   {
    "ticker": "ELMT",
@@ -472,9 +510,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-125728.txt",
    "price_at_trade": 20.02,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.5
   },
   {
    "ticker": "ELMT",
@@ -491,9 +529,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-125728.txt",
    "price_at_trade": 20.02,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.5
   },
   {
    "ticker": "ELMT",
@@ -510,9 +548,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-125728.txt",
    "price_at_trade": 20.02,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 20.3
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 13.5
   },
   {
    "ticker": "ELMT",
@@ -529,9 +567,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-125728.txt",
    "price_at_trade": 19.05,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 19.3
   },
   {
    "ticker": "ELMT",
@@ -548,9 +586,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-125728.txt",
    "price_at_trade": 19.05,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 19.3
   },
   {
    "ticker": "ELMT",
@@ -567,9 +605,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-125728.txt",
    "price_at_trade": 19.05,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 19.3
   },
   {
    "ticker": "ELMT",
@@ -586,9 +624,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-125728.txt",
    "price_at_trade": 19.05,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 26.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 19.3
   },
   {
    "ticker": "ELMT",
@@ -605,9 +643,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-124534.txt",
    "price_at_trade": 17.09,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 40.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.9
   },
   {
    "ticker": "ELMT",
@@ -624,9 +662,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-124534.txt",
    "price_at_trade": 17.09,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 40.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.9
   },
   {
    "ticker": "ELMT",
@@ -643,9 +681,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-124534.txt",
    "price_at_trade": 17.09,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 40.9
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.9
   },
   {
    "ticker": "ELMT",
@@ -662,161 +700,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-124534.txt",
    "price_at_trade": 17.09,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 40.9
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 20601.0,
-   "price": 18.68,
-   "value": 384826.68,
-   "shares_after": 1538169.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-123398.txt",
-   "price_at_trade": 18.24,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 32.0
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 9399.0,
-   "price": 19.27,
-   "value": 181118.73,
-   "shares_after": 1528770.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-123398.txt",
-   "price_at_trade": 18.24,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 32.0
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 20601.0,
-   "price": 18.68,
-   "value": 384826.68,
-   "shares_after": 1538169.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-123398.txt",
-   "price_at_trade": 18.24,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 32.0
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-23",
-   "reported_date": "2026-11-24",
-   "shares": 9399.0,
-   "price": 19.27,
-   "value": 181118.73,
-   "shares_after": 1528770.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-123398.txt",
-   "price_at_trade": 18.24,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 32.0
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 13915.0,
-   "price": 18.33,
-   "value": 255061.95,
-   "shares_after": 1573392.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-123398.txt",
-   "price_at_trade": 17.92,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 34.4
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 14622.0,
-   "price": 19.11,
-   "value": 279426.42,
-   "shares_after": 1558770.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2101698/0001213900-26-123398.txt",
-   "price_at_trade": 17.92,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 34.4
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 13915.0,
-   "price": 18.33,
-   "value": 255061.95,
-   "shares_after": 1573392.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-123398.txt",
-   "price_at_trade": 17.92,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 34.4
-  },
-  {
-   "ticker": "ELMT",
-   "company_name": "Elmet Group Co.",
-   "owner_name": "Knoll Scott W.",
-   "owner_title": "Director, Executive Vice President",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-20",
-   "reported_date": "2026-11-24",
-   "shares": 14622.0,
-   "price": 19.11,
-   "value": 279426.42,
-   "shares_after": 1558770.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2129435/0001213900-26-123398.txt",
-   "price_at_trade": 17.92,
-   "price_now": 24.08,
-   "price_now_date": "2026-12-21",
-   "total_return_pct": 34.4
+   "price_now": 22.72,
+   "price_now_date": "2026-12-22",
+   "total_return_pct": 32.9
   }
  ],
  "trump_trades": [],
