@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "VSAT",
  "company": {
   "name": "VIASAT INC",
@@ -8,8 +8,8 @@
   "industry": "Communications Services, NEC",
   "sector": "Telecom"
  },
- "price_now": 63.92,
- "price_date": "2026-12-23",
+ "price_now": 60.96,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Telecom",
    "committee_overlap": [],
    "price_at_trade": 71.65,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -10.8,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -14.9,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -72,9 +72,9 @@
    "sector": "Telecom",
    "committee_overlap": [],
    "price_at_trade": 67.37,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -5.1,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -9.5,
    "days_to_disclose": 6,
    "late_filing": false
   },
@@ -102,9 +102,9 @@
    "sector": "Telecom",
    "committee_overlap": [],
    "price_at_trade": 44.23,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 44.5,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 37.8,
    "days_to_disclose": 32,
    "late_filing": false
   }
@@ -119,15 +119,91 @@
    "ticker": "VSAT",
    "est_shares": 530.2,
    "avg_price": 44.23,
-   "price_now": 63.92,
-   "est_position_value": 33889,
-   "total_return_pct": 44.5,
-   "total_return_usd": 10439,
+   "price_now": 60.96,
+   "est_position_value": 32320,
+   "total_return_pct": 37.8,
+   "total_return_usd": 8870,
    "first_buy": "2026-01-22",
    "last_trade": "2026-09-28"
   }
  ],
  "insider_trades": [
+  {
+   "ticker": "VSAT",
+   "company_name": "VIASAT INC",
+   "owner_name": "Chase Garrett L.",
+   "owner_title": "SVP, Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 3300.0,
+   "price": 65.2218,
+   "value": 215231.94,
+   "shares_after": 51880.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1832377/0001193125-26-508541.txt",
+   "price_at_trade": 64.2,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -5.0
+  },
+  {
+   "ticker": "VSAT",
+   "company_name": "VIASAT INC",
+   "owner_name": "Chase Garrett L.",
+   "owner_title": "SVP, Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 700.0,
+   "price": 65.6957,
+   "value": 45986.99,
+   "shares_after": 51180.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1832377/0001193125-26-508541.txt",
+   "price_at_trade": 64.2,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -5.0
+  },
+  {
+   "ticker": "VSAT",
+   "company_name": "VIASAT INC",
+   "owner_name": "Chase Garrett L.",
+   "owner_title": "SVP, Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 3300.0,
+   "price": 65.2218,
+   "value": 215231.94,
+   "shares_after": 51880.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-508541.txt",
+   "price_at_trade": 64.2,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -5.0
+  },
+  {
+   "ticker": "VSAT",
+   "company_name": "VIASAT INC",
+   "owner_name": "Chase Garrett L.",
+   "owner_title": "SVP, Chief Financial Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 700.0,
+   "price": 65.6957,
+   "value": 45986.99,
+   "shares_after": 51180.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-508541.txt",
+   "price_at_trade": 64.2,
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -5.0
+  },
   {
    "ticker": "VSAT",
    "company_name": "VIASAT INC",
@@ -143,9 +219,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2104965/0001193125-26-489673.txt",
    "price_at_trade": 74.97,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -14.7
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -18.7
   },
   {
    "ticker": "VSAT",
@@ -162,9 +238,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-489673.txt",
    "price_at_trade": 74.97,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -14.7
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -18.7
   },
   {
    "ticker": "VSAT",
@@ -181,9 +257,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1229083/0001193125-26-486935.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -200,9 +276,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1992819/0001193125-26-486936.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -219,9 +295,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2104965/0001193125-26-486938.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -238,9 +314,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2150577/0001193125-26-486943.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -257,9 +333,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-486935.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -276,9 +352,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-486936.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -295,9 +371,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-486938.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   },
   {
    "ticker": "VSAT",
@@ -314,9 +390,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/0001193125-26-486943.txt",
    "price_at_trade": 76.67,
-   "price_now": 63.92,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": -16.6
+   "price_now": 60.96,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -20.5
   }
  ],
  "trump_trades": [],

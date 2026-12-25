@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "VRSN",
  "company": {
   "name": "VERISIGN INC/CA",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Programming Services",
   "sector": "Technology"
  },
- "price_now": 338.05,
- "price_date": "2026-12-23",
+ "price_now": 342.37,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Science, Space, and Technology"
    ],
    "price_at_trade": 319.47,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 5.8,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 7.2,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -74,9 +74,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 236.65,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 42.8,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 44.7,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -104,9 +104,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 217.47,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 55.4,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 57.4,
    "days_to_disclose": 27,
    "late_filing": false
   },
@@ -134,9 +134,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 241.14,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 40.2,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 42.0,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -166,9 +166,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 268.91,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 25.7,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 27.3,
    "days_to_disclose": 306,
    "late_filing": true
   },
@@ -198,9 +198,9 @@
     "House Committee on Homeland Security"
    ],
    "price_at_trade": 268.91,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 25.7,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 27.3,
    "days_to_disclose": 306,
    "late_filing": true
   }
@@ -217,10 +217,10 @@
    "ticker": "VRSN",
    "est_shares": 25.0,
    "avg_price": 319.47,
-   "price_now": 338.05,
-   "est_position_value": 8466,
-   "total_return_pct": 5.8,
-   "total_return_usd": 465,
+   "price_now": 342.37,
+   "est_position_value": 8574,
+   "total_return_pct": 7.2,
+   "total_return_usd": 573,
    "first_buy": "2026-11-25",
    "last_trade": "2026-11-25"
   },
@@ -233,10 +233,10 @@
    "ticker": "VRSN",
    "est_shares": 36.2,
    "avg_price": 228.69,
-   "price_now": 338.05,
-   "est_position_value": 12224,
-   "total_return_pct": 47.8,
-   "total_return_usd": 3954,
+   "price_now": 342.37,
+   "est_position_value": 12380,
+   "total_return_pct": 49.7,
+   "total_return_usd": 4110,
    "first_buy": "2025-12-19",
    "last_trade": "2026-03-13"
   }
@@ -248,6 +248,196 @@
    "owner_name": "BIDZOS D JAMES",
    "owner_title": "Director, Exec. Chairman, Pres, & CEO",
    "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 1600.0,
+   "price": 334.2883,
+   "value": 534861.28,
+   "shares_after": 341291.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 320.0,
+   "price": 335.1938,
+   "value": 107262.02,
+   "shares_after": 340971.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 680.0,
+   "price": 336.3681,
+   "value": 228730.31,
+   "shares_after": 340291.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 400.0,
+   "price": 337.186,
+   "value": 134874.4,
+   "shares_after": 339891.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 300.0,
+   "price": 338.1473,
+   "value": 101444.19,
+   "shares_after": 339591.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 1600.0,
+   "price": 334.2883,
+   "value": 534861.28,
+   "shares_after": 341291.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 320.0,
+   "price": 335.1938,
+   "value": 107262.02,
+   "shares_after": 340971.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 680.0,
+   "price": 336.3681,
+   "value": 228730.31,
+   "shares_after": 340291.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 400.0,
+   "price": 337.186,
+   "value": 134874.4,
+   "shares_after": 339891.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 300.0,
+   "price": 338.1473,
+   "value": 101444.19,
+   "shares_after": 339591.0151,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000076.txt",
+   "price_at_trade": 337.92,
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.3
+  },
+  {
+   "ticker": "VRSN",
+   "company_name": "VERISIGN INC/CA",
+   "owner_name": "BIDZOS D JAMES",
+   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
+   "trade_type": "SELL",
    "traded_date": "2026-12-15",
    "reported_date": "2026-12-16",
    "shares": 340.0,
@@ -257,9 +447,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -276,9 +466,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -295,9 +485,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -314,9 +504,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -333,9 +523,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -352,9 +542,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -371,9 +561,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -390,9 +580,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -409,9 +599,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -428,9 +618,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000074.txt",
    "price_at_trade": 324.29,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 4.2
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.6
   },
   {
    "ticker": "VRSN",
@@ -447,9 +637,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -466,9 +656,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -485,9 +675,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -504,9 +694,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -523,9 +713,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -542,9 +732,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -561,9 +751,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001624651-26-000063.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -580,9 +770,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -599,9 +789,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -618,9 +808,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -637,9 +827,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -656,9 +846,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -675,9 +865,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000072.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -694,9 +884,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1624651/0001624651-26-000063.txt",
    "price_at_trade": 331.19,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 2.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.4
   },
   {
    "ticker": "VRSN",
@@ -713,9 +903,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -732,9 +922,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -751,9 +941,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -770,9 +960,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -789,9 +979,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -808,9 +998,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001624651-26-000061.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -827,9 +1017,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -846,9 +1036,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -865,9 +1055,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -884,9 +1074,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -903,9 +1093,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000070.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   },
   {
    "ticker": "VRSN",
@@ -922,275 +1112,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1624651/0001624651-26-000061.txt",
    "price_at_trade": 327.87,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.1
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 1120.0,
-   "price": 314.0129,
-   "value": 351694.45,
-   "shares_after": 355971.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 120.0,
-   "price": 315.7208,
-   "value": 37886.5,
-   "shares_after": 355851.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 860.0,
-   "price": 316.8672,
-   "value": 272505.79,
-   "shares_after": 354991.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 1000.0,
-   "price": 318.0812,
-   "value": 318081.2,
-   "shares_after": 353991.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 200.0,
-   "price": 319.1049,
-   "value": 63820.98,
-   "shares_after": 353791.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "Armstrong Courtney D",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 13.529,
-   "price": 313.1925,
-   "value": 4237.18,
-   "shares_after": 5245.208,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001869319-26-000012.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "Armstrong Courtney D",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 4.626,
-   "price": 313.31,
-   "value": 1449.37,
-   "shares_after": 1794.092,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1014473/0001869319-26-000012.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 1120.0,
-   "price": 314.0129,
-   "value": 351694.45,
-   "shares_after": 355971.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 120.0,
-   "price": 315.7208,
-   "value": 37886.5,
-   "shares_after": 355851.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 860.0,
-   "price": 316.8672,
-   "value": 272505.79,
-   "shares_after": 354991.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 1000.0,
-   "price": 318.0812,
-   "value": 318081.2,
-   "shares_after": 353991.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "BIDZOS D JAMES",
-   "owner_title": "Director, Exec. Chairman, Pres, & CEO",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 200.0,
-   "price": 319.1049,
-   "value": 63820.98,
-   "shares_after": 353791.0151,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1204816/0001204816-26-000068.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "Armstrong Courtney D",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 13.529,
-   "price": 313.1925,
-   "value": 4237.18,
-   "shares_after": 5245.208,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1869319/0001869319-26-000012.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
-  },
-  {
-   "ticker": "VRSN",
-   "company_name": "VERISIGN INC/CA",
-   "owner_name": "Armstrong Courtney D",
-   "owner_title": "Director",
-   "trade_type": "BUY",
-   "traded_date": "2026-11-24",
-   "reported_date": "2026-11-25",
-   "shares": 4.626,
-   "price": 313.31,
-   "value": 1449.37,
-   "shares_after": 1794.092,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1869319/0001869319-26-000012.txt",
-   "price_at_trade": 317.25,
-   "price_now": 338.05,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 6.6
+   "price_now": 342.37,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4
   }
  ],
  "trump_trades": [],

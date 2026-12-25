@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "POR",
  "company": {
   "name": "PORTLAND GENERAL ELECTRIC CO /OR/",
@@ -8,8 +8,8 @@
   "industry": "Electric Services",
   "sector": "Energy & Utilities"
  },
- "price_now": 44.9,
- "price_date": "2026-12-23",
+ "price_now": 45.23,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Science, Space, and Technology"
    ],
    "price_at_trade": 37.22,
-   "price_now": 44.9,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 20.6,
+   "price_now": 45.23,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 21.5,
    "days_to_disclose": 1189,
    "late_filing": true
   },
@@ -76,9 +76,9 @@
     "House Committee on Science, Space, and Technology"
    ],
    "price_at_trade": 40.38,
-   "price_now": 44.9,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 11.2,
+   "price_now": 45.23,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 12.0,
    "days_to_disclose": 1398,
    "late_filing": true
   },
@@ -108,9 +108,9 @@
     "House Committee on Science, Space, and Technology"
    ],
    "price_at_trade": 43.32,
-   "price_now": 44.9,
-   "price_now_date": "2026-12-23",
-   "total_return_pct": 3.6,
+   "price_now": 45.23,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 4.4,
    "days_to_disclose": 1744,
    "late_filing": true
   }
@@ -127,15 +127,54 @@
    "ticker": "POR",
    "est_shares": 167.9,
    "avg_price": 41.8,
-   "price_now": 44.9,
-   "est_position_value": 7537,
-   "total_return_pct": 7.4,
-   "total_return_usd": 521,
+   "price_now": 45.23,
+   "est_position_value": 7592,
+   "total_return_pct": 8.2,
+   "total_return_usd": 576,
    "first_buy": "2022-03-14",
    "last_trade": "2023-09-20"
   }
  ],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "POR",
+   "company_name": "PORTLAND GENERAL ELECTRIC CO /OR/",
+   "owner_name": "Powell Deborah Williams",
+   "owner_title": "SVP, Utility Operations",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 325.0,
+   "price": 44.1,
+   "value": 14332.5,
+   "shares_after": 11909.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2169442/0002169442-26-000004.txt",
+   "price_at_trade": 44.69,
+   "price_now": 45.23,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.2
+  },
+  {
+   "ticker": "POR",
+   "company_name": "PORTLAND GENERAL ELECTRIC CO /OR/",
+   "owner_name": "Powell Deborah Williams",
+   "owner_title": "SVP, Utility Operations",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 325.0,
+   "price": 44.1,
+   "value": 14332.5,
+   "shares_after": 11909.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/784977/0002169442-26-000004.txt",
+   "price_at_trade": 44.69,
+   "price_now": 45.23,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 1.2
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

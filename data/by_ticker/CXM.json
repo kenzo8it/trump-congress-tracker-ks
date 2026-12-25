@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "CXM",
  "company": {
   "name": "Sprinklr, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Prepackaged Software",
   "sector": "Technology"
  },
- "price_now": 5.92,
- "price_date": "2026-12-22",
+ "price_now": 5.83,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "CXM",
+   "company_name": "Sprinklr, Inc.",
+   "owner_name": "Scott Jacob",
+   "owner_title": "GENERAL COUNSEL AND CORP. SEC.",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 685.0,
+   "price": 5.88,
+   "value": 4027.8,
+   "shares_after": 506920.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001967575-26-000020.txt",
+   "price_at_trade": 5.92,
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.5
+  },
+  {
+   "ticker": "CXM",
+   "company_name": "Sprinklr, Inc.",
+   "owner_name": "Scott Jacob",
+   "owner_title": "GENERAL COUNSEL AND CORP. SEC.",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 685.0,
+   "price": 5.88,
+   "value": 4027.8,
+   "shares_after": 506920.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1967575/0001967575-26-000020.txt",
+   "price_at_trade": 5.92,
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.5
+  },
   {
    "ticker": "CXM",
    "company_name": "Sprinklr, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1528597/0001528597-26-000017.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001528597-26-000017.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001748979-26-000009.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001820664-26-000009.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001866802-26-000013.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0001967575-26-000018.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -149,9 +187,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0002018050-26-000013.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -168,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0002092487-26-000005.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -187,9 +225,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0002093505-26-000007.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -206,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0002093505-26-000007.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -225,9 +263,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1748979/0001748979-26-000009.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -244,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1820664/0001820664-26-000009.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -263,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1866802/0001866802-26-000013.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -282,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1967575/0001967575-26-000018.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -301,9 +339,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2018050/0002018050-26-000013.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -320,9 +358,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2092487/0002092487-26-000005.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -339,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2093505/0002093505-26-000007.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -358,9 +396,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2093505/0002093505-26-000007.txt",
    "price_at_trade": 5.65,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.8
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 3.2
   },
   {
    "ticker": "CXM",
@@ -377,9 +415,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1569345/0002018050-26-000013.txt",
    "price_at_trade": 5.67,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.4
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.8
   },
   {
    "ticker": "CXM",
@@ -396,9 +434,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2018050/0002018050-26-000013.txt",
    "price_at_trade": 5.67,
-   "price_now": 5.92,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.4
+   "price_now": 5.83,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.8
   }
  ],
  "trump_trades": [],

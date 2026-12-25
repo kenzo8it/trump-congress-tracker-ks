@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "LOVE",
  "company": {
   "name": "Lovesac Co",
@@ -8,8 +8,8 @@
   "industry": "Retail-Furniture Stores",
   "sector": "Retail & Consumer"
  },
- "price_now": 5.87,
- "price_date": "2026-12-22",
+ "price_now": 6.1,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "LOVE",
+   "company_name": "Lovesac Co",
+   "owner_name": "Boehme Alan",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-23",
+   "shares": 4000.0,
+   "price": 6.16,
+   "value": 24640.0,
+   "shares_after": 9238.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-081151.txt",
+   "price_at_trade": 6.19,
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.5
+  },
+  {
+   "ticker": "LOVE",
+   "company_name": "Lovesac Co",
+   "owner_name": "Boehme Alan",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-23",
+   "shares": 4000.0,
+   "price": 6.16,
+   "value": 24640.0,
+   "shares_after": 9238.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2084751/0001628280-26-081151.txt",
+   "price_at_trade": 6.19,
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.5
+  },
   {
    "ticker": "LOVE",
    "company_name": "Lovesac Co",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-079376.txt",
    "price_at_trade": 5.61,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.6
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "LOVE",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1730879/0001628280-26-079376.txt",
    "price_at_trade": 5.61,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 4.6
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 8.7
   },
   {
    "ticker": "LOVE",
@@ -73,9 +111,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-079374.txt",
    "price_at_trade": 5.78,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 1.5
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.4
   },
   {
    "ticker": "LOVE",
@@ -92,9 +130,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2141858/0001628280-26-079374.txt",
    "price_at_trade": 5.78,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 1.5
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.4
   },
   {
    "ticker": "LOVE",
@@ -111,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-078965.txt",
    "price_at_trade": 5.78,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 1.5
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.4
   },
   {
    "ticker": "LOVE",
@@ -130,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1815110/0001628280-26-078965.txt",
    "price_at_trade": 5.78,
-   "price_now": 5.87,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 1.5
+   "price_now": 6.1,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 5.4
   }
  ],
  "trump_trades": [],

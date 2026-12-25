@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:57+00:00",
+ "updated": "2026-12-25T02:53+00:00",
  "ticker": "IBTA",
  "company": {
   "name": "Ibotta, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Advertising",
   "sector": "Retail & Consumer"
  },
- "price_now": 56.45,
- "price_date": "2026-12-22",
+ "price_now": 56.54,
+ "price_date": "2026-12-24",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,120 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 8901.0,
+   "price": 55.3744,
+   "value": 492887.53,
+   "shares_after": 787528.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 6084.0,
+   "price": 56.0904,
+   "value": 341253.99,
+   "shares_after": 781444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 157.0,
+   "price": 56.9,
+   "value": 8933.3,
+   "shares_after": 781287.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 8901.0,
+   "price": 55.3744,
+   "value": 492887.53,
+   "shares_after": 787528.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1875168/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 6084.0,
+   "price": 56.0904,
+   "value": 341253.99,
+   "shares_after": 781444.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1875168/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
+  {
+   "ticker": "IBTA",
+   "company_name": "Ibotta, Inc.",
+   "owner_name": "Leach Bryan",
+   "owner_title": "Director, CEO AND PRESIDENT, 10% owner",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-21",
+   "reported_date": "2026-12-23",
+   "shares": 157.0,
+   "price": 56.9,
+   "value": 8933.3,
+   "shares_after": 781287.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1875168/0001628280-26-081128.txt",
+   "price_at_trade": 55.34,
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.2
+  },
   {
    "ticker": "IBTA",
    "company_name": "Ibotta, Inc.",
@@ -35,9 +149,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-505245.txt",
    "price_at_trade": 56.68,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "IBTA",
@@ -54,9 +168,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-505245.txt",
    "price_at_trade": 56.68,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "IBTA",
@@ -73,9 +187,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-505245.txt",
    "price_at_trade": 56.68,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.2
   },
   {
    "ticker": "IBTA",
@@ -92,9 +206,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -111,9 +225,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -130,9 +244,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-080668.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -149,9 +263,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2017908/0001628280-26-080668.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -168,9 +282,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -187,9 +301,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -206,9 +320,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -225,9 +339,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-505245.txt",
    "price_at_trade": 55.23,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 2.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 2.4
   },
   {
    "ticker": "IBTA",
@@ -244,9 +358,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-079739.txt",
    "price_at_trade": 52.85,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 6.8
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 7.0
   },
   {
    "ticker": "IBTA",
@@ -263,9 +377,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2017908/0001628280-26-079739.txt",
    "price_at_trade": 52.85,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": 6.8
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": 7.0
   },
   {
    "ticker": "IBTA",
@@ -282,9 +396,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-493170.txt",
    "price_at_trade": 57.33,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -1.5
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "IBTA",
@@ -301,9 +415,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-493170.txt",
    "price_at_trade": 57.33,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -1.5
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "IBTA",
@@ -320,9 +434,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-493170.txt",
    "price_at_trade": 57.33,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -1.5
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -1.4
   },
   {
    "ticker": "IBTA",
@@ -339,9 +453,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-493170.txt",
    "price_at_trade": 57.83,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -2.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "IBTA",
@@ -358,9 +472,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-493170.txt",
    "price_at_trade": 57.83,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -2.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "IBTA",
@@ -377,9 +491,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-493170.txt",
    "price_at_trade": 57.83,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -2.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.2
   },
   {
    "ticker": "IBTA",
@@ -396,9 +510,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-078153.txt",
    "price_at_trade": 57.03,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -1.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.9
   },
   {
    "ticker": "IBTA",
@@ -415,9 +529,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1861786/0001628280-26-078153.txt",
    "price_at_trade": 57.03,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -1.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.9
   },
   {
    "ticker": "IBTA",
@@ -434,9 +548,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077968.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -453,9 +567,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077968.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -472,9 +586,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1875168/0001628280-26-077968.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -491,9 +605,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1875168/0001628280-26-077968.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -510,9 +624,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-489671.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -529,9 +643,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-489671.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -548,9 +662,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-489671.txt",
    "price_at_trade": 56.87,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -0.7
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -0.6
   },
   {
    "ticker": "IBTA",
@@ -567,9 +681,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-489671.txt",
    "price_at_trade": 58.45,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -3.3
   },
   {
    "ticker": "IBTA",
@@ -586,9 +700,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-489671.txt",
    "price_at_trade": 58.45,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -3.3
   },
   {
    "ticker": "IBTA",
@@ -605,9 +719,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-489671.txt",
    "price_at_trade": 58.45,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.4
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -3.3
   },
   {
    "ticker": "IBTA",
@@ -624,9 +738,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1449093/0001628280-26-077118.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -643,9 +757,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1449093/0001628280-26-077118.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -662,9 +776,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-487112.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -681,9 +795,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -700,9 +814,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -719,9 +833,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -738,9 +852,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077118.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -757,9 +871,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077118.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -776,9 +890,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2017890/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -795,9 +909,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2017890/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -814,9 +928,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2017890/0001628280-26-077105.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -833,9 +947,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-487112.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -852,9 +966,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-487112.txt",
    "price_at_trade": 58.93,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -4.2
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -4.1
   },
   {
    "ticker": "IBTA",
@@ -871,9 +985,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001193125-26-487112.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -890,9 +1004,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077113.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -909,9 +1023,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-077113.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -928,9 +1042,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1873513/0001628280-26-077113.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -947,9 +1061,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1873513/0001628280-26-077113.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -966,9 +1080,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2019322/0001193125-26-487112.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   },
   {
    "ticker": "IBTA",
@@ -985,9 +1099,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2027344/0001193125-26-487112.txt",
    "price_at_trade": 58.18,
-   "price_now": 56.45,
-   "price_now_date": "2026-12-22",
-   "total_return_pct": -3.0
+   "price_now": 56.54,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -2.8
   }
  ],
  "trump_trades": [],

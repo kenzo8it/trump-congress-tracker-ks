@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-25T02:53+00:00",
+ "ticker": "NVNO",
+ "company": {
+  "name": "enVVeno Medical Corp",
+  "cik": 1661053,
+  "sic": 3841,
+  "industry": "Surgical & Medical Instruments & Apparatus",
+  "sector": "Healthcare"
+ },
+ "price_now": 5.53,
+ "price_date": "2026-12-24",
+ "notes": {
+  "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
+  "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
+  "trump": "Trump trades come from news reports of his OGE 278-T filings (seed/trump_trades.csv), not the full filings, which are scanned PDFs with thousands of lines. Treat them as partial.",
+  "senate": "Senate trades not yet included.",
+  "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
+ },
+ "congress_trades": [],
+ "congress_holders": [],
+ "insider_trades": [
+  {
+   "ticker": "NVNO",
+   "company_name": "enVVeno Medical Corp",
+   "owner_name": "Glickman Marc H.",
+   "owner_title": "SVP & Chief Medical Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 45.0,
+   "price": 5.5327,
+   "value": 248.97,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1661053/0001493152-26-058192.txt",
+   "price_at_trade": 5.9,
+   "price_now": 5.53,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -6.3
+  },
+  {
+   "ticker": "NVNO",
+   "company_name": "enVVeno Medical Corp",
+   "owner_name": "Glickman Marc H.",
+   "owner_title": "SVP & Chief Medical Officer",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-22",
+   "reported_date": "2026-12-23",
+   "shares": 45.0,
+   "price": 5.5327,
+   "value": 248.97,
+   "shares_after": 0.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730171/0001493152-26-058192.txt",
+   "price_at_trade": 5.9,
+   "price_now": 5.53,
+   "price_now_date": "2026-12-24",
+   "total_return_pct": -6.3
+  }
+ ],
+ "trump_trades": [],
+ "trump_sponsor": [],
+ "contracts": []
+}
