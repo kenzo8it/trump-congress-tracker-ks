@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:53+00:00",
+ "updated": "2026-12-26T02:37+00:00",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -1553,10 +1553,10 @@
    "ticker": "MHVYF",
    "est_shares": 510.3,
    "avg_price": 31.35,
-   "price_now": 21.45,
-   "est_position_value": 10946,
-   "total_return_pct": -31.6,
-   "total_return_usd": -5055,
+   "price_now": 21.41,
+   "est_position_value": 10926,
+   "total_return_pct": -31.7,
+   "total_return_usd": -5075,
    "first_buy": "2025-11-20",
    "last_trade": "2026-02-13"
   },
@@ -1671,6 +1671,17 @@
    "last_trade": "2025-11-18"
   },
   {
+   "ticker": "UNCFF",
+   "est_shares": 112.1,
+   "avg_price": 71.4,
+   "price_now": 89.37,
+   "est_position_value": 10014,
+   "total_return_pct": 25.2,
+   "total_return_usd": 2014,
+   "first_buy": "2025-11-19",
+   "last_trade": "2025-11-19"
+  },
+  {
    "ticker": "OKE",
    "est_shares": 104.7,
    "avg_price": 79.85,
@@ -1689,17 +1700,6 @@
    "est_position_value": 9905,
    "total_return_pct": 23.8,
    "total_return_usd": 1905,
-   "first_buy": "2025-11-19",
-   "last_trade": "2025-11-19"
-  },
-  {
-   "ticker": "UNCFF",
-   "est_shares": 112.1,
-   "avg_price": 71.4,
-   "price_now": 88.0,
-   "est_position_value": 9861,
-   "total_return_pct": 23.2,
-   "total_return_usd": 1860,
    "first_buy": "2025-11-19",
    "last_trade": "2025-11-19"
   },
@@ -1847,17 +1847,6 @@
    "last_trade": "2026-10-20"
   },
   {
-   "ticker": "THLEF",
-   "est_shares": 30.1,
-   "avg_price": 265.61,
-   "price_now": 303.25,
-   "est_position_value": 9134,
-   "total_return_pct": 14.2,
-   "total_return_usd": 1134,
-   "first_buy": "2026-05-11",
-   "last_trade": "2026-05-11"
-  },
-  {
    "ticker": "RTX",
    "est_shares": 43.1,
    "avg_price": 185.77,
@@ -1867,6 +1856,17 @@
    "total_return_usd": 1103,
    "first_buy": "2026-01-09",
    "last_trade": "2026-01-09"
+  },
+  {
+   "ticker": "THLEF",
+   "est_shares": 30.1,
+   "avg_price": 265.61,
+   "price_now": 301.13,
+   "est_position_value": 9070,
+   "total_return_pct": 13.4,
+   "total_return_usd": 1070,
+   "first_buy": "2026-05-11",
+   "last_trade": "2026-05-11"
   },
   {
    "ticker": "KMI",
@@ -5174,7 +5174,7 @@
    "committee_overlap": [],
    "price_at_trade": 24.63,
    "price_now": 24.88,
-   "price_now_date": "2026-12-23",
+   "price_now_date": "2026-12-24",
    "total_return_pct": 1.0,
    "days_to_disclose": 32,
    "late_filing": false
@@ -6276,7 +6276,7 @@
    "committee_overlap": [],
    "price_at_trade": 0.0,
    "price_now": 0.0,
-   "price_now_date": "2026-12-23",
+   "price_now_date": "2026-12-24",
    "total_return_pct": 0.0,
    "days_to_disclose": 20,
    "late_filing": false
@@ -6968,9 +6968,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 59.92,
-   "price_now": 50.41,
+   "price_now": 50.29,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -15.9,
+   "total_return_pct": -16.1,
    "days_to_disclose": 18,
    "late_filing": false
   },
@@ -6998,9 +6998,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 62.26,
-   "price_now": 50.41,
+   "price_now": 50.29,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -19.0,
+   "total_return_pct": -19.2,
    "days_to_disclose": 11,
    "late_filing": false
   },
@@ -8733,7 +8733,7 @@
    "committee_overlap": [],
    "price_at_trade": 26.08,
    "price_now": 24.88,
-   "price_now_date": "2026-12-23",
+   "price_now_date": "2026-12-24",
    "total_return_pct": -4.6,
    "days_to_disclose": 24,
    "late_filing": false
@@ -16895,9 +16895,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 265.61,
-   "price_now": 303.25,
+   "price_now": 301.13,
    "price_now_date": "2026-12-24",
-   "total_return_pct": 14.2,
+   "total_return_pct": 13.4,
    "days_to_disclose": 28,
    "late_filing": false
   },
@@ -17015,9 +17015,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 61.97,
-   "price_now": 50.41,
+   "price_now": 50.29,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -18.7,
+   "total_return_pct": -18.8,
    "days_to_disclose": 21,
    "late_filing": false
   },
@@ -26220,9 +26220,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 33.08,
-   "price_now": 21.45,
+   "price_now": 21.41,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -35.2,
+   "total_return_pct": -35.3,
    "days_to_disclose": 24,
    "late_filing": false
   },
@@ -29981,9 +29981,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 29.8,
-   "price_now": 21.45,
+   "price_now": 21.41,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -28.0,
+   "total_return_pct": -28.1,
    "days_to_disclose": 10,
    "late_filing": false
   },
@@ -30675,9 +30675,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 272.81,
-   "price_now": 245.86,
+   "price_now": 252.18,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -9.9,
+   "total_return_pct": -7.6,
    "days_to_disclose": 32,
    "late_filing": false
   },
@@ -34002,9 +34002,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 25.22,
-   "price_now": 21.45,
+   "price_now": 21.41,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -14.9,
+   "total_return_pct": -15.1,
    "days_to_disclose": 17,
    "late_filing": false
   },
@@ -34590,9 +34590,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 271.97,
-   "price_now": 245.86,
+   "price_now": 252.18,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -9.6,
+   "total_return_pct": -7.3,
    "days_to_disclose": 13,
    "late_filing": false
   },
@@ -36281,9 +36281,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 12.84,
-   "price_now": 7.34,
+   "price_now": 7.33,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -42.8,
+   "total_return_pct": -42.9,
    "days_to_disclose": 33,
    "late_filing": false
   },
@@ -38485,9 +38485,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 25.63,
-   "price_now": 21.45,
+   "price_now": 21.41,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -16.3,
+   "total_return_pct": -16.5,
    "days_to_disclose": 25,
    "late_filing": false
   },
@@ -39229,7 +39229,7 @@
    "company_name": "REGENERON PHARMACEUTICALS, INC.",
    "sector": "Healthcare",
    "committee_overlap": [],
-   "price_at_trade": 720.9,
+   "price_at_trade": 720.91,
    "price_now": 1049.51,
    "price_now_date": "2026-12-24",
    "total_return_pct": 45.6,
@@ -39470,9 +39470,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 269.09,
-   "price_now": 245.86,
+   "price_now": 252.18,
    "price_now_date": "2026-12-24",
-   "total_return_pct": -8.6,
+   "total_return_pct": -6.3,
    "days_to_disclose": 26,
    "late_filing": false
   },
@@ -40191,9 +40191,9 @@
    "sector": null,
    "committee_overlap": [],
    "price_at_trade": 71.4,
-   "price_now": 88.0,
+   "price_now": 89.37,
    "price_now_date": "2026-12-24",
-   "total_return_pct": 23.2,
+   "total_return_pct": 25.2,
    "days_to_disclose": 26,
    "late_filing": false
   },
