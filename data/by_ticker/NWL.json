@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:37+00:00",
+ "updated": "2026-12-27T01:47+00:00",
  "ticker": "NWL",
  "company": {
   "name": "NEWELL BRANDS INC.",
@@ -18,36 +18,6 @@
   "disclosure_lag": "Members of Congress have up to 45 days to disclose a trade."
  },
  "congress_trades": [
-  {
-   "chamber": "House",
-   "politician_name": "Pete Stauber",
-   "state_district": "MN08",
-   "reported_date": "2025-11-21",
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033488.pdf",
-   "owner": "self",
-   "asset": "Newell Brands Inc.",
-   "asset_type": "ST",
-   "ticker": "NWL",
-   "trade_type": "BUY",
-   "partial": false,
-   "traded_date": "2025-10-27",
-   "notified_date": "2025-10-28",
-   "size_lower": 15001,
-   "size_upper": 50000,
-   "size_mid": 32500.5,
-   "bioguide": "S001212",
-   "party": "Republican",
-   "state": "MN",
-   "company_name": "NEWELL BRANDS INC.",
-   "sector": "Other",
-   "committee_overlap": [],
-   "price_at_trade": 4.71,
-   "price_now": 5.44,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": 15.5,
-   "days_to_disclose": 25,
-   "late_filing": false
-  },
   {
    "chamber": "House",
    "politician_name": "Pramila Jayapal",
@@ -79,24 +49,7 @@
    "late_filing": true
   }
  ],
- "congress_holders": [
-  {
-   "name": "Pete Stauber",
-   "party": "Republican",
-   "chamber": "House",
-   "state": "MN",
-   "committee_overlap": [],
-   "ticker": "NWL",
-   "est_shares": 6900.3,
-   "avg_price": 4.71,
-   "price_now": 5.44,
-   "est_position_value": 37538,
-   "total_return_pct": 15.5,
-   "total_return_usd": 5037,
-   "first_buy": "2025-10-27",
-   "last_trade": "2025-10-27"
-  }
- ],
+ "congress_holders": [],
  "insider_trades": [
   {
    "ticker": "NWL",
