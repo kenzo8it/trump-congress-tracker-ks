@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26+00:00",
+ "updated": "2026-12-29T04:33+00:00",
  "ticker": "SOFI",
  "company": {
   "name": "SoFi Technologies, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 13.36,
- "price_date": "2026-12-24",
+ "price_now": 13.15,
+ "price_date": "2026-12-28",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -19,7 +19,46 @@
  },
  "congress_trades": [],
  "congress_holders": [],
- "insider_trades": [],
+ "insider_trades": [
+  {
+   "ticker": "SOFI",
+   "company_name": "SoFi Technologies, Inc.",
+   "owner_name": "Keough Kelli",
+   "owner_title": "EVP, GBUL, SIPS",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 9870.0,
+   "price": 13.0588,
+   "value": 128890.36,
+   "shares_after": 437309.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1818874/0002032458-26-000036.txt",
+   "price_at_trade": 13.31,
+   "price_now": 13.15,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -1.2
+  },
+  {
+   "ticker": "SOFI",
+   "company_name": "SoFi Technologies, Inc.",
+   "owner_name": "Keough Kelli",
+   "owner_title": "EVP, GBUL, SIPS",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 9870.0,
+   "price": 13.0588,
+   "value": 128890.36,
+   "shares_after": 437309.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2032458/0002032458-26-000036.txt",
+   "price_at_trade": 13.31,
+   "price_now": 13.15,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -1.2
+  }
+ ],
  "trump_trades": [],
  "trump_sponsor": [
   {
@@ -29,9 +68,9 @@
    "involvement": "Corporate commitment",
    "involvement_date": "2026-01-29",
    "source_url": "https://home.treasury.gov/news/press-releases/sb0374",
-   "price_now": 13.36,
-   "price_now_date": "2026-12-24",
-   "return_since_involvement_pct": -45.2,
+   "price_now": 13.15,
+   "price_now_date": "2026-12-28",
+   "return_since_involvement_pct": -46.0,
    "price_at_involvement": 24.36
   }
  ],

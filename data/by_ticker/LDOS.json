@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26+00:00",
+ "updated": "2026-12-29T04:33+00:00",
  "ticker": "LDOS",
  "company": {
   "name": "Leidos Holdings, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Integrated Systems Design",
   "sector": "Technology"
  },
- "price_now": 139.63,
- "price_date": "2026-12-24",
+ "price_now": 138.5,
+ "price_date": "2026-12-28",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -44,9 +44,9 @@
     "House Committee on Science, Space, and Technology"
    ],
    "price_at_trade": 160.93,
-   "price_now": 139.63,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": -13.2,
+   "price_now": 138.5,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -13.9,
    "days_to_disclose": 526,
    "late_filing": true
   }
@@ -63,10 +63,10 @@
    "ticker": "LDOS",
    "est_shares": 49.7,
    "avg_price": 160.93,
-   "price_now": 139.63,
-   "est_position_value": 6942,
-   "total_return_pct": -13.2,
-   "total_return_usd": -1059,
+   "price_now": 138.5,
+   "est_position_value": 6885,
+   "total_return_pct": -13.9,
+   "total_return_usd": -1115,
    "first_buy": "2025-07-14",
    "last_trade": "2025-07-14"
   }
@@ -74,17 +74,5 @@
  "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
- "contracts": [
-  {
-   "award_id": "75N91026F00034",
-   "recipient": "LEIDOS BIOMEDICAL RESEARCH INC",
-   "ticker": "LDOS",
-   "amount": 72167416.0,
-   "agency": "Department of Health and Human Services",
-   "sub_agency": "National Institutes of Health",
-   "start_date": "2026-09-29",
-   "description": "FUNCTIONAL PRECISION MEDICINE AND RESPONSE ASSAYS",
-   "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91026F00034_7529_75N91019D00024_7529"
-  }
- ]
+ "contracts": []
 }

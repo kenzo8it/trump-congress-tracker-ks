@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26+00:00",
+ "updated": "2026-12-29T04:33+00:00",
  "ticker": "XE",
  "company": {
   "name": "X-Energy, Inc.",
@@ -8,8 +8,8 @@
   "industry": "Fabricated Plate Work (Boiler Shops)",
   "sector": "Other"
  },
- "price_now": 10.75,
- "price_date": "2026-12-24",
+ "price_now": 10.61,
+ "price_date": "2026-12-28",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "XE",
+   "company_name": "X-Energy, Inc.",
+   "owner_name": "Gross Daniel Andrew",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 23696.0,
+   "price": 10.0772,
+   "value": 238789.33,
+   "shares_after": 1001487.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1735871/0001735871-26-000004.txt",
+   "price_at_trade": 10.01,
+   "price_now": 10.61,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 6.0
+  },
+  {
+   "ticker": "XE",
+   "company_name": "X-Energy, Inc.",
+   "owner_name": "Gross Daniel Andrew",
+   "owner_title": "See Remarks",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 23696.0,
+   "price": 10.0772,
+   "value": 238789.33,
+   "shares_after": 1001487.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2088896/0001735871-26-000004.txt",
+   "price_at_trade": 10.01,
+   "price_now": 10.61,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 6.0
+  },
   {
    "ticker": "XE",
    "company_name": "X-Energy, Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1994982/0001994982-26-000002.txt",
    "price_at_trade": 8.3,
-   "price_now": 10.75,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": 29.5
+   "price_now": 10.61,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 27.8
   },
   {
    "ticker": "XE",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2088896/0001994982-26-000002.txt",
    "price_at_trade": 8.3,
-   "price_now": 10.75,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": 29.5
+   "price_now": 10.61,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 27.8
   }
  ],
  "trump_trades": [],

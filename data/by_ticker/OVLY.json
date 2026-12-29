@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26+00:00",
+ "updated": "2026-12-29T04:33+00:00",
  "ticker": "OVLY",
  "company": {
   "name": "Oak Valley Bancorp",
@@ -8,8 +8,8 @@
   "industry": "State Commercial Banks",
   "sector": "Financials"
  },
- "price_now": 30.22,
- "price_date": "2026-12-24",
+ "price_now": 30.31,
+ "price_date": "2026-12-28",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -26,6 +26,44 @@
    "owner_name": "Leonard Daniel J",
    "owner_title": "Director",
    "trade_type": "BUY",
+   "traded_date": "2026-12-28",
+   "reported_date": "2026-12-28",
+   "shares": 125.0,
+   "price": 30.4,
+   "value": 3800.0,
+   "shares_after": 63162.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1431567/0001437749-26-040787.txt",
+   "price_at_trade": 30.31,
+   "price_now": 30.31,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "OVLY",
+   "company_name": "Oak Valley Bancorp",
+   "owner_name": "Leonard Daniel J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
+   "traded_date": "2026-12-28",
+   "reported_date": "2026-12-28",
+   "shares": 125.0,
+   "price": 30.4,
+   "value": 3800.0,
+   "shares_after": 63162.0,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1538662/0001437749-26-040787.txt",
+   "price_at_trade": 30.31,
+   "price_now": 30.31,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 0.0
+  },
+  {
+   "ticker": "OVLY",
+   "company_name": "Oak Valley Bancorp",
+   "owner_name": "Leonard Daniel J",
+   "owner_title": "Director",
+   "trade_type": "BUY",
    "traded_date": "2026-11-30",
    "reported_date": "2026-12-01",
    "shares": 125.0,
@@ -35,9 +73,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1431567/0001437749-26-038525.txt",
    "price_at_trade": 33.18,
-   "price_now": 30.22,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": -8.9
+   "price_now": 30.31,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -8.6
   },
   {
    "ticker": "OVLY",
@@ -54,9 +92,9 @@
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1538662/0001437749-26-038525.txt",
    "price_at_trade": 33.18,
-   "price_now": 30.22,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": -8.9
+   "price_now": 30.31,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -8.6
   }
  ],
  "trump_trades": [],

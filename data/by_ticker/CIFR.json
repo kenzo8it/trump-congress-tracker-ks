@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:26+00:00",
+ "updated": "2026-12-29T04:33+00:00",
  "ticker": "CIFR",
  "company": {
   "name": "Cipher Digital Inc.",
@@ -8,8 +8,8 @@
   "industry": "Finance Services",
   "sector": "Financials"
  },
- "price_now": 6.89,
- "price_date": "2026-12-24",
+ "price_now": 7.28,
+ "price_date": "2026-12-28",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -20,6 +20,44 @@
  "congress_trades": [],
  "congress_holders": [],
  "insider_trades": [
+  {
+   "ticker": "CIFR",
+   "company_name": "Cipher Digital Inc.",
+   "owner_name": "Newsome James E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 22118.0,
+   "price": 6.74,
+   "value": 149075.32,
+   "shares_after": 106412.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1299581/0001299581-26-000009.txt",
+   "price_at_trade": 6.9,
+   "price_now": 7.28,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 5.5
+  },
+  {
+   "ticker": "CIFR",
+   "company_name": "Cipher Digital Inc.",
+   "owner_name": "Newsome James E",
+   "owner_title": "Director",
+   "trade_type": "SELL",
+   "traded_date": "2026-12-23",
+   "reported_date": "2026-12-28",
+   "shares": 22118.0,
+   "price": 6.74,
+   "value": 149075.32,
+   "shares_after": 106412.0,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819989/0001299581-26-000009.txt",
+   "price_at_trade": 6.9,
+   "price_now": 7.28,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": 5.5
+  },
   {
    "ticker": "CIFR",
    "company_name": "Cipher Digital Inc.",
@@ -35,9 +73,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1819989/0001887616-26-000028.txt",
    "price_at_trade": 7.35,
-   "price_now": 6.89,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": -6.3
+   "price_now": 7.28,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -1.0
   },
   {
    "ticker": "CIFR",
@@ -54,9 +92,9 @@
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1887616/0001887616-26-000028.txt",
    "price_at_trade": 7.35,
-   "price_now": 6.89,
-   "price_now_date": "2026-12-24",
-   "total_return_pct": -6.3
+   "price_now": 7.28,
+   "price_now_date": "2026-12-28",
+   "total_return_pct": -1.0
   }
  ],
  "trump_trades": [],
