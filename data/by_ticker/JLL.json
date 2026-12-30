@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:33+00:00",
+ "updated": "2026-12-30T02:58+00:00",
  "ticker": "JLL",
  "company": {
   "name": "JONES LANG LASALLE INC",
@@ -8,8 +8,8 @@
   "industry": "Real Estate Agents & Managers (For Others)",
   "sector": "Real Estate"
  },
- "price_now": 361.08,
- "price_date": "2026-12-28",
+ "price_now": 360.9,
+ "price_date": "2026-12-29",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,8 +42,8 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 299.29,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 20.6,
    "days_to_disclose": 24,
    "late_filing": false
@@ -72,8 +72,8 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 315.55,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 14.4,
    "days_to_disclose": 11,
    "late_filing": false
@@ -102,8 +102,8 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 310.97,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 16.1,
    "days_to_disclose": 14,
    "late_filing": false
@@ -132,8 +132,8 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 304.36,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 18.6,
    "days_to_disclose": 15,
    "late_filing": false
@@ -162,8 +162,8 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 314.42,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 14.8,
    "days_to_disclose": 20,
    "late_filing": false
@@ -192,54 +192,15 @@
    "sector": "Real Estate",
    "committee_overlap": [],
    "price_at_trade": 303.11,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
+   "price_now": 360.9,
+   "price_now_date": "2026-12-29",
    "total_return_pct": 19.1,
    "days_to_disclose": 27,
    "late_filing": false
   }
  ],
  "congress_holders": [],
- "insider_trades": [
-  {
-   "ticker": "JLL",
-   "company_name": "JONES LANG LASALLE INC",
-   "owner_name": "MCANENY DEBORAH H",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-27",
-   "reported_date": "2026-11-30",
-   "shares": 852.0,
-   "price": 375.0,
-   "value": 319500.0,
-   "shares_after": 14768.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1037976/0001037976-26-000195.txt",
-   "price_at_trade": 376.23,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -4.0
-  },
-  {
-   "ticker": "JLL",
-   "company_name": "JONES LANG LASALLE INC",
-   "owner_name": "MCANENY DEBORAH H",
-   "owner_title": "Director",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-27",
-   "reported_date": "2026-11-30",
-   "shares": 852.0,
-   "price": 375.0,
-   "value": 319500.0,
-   "shares_after": 14768.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1206273/0001037976-26-000195.txt",
-   "price_at_trade": 376.23,
-   "price_now": 361.08,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -4.0
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

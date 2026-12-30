@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:33+00:00",
+ "updated": "2026-12-30T02:58+00:00",
  "ticker": "MDLN",
  "company": {
   "name": "Medline Inc.",
@@ -8,8 +8,8 @@
   "industry": "Surgical & Medical Instruments & Apparatus",
   "sector": "Healthcare"
  },
- "price_now": 42.05,
- "price_date": "2026-12-28",
+ "price_now": 41.01,
+ "price_date": "2026-12-29",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 36.01,
-   "price_now": 42.05,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": 16.8,
+   "price_now": 41.01,
+   "price_now_date": "2026-12-29",
+   "total_return_pct": 13.9,
    "days_to_disclose": 196,
    "late_filing": true
   },
@@ -72,54 +72,15 @@
    "sector": "Healthcare",
    "committee_overlap": [],
    "price_at_trade": 38.9,
-   "price_now": 42.05,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": 8.1,
+   "price_now": 41.01,
+   "price_now_date": "2026-12-29",
+   "total_return_pct": 5.4,
    "days_to_disclose": 222,
    "late_filing": true
   }
  ],
  "congress_holders": [],
- "insider_trades": [
-  {
-   "ticker": "MDLN",
-   "company_name": "Medline Inc.",
-   "owner_name": "Abrams William J",
-   "owner_title": "See Remarks",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-25",
-   "reported_date": "2026-11-30",
-   "shares": 125000.0,
-   "price": 40.0,
-   "value": 5000000.0,
-   "shares_after": 125000.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2046386/0001193125-26-482575.txt",
-   "price_at_trade": 40.57,
-   "price_now": 42.05,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": 3.6
-  },
-  {
-   "ticker": "MDLN",
-   "company_name": "Medline Inc.",
-   "owner_name": "Abrams William J",
-   "owner_title": "See Remarks",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-25",
-   "reported_date": "2026-11-30",
-   "shares": 125000.0,
-   "price": 40.0,
-   "value": 5000000.0,
-   "shares_after": 125000.0,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/2061059/0001193125-26-482575.txt",
-   "price_at_trade": 40.57,
-   "price_now": 42.05,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": 3.6
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []

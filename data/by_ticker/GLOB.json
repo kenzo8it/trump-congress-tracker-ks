@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:33+00:00",
+ "updated": "2026-12-30T02:58+00:00",
  "ticker": "GLOB",
  "company": {
   "name": "Globant S.A.",
@@ -8,8 +8,8 @@
   "industry": "Services-Computer Processing & Data Preparation",
   "sector": "Technology"
  },
- "price_now": 40.26,
- "price_date": "2026-12-28",
+ "price_now": 40.88,
+ "price_date": "2026-12-29",
  "notes": {
   "returns": "Total returns are estimates: disclosures give value ranges, so each trade uses the midpoint; returns run from the closing price on the trade date to the latest close (Yahoo Finance, adjusted).",
   "positions": "Positions are rebuilt from the last 400 days of disclosed trades only, so older holdings are missing.",
@@ -42,9 +42,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 74.68,
-   "price_now": 40.26,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -46.1,
+   "price_now": 40.88,
+   "price_now_date": "2026-12-29",
+   "total_return_pct": -45.3,
    "days_to_disclose": 158,
    "late_filing": true
   },
@@ -72,9 +72,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 92.87,
-   "price_now": 40.26,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -56.6,
+   "price_now": 40.88,
+   "price_now_date": "2026-12-29",
+   "total_return_pct": -56.0,
    "days_to_disclose": 172,
    "late_filing": true
   },
@@ -102,9 +102,9 @@
    "sector": "Technology",
    "committee_overlap": [],
    "price_at_trade": 150.53,
-   "price_now": 40.26,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -73.3,
+   "price_now": 40.88,
+   "price_now_date": "2026-12-29",
+   "total_return_pct": -72.8,
    "days_to_disclose": 319,
    "late_filing": true
   }
@@ -119,54 +119,15 @@
    "ticker": "GLOB",
    "est_shares": 32.2,
    "avg_price": 114.87,
-   "price_now": 40.26,
-   "est_position_value": 1295,
-   "total_return_pct": -65.0,
-   "total_return_usd": -2400,
+   "price_now": 40.88,
+   "est_position_value": 1315,
+   "total_return_pct": -64.4,
+   "total_return_usd": -2380,
    "first_buy": "2025-02-28",
    "last_trade": "2025-08-08"
   }
  ],
- "insider_trades": [
-  {
-   "ticker": "GLOB",
-   "company_name": "Globant S.A.",
-   "owner_name": "Rojo Patricio Pablo",
-   "owner_title": "General Counsel",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-27",
-   "reported_date": "2026-11-30",
-   "shares": 5000.0,
-   "price": 51.475,
-   "value": 257375.0,
-   "shares_after": 79418.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1557860/0001628280-26-076246.txt",
-   "price_at_trade": 51.4,
-   "price_now": 40.26,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -21.7
-  },
-  {
-   "ticker": "GLOB",
-   "company_name": "Globant S.A.",
-   "owner_name": "Rojo Patricio Pablo",
-   "owner_title": "General Counsel",
-   "trade_type": "SELL",
-   "traded_date": "2026-11-27",
-   "reported_date": "2026-11-30",
-   "shares": 5000.0,
-   "price": 51.475,
-   "value": 257375.0,
-   "shares_after": 79418.0,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1975392/0001628280-26-076246.txt",
-   "price_at_trade": 51.4,
-   "price_now": 40.26,
-   "price_now_date": "2026-12-28",
-   "total_return_pct": -21.7
-  }
- ],
+ "insider_trades": [],
  "trump_trades": [],
  "trump_sponsor": [],
  "contracts": []
